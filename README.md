@@ -36,3 +36,9 @@ Add an entry to `companies.json`. Supported `source.type` values:
 Repository → Settings → Pages → "Deploy from a branch" → branch `main`, folder `/docs`.
 
 "Relevant" is a keyword match on the job title (`RELEVANT` in `scrape.py`); "Denmark" is a match on the location text (`DK`).
+
+## Local refresh for Workday sources
+
+Workday career sites rate-limit GitHub's servers, so those companies are also refreshed from a personal computer:
+`local-update.sh` runs `python3 scrape.py --types workday` and pushes `docs/jobs.json`. It is started twice a day by a
+launchd agent (`~/Library/LaunchAgents/com.job-alert.local.plist`) from a clone in `~/.job-alert`; log in `~/Library/Logs/job-alert.log`.

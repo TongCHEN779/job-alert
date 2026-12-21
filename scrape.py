@@ -235,13 +235,19 @@ ADAPTERS = {f.__name__: f for f in (teamtailor, recruitee, ashby, greenhouse, le
 
 # ---------------------------------------------------------------- main
 def main():
+    import argparse
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--types", help="comma-separated source types to fetch (e.g. workday); other companies keep their last result")
+    only = {t.strip() for t in (ap.parse_args().types or "").split(",") if t.strip()}
     companies = json.load(open(os.path.join(ROOT, "companies.json"), encoding="utf-8"))
+    prev_status = {}
     today = dt.date.today().isoformat()
     prev, known = {}, set()
     if os.path.exists(OUT):
         try:
             old_data = json.load(open(OUT, encoding="utf-8"))
             prev = {j["url"]: j for j in old_data.get("jobs", [])}
+            prev_status = {c["name"]: c for c in old_data.get("companies", [])}
             # Companies already fetched successfully once; a newly added company starts as a baseline, not as "new".
             known = {c["name"] for c in old_data.get("companies", []) if c.get("ok")} | {j["company"] for j in prev.values()}
         except Exception:  # noqa: BLE001
@@ -249,7 +255,7 @@ def main():
 
     # Fetch everything first; sources that fail (often a rate limit) get two more rounds after a pause.
     results = {}
-    pending = list(companies)
+    pending = [c for c in companies if not only or c["source"]["type"] in only]
     for rnd in range(3):
         if not pending:
             break
@@ -269,6 +275,12 @@ def main():
     jobs, status = [], []
     for c in companies:
         src = c["source"]
+        if c["name"] not in results:
+            # Not fetched in this run (--types): carry the last result over unchanged.
+            jobs.extend(j for j in prev.values() if j["company"] == c["name"])
+            if c["name"] in prev_status:
+                status.append(prev_status[c["name"]])
+            continue
         found, err = results[c["name"]]
         if found is None:
             # Keep what we knew, so a temporary outage does not make jobs look "new" again later.

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:30:12Z",
+ "updated": "2026-12-21T09:48:52Z",
  "companies": [
   {
    "name": "Oticon / Demant",
@@ -17,9 +17,9 @@
    "city": "Ballerup",
    "careers": "https://gn.wd3.myworkdayjobs.com/GN-Careers",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "count": 5
+   "ok": true,
+   "error": "",
+   "count": 6
   },
   {
    "name": "WS Audiology",
@@ -97,8 +97,8 @@
    "city": "Brønshøj",
    "careers": "https://jobs.danaher.com/global/en/radiometer",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "error": "",
    "count": 13
   },
   {
@@ -127,8 +127,8 @@
    "city": "Herlev",
    "careers": "https://careers.gehealthcare.com/",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "error": "",
    "count": 4
   },
   {
@@ -207,8 +207,8 @@
    "city": "Roskilde",
    "careers": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite?q=Denmark",
    "source": "workday",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "count": 1
   },
   {
@@ -317,9 +317,9 @@
    "city": "Bagsværd / Lyngby",
    "careers": "https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "count": 32
+   "ok": true,
+   "error": "",
+   "count": 33
   },
   {
    "name": "Danske Bank",
@@ -347,9 +347,9 @@
    "city": "Hellerup",
    "careers": "https://saxobank.wd3.myworkdayjobs.com/CareeratSaxoBank",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "count": 54
+   "ok": true,
+   "error": "",
+   "count": 55
   },
   {
    "name": "Danmarks Nationalbank",
@@ -502,6 +502,42 @@
    "company": "Ambu",
    "category": "Medical & safety-critical AI",
    "dk": true,
+   "relevant": false,
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Danish Speaking Sales Representative",
+   "url": "https://gn.wd3.myworkdayjobs.com/en-US/GN-Careers/job/Ballerup/Danish-Speaking-Sales-Representative_R28822-1",
+   "location": "Ballerup",
+   "posted": "",
+   "posted_text": "Posted Today",
+   "company": "GN (Hearing / Jabra)",
+   "category": "Edge & embedded AI",
+   "dk": true,
+   "relevant": false,
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Operatør, Enzymgranuleringen, Novonesis, Kalundborg",
+   "url": "https://novonesis.wd103.myworkdayjobs.com/en-US/Novonesis_Careers/job/Kalundborg/Operatr--Enzymgranuleringen--Novonesis--Kalundborg_JR114666",
+   "location": "Kalundborg",
+   "posted": "",
+   "posted_text": "Posted Today",
+   "company": "Novonesis",
+   "category": "Pharma data science",
+   "dk": false,
+   "relevant": false,
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Senior Identity & Authentication Engineer",
+   "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Headquarters/Senior-Identity---Authentication-Engineer_R-19552-1",
+   "location": "Headquarters",
+   "posted": "",
+   "posted_text": "Posted Today",
+   "company": "Saxo Bank",
+   "category": "Finance & fintech",
+   "dk": false,
    "relevant": false,
    "first_seen": "2026-12-21"
   },
