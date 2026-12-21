@@ -283,5 +283,248 @@
    "q": "Napatech",
    "match": "napatech"
   }
+ },
+ {
+  "name": "Novo Nordisk",
+  "category": "Pharma data science",
+  "city": "Bagsværd",
+  "careers": "https://careers.novonordisk.com/search/?q=&locationsearch=Denmark",
+  "source": {
+   "type": "sfrmk",
+   "base": "https://careers.novonordisk.com",
+   "location": "Denmark"
+  }
+ },
+ {
+  "name": "Lundbeck",
+  "category": "Pharma data science",
+  "city": "Valby",
+  "careers": "https://www.lundbeck.com/global/careers/your-job/job-opportunities",
+  "source": {
+   "type": "jobindex",
+   "q": "Lundbeck",
+   "match": "lundbeck"
+  }
+ },
+ {
+  "name": "LEO Pharma",
+  "category": "Pharma data science",
+  "city": "Ballerup",
+  "careers": "https://www.leo-pharma.com/",
+  "source": {
+   "type": "jobindex",
+   "q": "\"LEO Pharma\"",
+   "match": "leo pharma"
+  }
+ },
+ {
+  "name": "Genmab",
+  "category": "Pharma data science",
+  "city": "København",
+  "careers": "https://careers.genmab.com/global/en",
+  "source": {
+   "type": "jobindex",
+   "q": "Genmab",
+   "match": "genmab"
+  }
+ },
+ {
+  "name": "Zealand Pharma",
+  "category": "Pharma data science",
+  "city": "Søborg",
+  "careers": "https://www.zealandpharma.com/",
+  "source": {
+   "type": "jobindex",
+   "q": "\"Zealand Pharma\"",
+   "match": "zealand pharma"
+  }
+ },
+ {
+  "name": "Novonesis",
+  "category": "Pharma data science",
+  "city": "Bagsværd / Lyngby",
+  "careers": "https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers",
+  "source": {
+   "type": "workday",
+   "host": "novonesis.wd103.myworkdayjobs.com",
+   "tenant": "novonesis",
+   "site": "Novonesis_Careers",
+   "q": "Denmark"
+  }
+ },
+ {
+  "name": "Danske Bank",
+  "category": "Finance & fintech",
+  "city": "København",
+  "careers": "https://ejqi.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions",
+  "source": {
+   "type": "oracle",
+   "host": "ejqi.fa.ocs.oraclecloud.eu",
+   "site": "CX_1001",
+   "dk_only": true
+  }
+ },
+ {
+  "name": "Nordea",
+  "category": "Finance & fintech",
+  "city": "København",
+  "careers": "https://www.nordea.com/en/careers/open-jobs",
+  "source": {
+   "type": "jobindex",
+   "q": "Nordea",
+   "match": "nordea"
+  }
+ },
+ {
+  "name": "Saxo Bank",
+  "category": "Finance & fintech",
+  "city": "Hellerup",
+  "careers": "https://saxobank.wd3.myworkdayjobs.com/CareeratSaxoBank",
+  "source": {
+   "type": "workday",
+   "host": "saxobank.wd3.myworkdayjobs.com",
+   "tenant": "saxobank",
+   "site": "CareeratSaxoBank",
+   "q": ""
+  }
+ },
+ {
+  "name": "Danmarks Nationalbank",
+  "category": "Finance & fintech",
+  "city": "København",
+  "careers": "https://nationalbanken.teamtailor.com/jobs",
+  "source": {
+   "type": "teamtailor",
+   "base": "https://nationalbanken.teamtailor.com"
+  }
+ },
+ {
+  "name": "SimCorp",
+  "category": "Finance & fintech",
+  "city": "København",
+  "careers": "https://www.simcorp.com/",
+  "source": {
+   "type": "jobindex",
+   "q": "SimCorp",
+   "match": "simcorp"
+  }
+ },
+ {
+  "name": "Lunar",
+  "category": "Finance & fintech",
+  "city": "Aarhus / København",
+  "careers": "https://jobs.lunar.app/jobs",
+  "source": {
+   "type": "teamtailor",
+   "base": "https://jobs.lunar.app"
+  }
+ },
+ {
+  "name": "Flatpay",
+  "category": "Finance & fintech",
+  "city": "Herlev",
+  "careers": "https://flatpay.teamtailor.com/jobs",
+  "source": {
+   "type": "teamtailor",
+   "base": "https://flatpay.teamtailor.com",
+   "dk_only": true
+  }
+ },
+ {
+  "name": "Pleo",
+  "category": "Finance & fintech",
+  "city": "København",
+  "careers": "https://jobs.ashbyhq.com/pleo",
+  "source": {
+   "type": "ashby",
+   "slug": "pleo"
+  }
+ },
+ {
+  "name": "Microsoft (Copenhagen)",
+  "category": "Software & data platforms",
+  "city": "Kgs. Lyngby",
+  "careers": "https://jobs.careers.microsoft.com/global/en/search?lc=Denmark",
+  "source": {
+   "type": "jobindex",
+   "q": "\"Microsoft\" Lyngby",
+   "match": "microsoft"
+  }
+ },
+ {
+  "name": "Google Denmark",
+  "category": "Software & data platforms",
+  "city": "København",
+  "careers": "https://www.google.com/about/careers/applications/jobs/results/?location=Denmark",
+  "source": {
+   "type": "jobindex",
+   "q": "\"Google\" København",
+   "match": "google"
+  }
+ },
+ {
+  "name": "Databricks",
+  "category": "Software & data platforms",
+  "city": "Aarhus / København",
+  "careers": "https://www.databricks.com/company/careers/open-positions?location=Denmark",
+  "source": {
+   "type": "greenhouse",
+   "slug": "databricks",
+   "dk_only": true
+  }
+ },
+ {
+  "name": "Unity",
+  "category": "Software & data platforms",
+  "city": "København",
+  "careers": "https://unity.com/careers",
+  "source": {
+   "type": "jobindex",
+   "q": "\"Unity Technologies\"",
+   "match": "unity"
+  }
+ },
+ {
+  "name": "Trustpilot",
+  "category": "Software & data platforms",
+  "city": "København",
+  "careers": "https://corporate.trustpilot.com/careers",
+  "source": {
+   "type": "greenhouse",
+   "slug": "trustpilot",
+   "dk_only": true
+  }
+ },
+ {
+  "name": "Dalux",
+  "category": "Software & data platforms",
+  "city": "København",
+  "careers": "https://www.dalux.com/careers/",
+  "source": {
+   "type": "jobindex",
+   "q": "Dalux",
+   "match": "dalux"
+  }
+ },
+ {
+  "name": "Templafy",
+  "category": "Software & data platforms",
+  "city": "København",
+  "careers": "https://templafy.teamtailor.com/jobs",
+  "source": {
+   "type": "teamtailor",
+   "base": "https://templafy.teamtailor.com"
+  }
+ },
+ {
+  "name": "2021.ai",
+  "category": "Software & data platforms",
+  "city": "København",
+  "careers": "https://2021.ai/",
+  "source": {
+   "type": "jobindex",
+   "q": "\"2021.ai\"",
+   "match": "2021\\.ai"
+  }
  }
 ]

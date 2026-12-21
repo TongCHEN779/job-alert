@@ -141,15 +141,20 @@ def workday(src):
 
 
 def oracle(src):
-    url = (f"https://{src['host']}/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations"
-           f"&finder=findReqs;siteNumber={src['site']},limit=200,sortBy=POSTING_DATES_DESC")
-    j = json.loads(get(url, headers={"Accept": "application/json"}))
-    out = []
-    for item in j.get("items", []):
-        for r in item.get("requisitionList", []):
+    out, offset = [], 0
+    while offset < 1000:
+        url = (f"https://{src['host']}/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true"
+               f"&expand=requisitionList.secondaryLocations"
+               f"&finder=findReqs;siteNumber={src['site']},limit=100,offset={offset},sortBy=POSTING_DATES_DESC")
+        j = json.loads(get(url, headers={"Accept": "application/json"}))
+        rows = [r for item in j.get("items", []) for r in item.get("requisitionList", [])]
+        for r in rows:
             out.append({"title": clean(r.get("Title")),
                         "url": f"https://{src['host']}/hcmUI/CandidateExperience/en/sites/{src['site']}/job/{r.get('Id')}",
                         "location": clean(r.get("PrimaryLocation")), "posted": iso(r.get("PostedDate"))})
+        offset += 100
+        if len(rows) < 100:
+            break
     return out
 
 
@@ -192,7 +197,7 @@ def sfrmk(src):
             loc = re.search(r'(?:jobLocation|location-value)[^>]*>\s*([^<]+?)\s*<', tail)
             date = re.search(r'(?:jobDate|date-value)[^>]*>\s*([^<]+?)\s*<', tail)
             out.append({"title": clean(re.sub(r"<[^>]+>", "", m.group(2))), "url": base + href,
-                        "location": clean(loc.group(1)) if loc else src.get("location", ""), "posted": iso(clean(date.group(1))) if date else ""})
+                        "location": (clean(loc.group(1)) if loc else "") or src.get("location", ""), "posted": iso(clean(date.group(1))) if date else ""})
         if not new or (total and len(out) >= total):
             break
         start += new
@@ -232,13 +237,15 @@ ADAPTERS = {f.__name__: f for f in (teamtailor, recruitee, ashby, greenhouse, le
 def main():
     companies = json.load(open(os.path.join(ROOT, "companies.json"), encoding="utf-8"))
     today = dt.date.today().isoformat()
-    prev = {}
+    prev, known = {}, set()
     if os.path.exists(OUT):
         try:
-            prev = {j["url"]: j for j in json.load(open(OUT, encoding="utf-8")).get("jobs", [])}
+            old_data = json.load(open(OUT, encoding="utf-8"))
+            prev = {j["url"]: j for j in old_data.get("jobs", [])}
+            # Companies already fetched successfully once; a newly added company starts as a baseline, not as "new".
+            known = {c["name"] for c in old_data.get("companies", []) if c.get("ok")} | {j["company"] for j in prev.values()}
         except Exception:  # noqa: BLE001
-            prev = {}
-    first_run = not prev
+            prev, known = {}, set()
 
     # Fetch everything first; sources that fail (often a rate limit) get two more rounds after a pause.
     results = {}
@@ -278,10 +285,12 @@ def main():
                 continue
             seen.add(j["url"])
             old = prev.get(j["url"], {})
-            j.update(company=c["name"], category=c["category"],
-                     dk=bool(DK.search(j.get("location", ""))) or src["type"] == "jobindex",
+            is_dk = bool(DK.search(j.get("location", ""))) or src["type"] == "jobindex"
+            if src.get("dk_only") and not is_dk:
+                continue  # large international boards: keep only the Danish vacancies
+            j.update(company=c["name"], category=c["category"], dk=is_dk,
                      relevant=bool(RELEVANT.search(j["title"])),
-                     first_seen=old.get("first_seen") or ("" if first_run else today))
+                     first_seen=old.get("first_seen", "") if old else (today if c["name"] in known else ""))
             jobs.append(j)
             n += 1
         status.append({"name": c["name"], "category": c["category"], "city": c["city"], "careers": c["careers"],
