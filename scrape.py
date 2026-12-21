@@ -37,7 +37,7 @@ DK = re.compile(
 )
 
 
-def get(url, data=None, headers=None, timeout=30, tries=3):
+def get(url, data=None, headers=None, timeout=30, tries=2):
     h = dict(UA)
     h.update(headers or {})
     last = None
@@ -240,14 +240,29 @@ def main():
             prev = {}
     first_run = not prev
 
+    # Fetch everything first; sources that fail (often a rate limit) get two more rounds after a pause.
+    results = {}
+    pending = list(companies)
+    for rnd in range(3):
+        if not pending:
+            break
+        if rnd:
+            time.sleep(60 * rnd)
+        failed = []
+        for c in pending:
+            src = c["source"]
+            try:
+                results[c["name"]] = (ADAPTERS[src["type"]](src), "")
+            except Exception as e:  # noqa: BLE001
+                results[c["name"]] = (None, f"{type(e).__name__}: {e}"[:200])
+                failed.append(c)
+            time.sleep(0.5)
+        pending = failed
+
     jobs, status = [], []
     for c in companies:
         src = c["source"]
-        try:
-            found = ADAPTERS[src["type"]](src)
-            err = ""
-        except Exception as e:  # noqa: BLE001
-            found, err = None, f"{type(e).__name__}: {e}"[:200]
+        found, err = results[c["name"]]
         if found is None:
             # Keep what we knew, so a temporary outage does not make jobs look "new" again later.
             kept = [j for j in prev.values() if j["company"] == c["name"]]
@@ -272,7 +287,6 @@ def main():
         status.append({"name": c["name"], "category": c["category"], "city": c["city"], "careers": c["careers"],
                        "source": src["type"], "ok": True, "error": "", "count": n})
         print(f"ok   {c['name']}: {n}")
-        time.sleep(0.5)
 
     jobs.sort(key=lambda j: (j.get("first_seen") or "", j.get("posted") or ""), reverse=True)
     data = {"updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "companies": status, "jobs": jobs}
