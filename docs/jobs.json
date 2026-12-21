@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:55:00Z",
+ "updated": "2026-12-21T15:30:41Z",
  "companies": [
   {
    "name": "Oticon / Demant",
@@ -99,7 +99,7 @@
    "source": "workday",
    "ok": true,
    "error": "",
-   "count": 13
+   "count": 12
   },
   {
    "name": "Ambu",
@@ -127,9 +127,9 @@
    "city": "Herlev",
    "careers": "https://careers.gehealthcare.com/",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "count": 4
+   "ok": true,
+   "error": "",
+   "count": 5
   },
   {
    "name": "Corti",
@@ -349,7 +349,7 @@
    "source": "workday",
    "ok": true,
    "error": "",
-   "count": 55
+   "count": 56
   },
   {
    "name": "Danmarks Nationalbank",
@@ -518,13 +518,37 @@
    "first_seen": "2026-12-21"
   },
   {
-   "title": "Operatør, Enzymgranuleringen, Novonesis, Kalundborg",
-   "url": "https://novonesis.wd103.myworkdayjobs.com/en-US/Novonesis_Careers/job/Kalundborg/Operatr--Enzymgranuleringen--Novonesis--Kalundborg_JR114666",
-   "location": "Kalundborg",
+   "title": "Product Sales Specialist MI (Molecular Imaging) Denmark",
+   "url": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/Remote/Product-Sales-Specialist-MI--Molecular-Imaging--Denmark_R4050803-2",
+   "location": "Remote",
+   "posted": "",
+   "posted_text": "Posted Today",
+   "company": "BK Medical (GE HealthCare)",
+   "category": "Medical & safety-critical AI",
+   "dk": false,
+   "relevant": false,
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Senior Scientist, Enzyme Research, Novonesis, Lyngby",
+   "url": "https://novonesis.wd103.myworkdayjobs.com/en-US/Novonesis_Careers/job/Lyngby/Senior-Scientist--Enzyme-Research--Novonesis--Lyngby_JR114706",
+   "location": "Lyngby",
    "posted": "",
    "posted_text": "Posted Today",
    "company": "Novonesis",
    "category": "Pharma data science",
+   "dk": true,
+   "relevant": true,
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Senior Program Manager, Group PMO (Maternity Cover)",
+   "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Headquarters/Senior-Program-Manager--Group-PMO--Maternity-Cover-_R-19737",
+   "location": "Headquarters",
+   "posted": "",
+   "posted_text": "Posted Today",
+   "company": "Saxo Bank",
+   "category": "Finance & fintech",
    "dk": false,
    "relevant": false,
    "first_seen": "2026-12-21"
@@ -8217,18 +8241,6 @@
    "first_seen": ""
   },
   {
-   "title": "Head of Systems Engineering",
-   "url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Bronshoj-Denmark/Head-of-Systems-Engineering_R1320546",
-   "location": "Bronshoj, Denmark",
-   "posted": "",
-   "posted_text": "Posted 30+ Days Ago",
-   "company": "Radiometer",
-   "category": "Medical & safety-critical AI",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
    "title": "Laborantelev til Sensorlaboratoriet",
    "url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Bronshoj-Denmark/Laborantpraktikant-til-Sensorlaboratoriet_R1324431-1",
    "location": "Bronshoj, Denmark",
@@ -8397,6 +8409,18 @@
    "first_seen": ""
   },
   {
+   "title": "Bioprocess Engineer, Formulation Development, Novonesis, Bagsværd",
+   "url": "https://novonesis.wd103.myworkdayjobs.com/en-US/Novonesis_Careers/job/Bagsvrd/Bioprocess-Engineer--Formulation-Development--Novonesis--Bagsvrd_JR114592",
+   "location": "Bagsværd",
+   "posted": "",
+   "posted_text": "Posted Today",
+   "company": "Novonesis",
+   "category": "Pharma data science",
+   "dk": false,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
    "title": "Senior Cyber Security Engineer (Vulnerability Management)",
    "url": "https://novonesis.wd103.myworkdayjobs.com/en-US/Novonesis_Careers/job/Kelana-Jaya/Cyber-Security-Engineer_JR114462",
    "location": "Kelana Jaya",
@@ -8489,18 +8513,6 @@
    "company": "Novonesis",
    "category": "Pharma data science",
    "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Bioprocess Engineer, Formulation Development, Novonesis, Bagsværd",
-   "url": "https://novonesis.wd103.myworkdayjobs.com/en-US/Novonesis_Careers/job/Bagsvrd/Bioprocess-Engineer--Formulation-Development--Novonesis--Bagsvrd_JR114592",
-   "location": "Bagsværd",
-   "posted": "",
-   "posted_text": "Posted 3 Days Ago",
-   "company": "Novonesis",
-   "category": "Pharma data science",
-   "dk": false,
    "relevant": false,
    "first_seen": ""
   },
