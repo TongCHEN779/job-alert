@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:49:23Z",
+ "updated": "2026-12-21T09:01:40Z",
  "companies": [
   {
    "name": "Oticon / Demant",
@@ -127,8 +127,8 @@
    "city": "Herlev",
    "careers": "https://careers.gehealthcare.com/",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "error": "",
    "count": 4
   },
   {
@@ -946,17 +946,6 @@
    "first_seen": "2026-12-21"
   },
   {
-   "title": "Application Software Developer",
-   "url": "https://jobs.ambu.com/job/Application-Software-Developer/10848-en_GB",
-   "location": "Ballerup, Denmark",
-   "posted": "2026-12-11",
-   "company": "Ambu",
-   "category": "Medical & safety-critical AI",
-   "dk": true,
-   "relevant": false,
-   "first_seen": "2026-12-21"
-  },
-  {
    "title": "Senior Software Test Engineer",
    "url": "https://jobs.ambu.com/job/Senior-Software-Test-Engineer/10791-en_GB",
    "location": "Ballerup, Denmark; Augsburg, Germany, Denmark Germany",
@@ -1091,6 +1080,17 @@
   {
    "title": "Software Project Manager",
    "url": "https://jobs.ambu.com/job/Software-Project-Manager/10835-en_GB",
+   "location": "Ballerup, Denmark",
+   "posted": "2026-12-10",
+   "company": "Ambu",
+   "category": "Medical & safety-critical AI",
+   "dk": true,
+   "relevant": false,
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Information Security Specialist",
+   "url": "https://jobs.ambu.com/job/Information-Security-Specialist/10789-en_GB",
    "location": "Ballerup, Denmark",
    "posted": "2026-12-10",
    "company": "Ambu",
@@ -2431,9 +2431,9 @@
    "first_seen": "2026-12-21"
   },
   {
-   "title": "Embedded Software Developer (Embedded Linux)",
-   "url": "https://jobs.ambu.com/job/Embedded-Software-Developer-%28Embedded-Linux%29/10539-en_GB",
-   "location": "Ballerup, Denmark; Augsburg, Germany, Denmark Germany",
+   "title": "Scrum Master",
+   "url": "https://jobs.ambu.com/job/Scrum-Master/10762-en_GB",
+   "location": "Augsburg, DE, Denmark Germany",
    "posted": "2026-11-24",
    "company": "Ambu",
    "category": "Medical & safety-critical AI",
@@ -2442,9 +2442,9 @@
    "first_seen": "2026-12-21"
   },
   {
-   "title": "Scrum Master",
-   "url": "https://jobs.ambu.com/job/Scrum-Master/10762-en_GB",
-   "location": "Augsburg, DE, Denmark Germany",
+   "title": "Embedded Software Developer (Embedded Linux)",
+   "url": "https://jobs.ambu.com/job/Embedded-Software-Developer-%28Embedded-Linux%29/10539-en_GB",
+   "location": "Ballerup, Denmark; Augsburg, Germany, Denmark Germany",
    "posted": "2026-11-24",
    "company": "Ambu",
    "category": "Medical & safety-critical AI",
@@ -4185,18 +4185,6 @@
    "first_seen": "2026-12-21"
   },
   {
-   "title": "System Software Architecture Researcher - PhD Program",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Denmark-Roskilde/System-Software-Architecture-Researcher---PhD-Program_JR2022429",
-   "location": "Denmark, Roskilde",
-   "posted": "",
-   "posted_text": "Posted 30+ Days Ago",
-   "company": "NVIDIA Denmark",
-   "category": "Optimization & verification",
-   "dk": true,
-   "relevant": true,
-   "first_seen": "2026-12-21"
-  },
-  {
    "title": "Senior Clinical Scientist",
    "url": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/Herlev/Senior-Clinical-Scientist_R4050824-1",
    "location": "Herlev",
@@ -4206,7 +4194,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": true,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "HR Operations Specialist (Norway, Finland, Sweden, Denmark)",
@@ -4218,7 +4206,7 @@
    "category": "Medical & safety-critical AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Clinical Education Specialist - Molecular Imaging",
@@ -4230,7 +4218,7 @@
    "category": "Medical & safety-critical AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Field Services Engineer",
@@ -4242,7 +4230,19 @@
    "category": "Medical & safety-critical AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "System Software Architecture Researcher - PhD Program",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Denmark-Roskilde/System-Software-Architecture-Researcher---PhD-Program_JR2022429",
+   "location": "Denmark, Roskilde",
+   "posted": "",
+   "posted_text": "Posted 30+ Days Ago",
+   "company": "NVIDIA Denmark",
+   "category": "Optimization & verification",
+   "dk": true,
+   "relevant": true,
+   "first_seen": "2026-12-21"
   }
  ]
 }
