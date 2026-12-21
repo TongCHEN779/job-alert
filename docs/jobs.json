@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:17:22Z",
+ "updated": "2026-12-21T09:30:12Z",
  "companies": [
   {
    "name": "Oticon / Demant",
@@ -17,8 +17,8 @@
    "city": "Ballerup",
    "careers": "https://gn.wd3.myworkdayjobs.com/GN-Careers",
    "source": "workday",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "count": 5
   },
   {
@@ -97,8 +97,8 @@
    "city": "Brønshøj",
    "careers": "https://jobs.danaher.com/global/en/radiometer",
    "source": "workday",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "count": 13
   },
   {
@@ -109,7 +109,7 @@
    "source": "sfunified",
    "ok": true,
    "error": "",
-   "count": 41
+   "count": 42
   },
   {
    "name": "3Shape",
@@ -179,7 +179,7 @@
    "source": "jobindex",
    "ok": true,
    "error": "",
-   "count": 15
+   "count": 16
   },
   {
    "name": "Weibel Scientific",
@@ -317,8 +317,8 @@
    "city": "Bagsværd / Lyngby",
    "careers": "https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers",
    "source": "workday",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "count": 32
   },
   {
@@ -347,8 +347,8 @@
    "city": "Hellerup",
    "careers": "https://saxobank.wd3.myworkdayjobs.com/CareeratSaxoBank",
    "source": "workday",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "count": 54
   },
   {
@@ -484,6 +484,28 @@
  ],
  "jobs": [
   {
+   "title": "Operatør til Space Elektronikproduktion, Daghold, Terma A/S",
+   "url": "https://www.jobindex.dk/vis-job/h1727585",
+   "location": "Denmark",
+   "posted": "2026-12-21",
+   "company": "Terma",
+   "category": "Medical & safety-critical AI",
+   "dk": true,
+   "relevant": false,
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Global Business Owner, Quality Management System, QMS Transformation",
+   "url": "https://jobs.ambu.com/job/Global-Business-Owner%2C-Quality-Management-System%2C-QMS-Transformation/10584-en_GB",
+   "location": "Ballerup, Denmark",
+   "posted": "2026-12-16",
+   "company": "Ambu",
+   "category": "Medical & safety-critical AI",
+   "dk": true,
+   "relevant": false,
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Indirect Procurement Intern",
    "url": "https://careersapac.wsa.com/jobs/8916633-indirect-procurement-intern",
    "location": "Singapore, Singapore",
@@ -517,8 +539,8 @@
    "first_seen": ""
   },
   {
-   "title": "Field Service Engineer, Critical Infrastructure Protection, Terma A/S",
-   "url": "https://www.jobindex.dk/vis-job/h1710488",
+   "title": "Operatører til SMD Elektronikproduktion (aftenhold), Terma A/S",
+   "url": "https://www.jobindex.dk/vis-job/h1727566",
    "location": "Denmark",
    "posted": "2026-12-21",
    "company": "Terma",
@@ -528,8 +550,8 @@
    "first_seen": ""
   },
   {
-   "title": "Operatører til SMD Elektronikproduktion (aftenhold), Terma A/S",
-   "url": "https://www.jobindex.dk/vis-job/h1727566",
+   "title": "Field Service Engineer, Critical Infrastructure Protection, Terma A/S",
+   "url": "https://www.jobindex.dk/vis-job/h1710488",
    "location": "Denmark",
    "posted": "2026-12-21",
    "company": "Terma",
@@ -2233,17 +2255,6 @@
    "first_seen": ""
   },
   {
-   "title": "Data Science GMS Graduate",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Data-Science-GMS-Graduate-Capi/1466391733/",
-   "location": "Denmark",
-   "posted": "2026-12-15",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": true,
-   "first_seen": ""
-  },
-  {
    "title": "Senior Software Developer for CMC Clinical Supplies",
    "url": "https://careers.novonordisk.com/job/M%C3%A5l%C3%B8v-Senior-Software-Developer-for-CMC-Clinical-Supplies-Capi/1466521133/",
    "location": "Denmark",
@@ -2439,6 +2450,17 @@
    "category": "Pharma data science",
    "dk": true,
    "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Data Science GMS Graduate",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Data-Science-GMS-Graduate-Capi/1466391733/",
+   "location": "Denmark",
+   "posted": "2026-12-15",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": true,
    "first_seen": ""
   },
   {
@@ -5830,9 +5852,9 @@
    "first_seen": ""
   },
   {
-   "title": "Embedded Software Developer (Embedded Linux)",
-   "url": "https://jobs.ambu.com/job/Embedded-Software-Developer-%28Embedded-Linux%29/10539-en_GB",
-   "location": "Ballerup, Denmark; Augsburg, Germany, Denmark Germany",
+   "title": "Scrum Master",
+   "url": "https://jobs.ambu.com/job/Scrum-Master/10762-en_GB",
+   "location": "Augsburg, DE, Denmark Germany",
    "posted": "2026-11-24",
    "company": "Ambu",
    "category": "Medical & safety-critical AI",
@@ -5841,9 +5863,9 @@
    "first_seen": ""
   },
   {
-   "title": "Scrum Master",
-   "url": "https://jobs.ambu.com/job/Scrum-Master/10762-en_GB",
-   "location": "Augsburg, DE, Denmark Germany",
+   "title": "Embedded Software Developer (Embedded Linux)",
+   "url": "https://jobs.ambu.com/job/Embedded-Software-Developer-%28Embedded-Linux%29/10539-en_GB",
+   "location": "Ballerup, Denmark; Augsburg, Germany, Denmark Germany",
    "posted": "2026-11-24",
    "company": "Ambu",
    "category": "Medical & safety-critical AI",
