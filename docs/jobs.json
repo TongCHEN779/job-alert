@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:35:07Z",
+ "updated": "2026-12-21T08:49:23Z",
  "companies": [
   {
    "name": "Oticon / Demant",
@@ -127,8 +127,8 @@
    "city": "Herlev",
    "careers": "https://careers.gehealthcare.com/",
    "source": "workday",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "count": 4
   },
   {
@@ -272,7 +272,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Customer Care Coordinator-Salisbury",
@@ -283,7 +283,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Hearing Care Coordinator-Silverdale",
@@ -294,7 +294,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Field Service Engineer, Critical Infrastructure Protection, Terma A/S",
@@ -305,7 +305,18 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Electronics Hardware Engineer, Weibel Scientific A/S",
+   "url": "https://www.jobindex.dk/vis-job/h1727513",
+   "location": "Denmark",
+   "posted": "2026-12-21",
+   "company": "Weibel Scientific",
+   "category": "Medical & safety-critical AI",
+   "dk": true,
+   "relevant": false,
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Mechanical Product Engineer, Weibel Scientific A/S",
@@ -316,7 +327,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Algorithm Engineer, Weibel Scientific A/S",
@@ -327,7 +338,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": true,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Student Assistant – Software Tester, Weibel Scientific A/S",
@@ -338,7 +349,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "SQL BI Developer",
@@ -349,7 +360,7 @@
    "category": "Optimization & verification",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Head of Electro-Acoustic Design",
@@ -360,7 +371,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Sales Onboarding Manager, Northeast",
@@ -371,7 +382,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Engineer II, Operations Technology",
@@ -382,7 +393,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Engineer Operations Technology",
@@ -393,7 +404,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Site Lean Leader, Staff Engineer/Manager",
@@ -404,7 +415,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Sales Representative – Italy",
@@ -415,7 +426,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Marketing Associate",
@@ -426,7 +437,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Operational Engineer – Phoenix, Arizona",
@@ -437,7 +448,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Client Advisor/Relationssælger – Premium Brand (Drewsens Bang & Olufsen, Odense), AMBIZZION",
@@ -448,7 +459,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Technical Support Professional",
@@ -459,7 +470,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Integration Solution Architect",
@@ -470,7 +481,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Edge Engineer (Computer Vision)",
@@ -481,7 +492,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": true,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Shop Floor Engineer, Terma A/S",
@@ -492,7 +503,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "CRM Product Manager, Global Retail XP",
@@ -503,7 +514,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Software Test Engineer- Automation",
@@ -514,7 +525,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Clinical Coordinator",
@@ -525,7 +536,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Kok til Trackmans personalerestaurant i Hørsholm",
@@ -536,7 +547,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Global BDR Manager",
@@ -547,7 +558,7 @@
    "category": "Medical & safety-critical AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Management Assistant, Global Facility, Terma A/S",
@@ -558,7 +569,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Product Engineer, Manufacturing Engineering, Terma A/S",
@@ -569,7 +580,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "NC Programmer, Digital Manufacturing, Terma A/S",
@@ -580,7 +591,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Warehouse Operator, Weibel Scientific A/S",
@@ -591,7 +602,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Tender & Contracts Manager",
@@ -602,7 +613,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Global Business Owner, Quality Management System, QMS Transformation",
@@ -613,7 +624,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "IT Ops",
@@ -624,7 +635,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Elektriker til avanceret trailer-produktion, Weibel Scientific A/S",
@@ -635,7 +646,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Experienced Engineering Manager – Antenna Team, Weibel Scientific A/S",
@@ -646,7 +657,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "IQC Technician, Weibel Scientific A/S",
@@ -657,7 +668,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Operations Excellence (Data & Automation) Intern",
@@ -668,7 +679,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Executive I, IT",
@@ -679,7 +690,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Product Owner",
@@ -690,7 +701,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Territory Manager, ESL - Region South Denmark",
@@ -701,7 +712,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Network Engineer",
@@ -712,7 +723,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Ufaglært Operatør, kalibreringsafdelingen, Terma A/S",
@@ -723,7 +734,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Manager - HR IT",
@@ -734,7 +745,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Engineering Manager",
@@ -745,7 +756,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Staff Engineer - Manufacturing Engineering",
@@ -756,7 +767,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Manager Strategic Projects & Integration",
@@ -767,7 +778,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Clinical Innovation Assistant",
@@ -778,7 +789,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Elektronikfagteknikerlærling, Terma A/S",
@@ -789,7 +800,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Shop Floor Support, Surface Treatment & Warehouse, Terma A/S",
@@ -800,7 +811,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Student Assistant – AI Engineer, Weibel Scientific A/S",
@@ -811,7 +822,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": true,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Hearing Care Provider",
@@ -822,7 +833,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Patient Care Coordinator",
@@ -833,7 +844,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Clinical Education Specialist - Puerto Rico",
@@ -844,7 +855,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "AI Delivery Lead",
@@ -855,7 +866,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": true,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Pracownik Produkcji (K/M)- Modelowanie Aparatów Słuchowych",
@@ -866,7 +877,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Workday Compliance Specialist",
@@ -877,7 +888,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Wireless System Design Intern",
@@ -888,7 +899,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Technical Account Manager - Trackman Range",
@@ -899,7 +910,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "IT Network Engineer",
@@ -910,7 +921,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Industrial PhD: Next-Generation Video Analytics Using Efficient AI",
@@ -921,7 +932,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": true,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Content Designer, video management software",
@@ -932,7 +943,18 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Application Software Developer",
+   "url": "https://jobs.ambu.com/job/Application-Software-Developer/10848-en_GB",
+   "location": "Ballerup, Denmark",
+   "posted": "2026-12-11",
+   "company": "Ambu",
+   "category": "Medical & safety-critical AI",
+   "dk": true,
+   "relevant": false,
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Software Test Engineer",
@@ -943,7 +965,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Elektronikfagtekniker, Electronics Manufacturing, Terma A/S",
@@ -954,7 +976,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Operatører til Komposit - fast nat, Terma A/S",
@@ -965,7 +987,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Creative Strategy and Design Specialist",
@@ -976,7 +998,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Operatør til SMT produktion",
@@ -987,7 +1009,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Packaging Manager",
@@ -998,7 +1020,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Intern - Business and Data Analyst (Jan 2027)",
@@ -1009,7 +1031,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Junior B&P sales representative",
@@ -1020,7 +1042,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Greater Chicago Sales Representative",
@@ -1031,7 +1053,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior C++ Engineer, Video Performance and Reliability",
@@ -1042,7 +1064,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Logistics Coordinator & Purchaser – Trackman Range",
@@ -1053,7 +1075,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Software Engineer, Bay Device Integration",
@@ -1064,7 +1086,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Software Project Manager",
@@ -1075,18 +1097,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Information Security Specialist",
-   "url": "https://jobs.ambu.com/job/Information-Security-Specialist/10789-en_GB",
-   "location": "Ballerup, Denmark",
-   "posted": "2026-12-10",
-   "company": "Ambu",
-   "category": "Medical & safety-critical AI",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Assembly & Warehouse Associate (Part-time)",
@@ -1097,7 +1108,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Assembly Technician (Full-time)",
@@ -1108,7 +1119,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "National Accounts Business Development Director – East",
@@ -1119,7 +1130,7 @@
    "category": "Medical & safety-critical AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "National Accounts Business Development Director - West",
@@ -1130,7 +1141,7 @@
    "category": "Medical & safety-critical AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Subsystem Architect – Test Coordination, Weibel Scientific A/S",
@@ -1141,7 +1152,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Lab Manager",
@@ -1152,7 +1163,7 @@
    "category": "Optimization & verification",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Assistente de Atendimento ao Cliente - Moscavide, Loures e Odivelas",
@@ -1163,7 +1174,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Project Manager, ERP Supply Chain Transformation",
@@ -1174,7 +1185,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "ERP Program Analyst",
@@ -1185,7 +1196,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Manufacturing Engineer",
@@ -1196,7 +1207,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Customer Support Specialist",
@@ -1207,7 +1218,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Corporate Compliance",
@@ -1218,7 +1229,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Order Management Representative",
@@ -1229,7 +1240,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Enterprise Architect - Infrastructure & Security Architecture",
@@ -1240,7 +1251,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Electronics R&D Engineer",
@@ -1251,7 +1262,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Sr. Analyst, Customer Analytics (UK & Europe)",
@@ -1262,7 +1273,7 @@
    "category": "Medical & safety-critical AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "HR Operations Specialist, Weibel Scientific A/S",
@@ -1273,7 +1284,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Security Compliance Specialist, Weibel Scientific A/S",
@@ -1284,7 +1295,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Audiologist / Hearing Instrument Practitioner",
@@ -1295,7 +1306,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Private Sales Event Specialist",
@@ -1306,7 +1317,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Hearing Instrument Specialist or Audiologist",
@@ -1317,7 +1328,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "IT Business Analyst",
@@ -1328,7 +1339,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Integration Specialist, Workday",
@@ -1339,7 +1350,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Functional Specialist Workday",
@@ -1350,7 +1361,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "PMO Manager",
@@ -1361,7 +1372,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Engineer",
@@ -1372,7 +1383,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Elektroniktekniker, Space, Terma A/S",
@@ -1383,7 +1394,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Montør til samling af radarkomponenter, Weibel Scientific A/S",
@@ -1394,7 +1405,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Tekniker til produktionstest af radarkomponenter, Weibel Scientific A/S",
@@ -1405,7 +1416,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Power Electronics Engineer, Weibel Scientific A/S",
@@ -1416,7 +1427,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Staff Data Platform Engineer",
@@ -1427,7 +1438,7 @@
    "category": "Optimization & verification",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Regional Sales Manager - Alabama, Mississippi & Louisiana",
@@ -1438,7 +1449,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Telefonischer Kundenberater Inbound & Outbound / Sales Expert (m/w/d)",
@@ -1449,7 +1460,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Talent Acquisition Specialist",
@@ -1460,7 +1471,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Operations & Customer Service Excellence Intern",
@@ -1471,7 +1482,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Dynamic Process Engineer",
@@ -1482,7 +1493,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Solutions Engineer - West",
@@ -1493,7 +1504,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior IT Compliance Manager",
@@ -1504,7 +1515,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Customer Project Manager, Weibel Scientific A/S",
@@ -1515,7 +1526,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Client Care Coordinator",
@@ -1526,7 +1537,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Sr. Category Specialist",
@@ -1537,7 +1548,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Engineer, Process Development",
@@ -1548,7 +1559,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Global TA Enablement and Technology Manager",
@@ -1559,7 +1570,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Pääsuunnittelija (Lead Engineer), Power Distribution",
@@ -1570,7 +1581,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Relay Protection Engineer",
@@ -1581,7 +1592,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Student Assistant for Clinical Study",
@@ -1592,7 +1603,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior GPU Developer",
@@ -1603,7 +1614,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Experienced P&C and Employee Relations Consultant",
@@ -1614,7 +1625,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Category Specialist-Packaging",
@@ -1625,7 +1636,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Audiologist/Audiometrist-Caringbah",
@@ -1636,7 +1647,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Camera Software Engineer (C++/Python)",
@@ -1647,7 +1658,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Kesätyö kojeistoasentajana",
@@ -1658,7 +1669,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Project Manager / Senior Project Manager",
@@ -1669,7 +1680,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Software Test Engineer, Application SW",
@@ -1680,7 +1691,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Tekniker, Production Equipment, Terma A/S",
@@ -1691,7 +1702,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Brand Manager (Wholesale USA)",
@@ -1702,7 +1713,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Product designer - Indoor Golf",
@@ -1713,7 +1724,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Product Designer - Broadcast",
@@ -1724,7 +1735,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Trackman Baseball Data Operations Employee",
@@ -1735,7 +1746,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Sähkösuunnittelija (Senior System Engineer)",
@@ -1746,7 +1757,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Technical Workstream Lead - Requirement to Inventory",
@@ -1757,7 +1768,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Enterprise Architect - ERP",
@@ -1768,7 +1779,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Backend Engineer, Speech Recognition",
@@ -1779,7 +1790,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": true,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Reward Analytics Manager",
@@ -1790,7 +1801,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Registered Hearing Aid Practitioner or Audiologist - Multi-Site Floater",
@@ -1801,7 +1812,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Hearing Instrument Specialist or Audiologist",
@@ -1812,7 +1823,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Student Assistant - Rexton and Tactical Brands Global Marketing",
@@ -1823,7 +1834,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Manufacturing Intern",
@@ -1834,7 +1845,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Software Engineer",
@@ -1845,7 +1856,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Commissioning Engineer",
@@ -1856,7 +1867,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Join Corti's Talent Community",
@@ -1867,7 +1878,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Customer Success Manager - 1 Year Maternity Cover, Jutland Denmark",
@@ -1878,7 +1889,7 @@
    "category": "Medical & safety-critical AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Firmware Engineer (Embedded Linux)",
@@ -1889,7 +1900,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Hardware Engineer",
@@ -1900,7 +1911,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Operatør - Aftenhold, Kabelproduktionen, Terma A/S",
@@ -1911,7 +1922,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Experienced Materials & Process Specialist, Terma A/S",
@@ -1922,7 +1933,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "System Engineer, Weibel Scientific A/S",
@@ -1933,7 +1944,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "System Architect, Weibel Scientific A/S",
@@ -1944,7 +1955,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "System Safety Engineer, Weibel Scientific A/S",
@@ -1955,7 +1966,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Studenter medhjælper - Audiologi",
@@ -1966,7 +1977,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Manager, Global Performance Management - 18 months fixed-term contract (m/f)",
@@ -1977,7 +1988,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Manager, Learning & Workforce Capability (m/f)",
@@ -1988,7 +1999,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "CMDB & Configuration Management Manager",
@@ -1999,7 +2010,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Specialist, Database Administration",
@@ -2010,7 +2021,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Accounts Recievable Officer-12 month contract",
@@ -2021,7 +2032,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Sähkösuunnittelija (Senior System Engineer), Power Distribution",
@@ -2032,7 +2043,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Channel Business Manager",
@@ -2043,7 +2054,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Technical Workstream Lead - Order to Cash",
@@ -2054,7 +2065,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Technical Workstream Lead - Procure to Pay",
@@ -2065,7 +2076,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Product Engineer, Weibel Scientific A/S",
@@ -2076,7 +2087,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Open sollicitatie",
@@ -2087,7 +2098,7 @@
    "category": "Optimization & verification",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Regulatory Affairs Executive",
@@ -2098,7 +2109,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Audiologist/Audiometrist-Gosford",
@@ -2109,7 +2120,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Graduateprogram: Associate, Strategic Finance",
@@ -2120,7 +2131,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Technical Support Professional with English, and French or Italian",
@@ -2131,7 +2142,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Commercial Integration Manager",
@@ -2142,7 +2153,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Software Engineer (Product)",
@@ -2153,7 +2164,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "CDA - Communicative Disorders Assistant",
@@ -2164,7 +2175,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Talent Acquisition Specialist, Germany",
@@ -2175,7 +2186,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Global Process Governance Analyst",
@@ -2186,7 +2197,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior AI Specialist",
@@ -2197,7 +2208,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": true,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "AI & Agentic Solution Architect",
@@ -2208,7 +2219,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": true,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Product Registration Specialist",
@@ -2219,7 +2230,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Customer Care Coordinator-Midland",
@@ -2230,7 +2241,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Inventory and Purchasing Lead",
@@ -2241,7 +2252,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Project Engineer",
@@ -2252,7 +2263,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Pääsuunnittelija (Lead Engineer), Hydropower",
@@ -2263,7 +2274,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Sähkösuunnittelija (Senior System Engineer), Hydropower",
@@ -2274,7 +2285,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Technical Support Professional with English and French / Italian",
@@ -2285,7 +2296,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Software Engineer (Mobile)",
@@ -2296,7 +2307,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Sales Support Representative",
@@ -2307,7 +2318,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Lead Engineer, Electroacoustic Design",
@@ -2318,7 +2329,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Assistente de Atendimento ao Cliente - Widex Aveiro e São João da Madeira",
@@ -2329,7 +2340,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Data Architect",
@@ -2340,7 +2351,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Audiology Trainer",
@@ -2351,7 +2362,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Accountant",
@@ -2362,7 +2373,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Salesforce Solution Architect",
@@ -2373,7 +2384,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Global Product Manager Downstream, EndoIntelligence",
@@ -2384,7 +2395,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Research Engineer, Model Training",
@@ -2395,18 +2406,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": true,
-   "first_seen": ""
-  },
-  {
-   "title": "Senior Electronics Hardware Engineer, Weibel Scientific A/S",
-   "url": "https://www.jobindex.dk/vis-job/h1719555",
-   "location": "Denmark",
-   "posted": "2026-11-25",
-   "company": "Weibel Scientific",
-   "category": "Medical & safety-critical AI",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Lead Engineer, Systems Engineering",
@@ -2417,7 +2417,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Embedded Software Developer(Embedded Linux)",
@@ -2428,18 +2428,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Scrum Master",
-   "url": "https://jobs.ambu.com/job/Scrum-Master/10762-en_GB",
-   "location": "Augsburg, DE, Denmark Germany",
-   "posted": "2026-11-24",
-   "company": "Ambu",
-   "category": "Medical & safety-critical AI",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Embedded Software Developer (Embedded Linux)",
@@ -2450,7 +2439,18 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Scrum Master",
+   "url": "https://jobs.ambu.com/job/Scrum-Master/10762-en_GB",
+   "location": "Augsburg, DE, Denmark Germany",
+   "posted": "2026-11-24",
+   "company": "Ambu",
+   "category": "Medical & safety-critical AI",
+   "dk": true,
+   "relevant": false,
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Staff System Engineer, Digital & AI transformation",
@@ -2461,7 +2461,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": true,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Process Development Engineer",
@@ -2472,7 +2472,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Customer Care Coordinator-Kadina",
@@ -2483,7 +2483,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Brand Lead-12 month contract",
@@ -2494,7 +2494,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Product Support Specialist (Tier 2)",
@@ -2505,7 +2505,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Manager, EMEA Order Management",
@@ -2516,7 +2516,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "EMEA Order Management Representative - Maternity Cover",
@@ -2527,7 +2527,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Human Resources Business Partner",
@@ -2538,7 +2538,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Audiologista Sénior - Grande Lisboa",
@@ -2549,7 +2549,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Projektingenjör",
@@ -2560,7 +2560,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Młodszy Pracownik / Młodsza Pracowniczka Produkcji",
@@ -2571,7 +2571,7 @@
    "category": "Medical & safety-critical AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Machine Learning Engineer",
@@ -2582,7 +2582,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": true,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Sales & Reception Coordinator",
@@ -2593,7 +2593,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Field Operations Specialist",
@@ -2604,7 +2604,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Student assistant, Quality Assurance - Golf tester",
@@ -2615,7 +2615,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Summer Trainee (office employees)",
@@ -2626,7 +2626,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Agile Coach",
@@ -2637,7 +2637,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Product Marketing & Intelligence Manager",
@@ -2648,7 +2648,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "SEO & AI Search Specialist",
@@ -2659,7 +2659,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": true,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Audiologist-Dunedin",
@@ -2670,7 +2670,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "DevOps Engineer to drive MLOps",
@@ -2681,7 +2681,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Service Excellence Exception Management",
@@ -2692,7 +2692,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior FPGA Engineer",
@@ -2703,7 +2703,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Business Development Manager UK",
@@ -2714,7 +2714,7 @@
    "category": "Medical & safety-critical AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Business Development Director UK",
@@ -2725,7 +2725,7 @@
    "category": "Medical & safety-critical AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Software Engineer (Fleet)",
@@ -2736,7 +2736,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Student Assistant – Range Golf Product & Business Development",
@@ -2747,7 +2747,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Trackman Range Inside Sales Representative",
@@ -2758,7 +2758,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Trackman Range Sales Manager, Pacific",
@@ -2769,7 +2769,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Trackman Range Sales Manager, Great Lakes",
@@ -2780,7 +2780,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Trackman Range Sales Manager, Upper Midwest",
@@ -2791,7 +2791,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Trackman Range Sales Manager, Southeast",
@@ -2802,7 +2802,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Trackman Range Sales Manager, Central Atlantic",
@@ -2813,7 +2813,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Customer Service Specialist",
@@ -2824,7 +2824,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Key Account Manager, DACH",
@@ -2835,7 +2835,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Solution Architect",
@@ -2846,7 +2846,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Customer Service Specialist - Diamond Sports Support",
@@ -2857,7 +2857,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Sales Representative, Thailand",
@@ -2868,7 +2868,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Global Process Lead - Software Development",
@@ -2879,7 +2879,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Global Process Lead - Product Design and Engineering Data",
@@ -2890,7 +2890,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Inside Channel Manager",
@@ -2901,7 +2901,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "AI Algorithm Developer – Video Analytics & AI",
@@ -2912,7 +2912,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": true,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Global Bid Specialist, EMEA & APAC focus",
@@ -2923,7 +2923,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Software Engineer (Product Backend)",
@@ -2934,7 +2934,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "AI Research Scientist / Engineer – Generative World Models",
@@ -2945,7 +2945,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": true,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Hearing Aid Practitioner or Audiologist - FT or PT",
@@ -2956,7 +2956,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Solution Engineer",
@@ -2967,7 +2967,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Product Marketing Manager",
@@ -2978,7 +2978,7 @@
    "category": "Medical & safety-critical AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Audiologist",
@@ -2989,7 +2989,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Head of Revenue Operations",
@@ -3000,7 +3000,7 @@
    "category": "Medical & safety-critical AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Director of Regulatory Compliance, SNF",
@@ -3011,7 +3011,7 @@
    "category": "Medical & safety-critical AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Product Support Associate - Mexico",
@@ -3022,7 +3022,7 @@
    "category": "Medical & safety-critical AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Automation & DevOps Infrastructure Engineer (Platform & Reliability)",
@@ -3033,7 +3033,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Technical Product Manager",
@@ -3044,7 +3044,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Junior Environmental Artist",
@@ -3055,7 +3055,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Customer Success Manager, US",
@@ -3066,7 +3066,7 @@
    "category": "Medical & safety-critical AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "HSEQ Specialist",
@@ -3077,7 +3077,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Quality Engineer",
@@ -3088,7 +3088,7 @@
    "category": "Medical & safety-critical AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Inside Channel Manager, Sydney",
@@ -3099,7 +3099,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Key Account Manager, North India",
@@ -3110,7 +3110,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Global Product Manager, Downstream, ENT",
@@ -3121,7 +3121,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Global Process Owner, Procure to Pay, ERP Transformation",
@@ -3132,7 +3132,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Global Business Owner, Global Procurement, ERP, QMS & PLM Transformation",
@@ -3143,7 +3143,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Teknisk Projektledare Elkraft",
@@ -3154,7 +3154,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Elkonstruktör Vattenkraftanläggningar",
@@ -3165,7 +3165,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Product Security Engineer",
@@ -3176,7 +3176,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "C# /.NET Software Developer – Team Sport Application",
@@ -3187,7 +3187,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Strategy & Operations Manager/Associate",
@@ -3198,7 +3198,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Finance Systems Engineer",
@@ -3209,7 +3209,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Data Science & BI Developer",
@@ -3220,7 +3220,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": true,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "NPI Engineer (Process Development)",
@@ -3231,7 +3231,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Brand Designer",
@@ -3242,7 +3242,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "HIS or Audiologist - Contract",
@@ -3253,7 +3253,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Product Manager, Insights",
@@ -3264,7 +3264,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Junior Sales Engineer",
@@ -3275,7 +3275,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Head of Sales - Senior Living, U.S.",
@@ -3286,7 +3286,7 @@
    "category": "Medical & safety-critical AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Software Engineer (Frontend)",
@@ -3297,7 +3297,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Global Business Owner, Global Supply Chain, ERP, QMS & PLM Transformation",
@@ -3308,7 +3308,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Discovery Engineer - Digital",
@@ -3319,7 +3319,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "GTM Engineer",
@@ -3330,7 +3330,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Hearing Instrument Specialist / Audiologist",
@@ -3341,7 +3341,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Chef de produit - Widex H/F",
@@ -3352,7 +3352,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Global Process Owner, Order to Cash, ERP Transformation",
@@ -3363,7 +3363,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Global Process Owner, Requirement to Inventory, ERP Transformation",
@@ -3374,7 +3374,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Site Supervisor",
@@ -3385,7 +3385,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Customer Success Manager - Southwest Europe",
@@ -3396,7 +3396,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Business Development Director",
@@ -3407,7 +3407,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Audiologist or Registered Hearing Aid Practitioner - 2-3 month contract",
@@ -3418,7 +3418,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Student Assistant, Software Quality Assurance",
@@ -3429,7 +3429,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Functional Program Director, ERP Transformation (Global Operations)",
@@ -3440,7 +3440,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "VP Sales, Europe",
@@ -3451,7 +3451,7 @@
    "category": "Medical & safety-critical AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Information Security & Compliance Manager",
@@ -3462,7 +3462,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Enterprise Account Executive",
@@ -3473,7 +3473,7 @@
    "category": "Medical & safety-critical AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Hearing Instrument Specialist or Audiologist - Relocation Package",
@@ -3484,7 +3484,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Finance Process Specialist",
@@ -3495,7 +3495,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "US Marketing Lead",
@@ -3506,7 +3506,7 @@
    "category": "Medical & safety-critical AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "VP Sales, Europe",
@@ -3517,7 +3517,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Inside Channel Manager, Victoria",
@@ -3528,7 +3528,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Business Development Representative",
@@ -3539,7 +3539,7 @@
    "category": "Medical & safety-critical AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "PLM Technical Workstream Lead",
@@ -3550,7 +3550,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Data Engineer",
@@ -3561,7 +3561,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Cloud DevOps Engineer",
@@ -3572,7 +3572,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Engineer, Test Development-Hardware",
@@ -3583,7 +3583,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Software Engineer (Backend)",
@@ -3594,7 +3594,7 @@
    "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Commercial Manager (BTB resellers) H/F/D–",
@@ -3605,7 +3605,7 @@
    "category": "Medical & safety-critical AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Erfaren elektronikprofil med ledelsespotentiale",
@@ -3616,7 +3616,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Student Assistant, Quality Assurance - Golf Application",
@@ -3627,7 +3627,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "US Golf Simulator Installation Specialist",
@@ -3638,7 +3638,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Chef de projet Marketing H/F",
@@ -3649,7 +3649,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Voyage Optimisation Analyst",
@@ -3660,7 +3660,7 @@
    "category": "Optimization & verification",
    "dk": false,
    "relevant": true,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Sales & Key Account Manager",
@@ -3671,7 +3671,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Voyage Optimisation Specialist",
@@ -3682,7 +3682,7 @@
    "category": "Optimization & verification",
    "dk": false,
    "relevant": true,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Hearing Aid Practitioner or Audiologist",
@@ -3693,7 +3693,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Customer Support Consultant - Foreign languages - Pool",
@@ -3704,7 +3704,7 @@
    "category": "Medical & safety-critical AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Customer Experience Specialist II",
@@ -3715,7 +3715,7 @@
    "category": "Optimization & verification",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Final Thesis",
@@ -3726,7 +3726,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Don’t see any relevant positions?",
@@ -3737,7 +3737,7 @@
    "category": "Optimization & verification",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Vessel Optimisation Analyst",
@@ -3748,7 +3748,7 @@
    "category": "Optimization & verification",
    "dk": false,
    "relevant": true,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Työharjoittelu VEOn tuotannossa / Praktik i VEO produktion / Internship at the VEO factory",
@@ -3759,7 +3759,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Konstruktör kontrollanläggning",
@@ -3770,7 +3770,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Sales Representative - Japan",
@@ -3781,7 +3781,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Unsolicited Application",
@@ -3792,7 +3792,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Student Assistant - Marketing",
@@ -3803,7 +3803,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Digital Communication Assistant",
@@ -3814,7 +3814,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Project Manager: Help Us Create Our Next Big Success!",
@@ -3825,7 +3825,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Developer",
@@ -3836,7 +3836,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "​Senior Go-to-Market Excellence Manager (Maternity Cover)",
@@ -3847,7 +3847,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "IT Finance & Analytics Graduate // Demant Graduate Programme",
@@ -3858,7 +3858,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Audiology Graduate // Demant Graduate Programme",
@@ -3869,7 +3869,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Student Assistant - Audiology",
@@ -3880,7 +3880,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Mechanical Engineer",
@@ -3891,7 +3891,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Digital IC Engineer",
@@ -3902,7 +3902,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Lead, Organisational Change Management",
@@ -3913,7 +3913,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Software Engineer",
@@ -3924,7 +3924,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Student Assistant, Experience Planning",
@@ -3935,7 +3935,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Finance Graduate // Demant Graduate Programme",
@@ -3946,7 +3946,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Diagnostics Graduate // Demant Graduate Programme",
@@ -3957,7 +3957,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Engineering Graduate // Demant Graduate Programme",
@@ -3968,7 +3968,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Operator, Amplifier Production - night shift",
@@ -3979,7 +3979,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Hearing Specialist",
@@ -3990,7 +3990,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "IT Business Analyst",
@@ -4001,7 +4001,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Operations Graduate // Demant Graduate Programme",
@@ -4012,7 +4012,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Global Business - Hearing Care Graduate // Demant Graduate Programme",
@@ -4023,7 +4023,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Produktionstekniker",
@@ -4034,7 +4034,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "International Product Trainer",
@@ -4045,7 +4045,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Customer Acquisition Lead",
@@ -4056,7 +4056,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Student Assistant - RF Engineering (R&D)",
@@ -4067,7 +4067,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Operator SMD - day shift",
@@ -4078,7 +4078,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Head of Product Training and Audiology",
@@ -4089,7 +4089,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Product Evidence & Audiology/Communications Manager",
@@ -4100,7 +4100,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Manager, Global HR Process Owner, Performance Management & Organisation Review",
@@ -4111,7 +4111,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "AI Governance Specialist - AI Centre of Excellence, Global IT",
@@ -4122,7 +4122,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": true,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Manager, Digital Marketing",
@@ -4134,7 +4134,7 @@
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Regulatory Product Surveillance Specialist",
@@ -4146,7 +4146,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Head of Treasury, Hearing",
@@ -4158,7 +4158,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Manager - Salesforce CRM & Pricing, Digital Data & Insights (DDI), Hearing",
@@ -4170,7 +4170,7 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Manager - Salesforce Service & Platform, Digital Data & Insights (DDI), Hearing",
@@ -4182,7 +4182,19 @@
    "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
-   "first_seen": ""
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "System Software Architecture Researcher - PhD Program",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Denmark-Roskilde/System-Software-Architecture-Researcher---PhD-Program_JR2022429",
+   "location": "Denmark, Roskilde",
+   "posted": "",
+   "posted_text": "Posted 30+ Days Ago",
+   "company": "NVIDIA Denmark",
+   "category": "Optimization & verification",
+   "dk": true,
+   "relevant": true,
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Clinical Scientist",
@@ -4230,18 +4242,6 @@
    "category": "Medical & safety-critical AI",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "System Software Architecture Researcher - PhD Program",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Denmark-Roskilde/System-Software-Architecture-Researcher---PhD-Program_JR2022429",
-   "location": "Denmark, Roskilde",
-   "posted": "",
-   "posted_text": "Posted 30+ Days Ago",
-   "company": "NVIDIA Denmark",
-   "category": "Optimization & verification",
-   "dk": true,
-   "relevant": true,
    "first_seen": ""
   }
  ]
