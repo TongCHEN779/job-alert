@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Job alert</title>
+<style>
+  :root { --bg:#f7f7f5; --card:#fff; --ink:#1c1c1c; --mute:#6b6b6b; --line:#e3e3df; --acc:#1f3864; --new:#b3261e; --ok:#1e7b46; --chip:#eef1f6; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#16171a; --card:#1f2125; --ink:#ececec; --mute:#9a9a9a; --line:#33363c; --acc:#9db7ea; --new:#ff8a80; --ok:#6fd49b; --chip:#2a2e36; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.45 -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 1020px; margin: 0 auto; padding: 20px 16px 60px; }
+  h1 { font-size: 22px; margin: 0 0 2px; }
+  .sub { color: var(--mute); font-size: 13px; margin-bottom: 14px; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 12px; position:sticky; top:0; z-index:2; }
+  .bar input[type=search], .bar select { font:inherit; color:inherit; background:var(--bg); border:1px solid var(--line); border-radius:7px; padding:6px 9px; min-width:0; }
+  .bar input[type=search] { flex:1 1 180px; }
+  .bar label { display:flex; gap:5px; align-items:center; white-space:nowrap; font-size:14px; }
+  .count { margin: 12px 2px 6px; color: var(--mute); font-size: 13px; }
+  .job { display:grid; grid-template-columns: 1fr auto; gap:2px 12px; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 12px; margin-bottom:7px; }
+  .job a.t { color:var(--acc); font-weight:600; text-decoration:none; overflow-wrap:anywhere; }
+  .job a.t:hover { text-decoration:underline; }
+  .meta { color:var(--mute); font-size:13px; grid-column:1; overflow-wrap:anywhere; }
+  .when { color:var(--mute); font-size:12.5px; text-align:right; white-space:nowrap; grid-row:1 / span 2; grid-column:2; align-self:center; }
+  .tag { display:inline-block; font-size:11px; font-weight:700; border-radius:4px; padding:1px 6px; margin-right:6px; vertical-align:1px; }
+  .tag.new { background:var(--new); color:#fff; }
+  .tag.rel { background:var(--chip); color:var(--acc); }
+  details { margin-top: 26px; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 12px; }
+  summary { cursor:pointer; font-weight:600; }
+  table { border-collapse: collapse; width:100%; margin-top:8px; font-size:13.5px; }
+  th, td { text-align:left; padding:5px 8px; border-top:1px solid var(--line); vertical-align:top; }
+  th { color:var(--mute); font-weight:600; border-top:0; }
+  td.n { text-align:right; font-variant-numeric: tabular-nums; }
+  .ok { color:var(--ok); } .bad { color:var(--new); }
+  .tablewrap { overflow-x:auto; }
+  .empty { padding: 30px 0; text-align:center; color:var(--mute); }
+  a { color: var(--acc); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Job alert</h1>
+  <div class="sub" id="updated">Loading…</div>
+
+  <div class="bar">
+    <input type="search" id="q" placeholder="Search title, company, location" aria-label="Search">
+    <select id="cat" aria-label="Category"><option value="">All categories</option></select>
+    <select id="comp" aria-label="Company"><option value="">All companies</option></select>
+    <label><input type="checkbox" id="rel" checked> Relevant titles only</label>
+    <label><input type="checkbox" id="dk" checked> Denmark only</label>
+    <label><input type="checkbox" id="newonly"> New (7 days)</label>
+  </div>
+
+  <div class="count" id="count"></div>
+  <div id="list"></div>
+
+  <details>
+    <summary>Sources and coverage</summary>
+    <div class="tablewrap"><table id="src"><thead><tr><th>Company</th><th>Category</th><th>Source</th><th class="n">Open</th><th>Status</th></tr></thead><tbody></tbody></table></div>
+    <p class="sub" style="margin:10px 0 0">“jobindex” sources are a fallback search on Jobindex and can miss vacancies; use the company link to check its own careers page. “Relevant” is a keyword match on the job title only.</p>
+  </details>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl = u => /^https?:\/\//i.test(u || '') ? u : '#';
+let DATA = {jobs: [], companies: []};
+const dayMs = 864e5;
+const isNew = j => j.first_seen && (Date.now() - Date.parse(j.first_seen)) < 7 * dayMs;
+
+function render() {
+  const q = $('q').value.trim().toLowerCase(), cat = $('cat').value, comp = $('comp').value;
+  const rel = $('rel').checked, dk = $('dk').checked, newonly = $('newonly').checked;
+  const jobs = DATA.jobs.filter(j =>
+    (!cat || j.category === cat) && (!comp || j.company === comp) &&
+    (!rel || j.relevant) && (!dk || j.dk) && (!newonly || isNew(j)) &&
+    (!q || (j.title + ' ' + j.company + ' ' + j.location).toLowerCase().includes(q)));
+  $('count').textContent = jobs.length + ' of ' + DATA.jobs.length + ' open positions shown';
+  $('list').innerHTML = jobs.length ? jobs.map(j => `
+    <div class="job">
+      <div>${isNew(j) ? '<span class="tag new">NEW</span>' : ''}${j.relevant ? '<span class="tag rel">match</span>' : ''}<a class="t" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener noreferrer">${esc(j.title)}</a></div>
+      <div class="when">${esc(j.posted ? 'posted ' + j.posted : (j.posted_text || ''))}${j.first_seen ? '<br>seen ' + esc(j.first_seen) : ''}</div>
+      <div class="meta">${esc(j.company)} · ${esc(j.location || 'location not given')} · ${esc(j.category)}</div>
+    </div>`).join('') : '<div class="empty">No positions match these filters.</div>';
+}
+
+fetch('jobs.json?t=' + Date.now()).then(r => r.json()).then(d => {
+  DATA = d;
+  const t = new Date(d.updated);
+  $('updated').textContent = 'Last checked ' + t.toLocaleString() + ' · ' + d.companies.length + ' companies · refreshed automatically a few times a day';
+  [...new Set(d.companies.map(c => c.category))].forEach(c => $('cat').insertAdjacentHTML('beforeend', `<option>${esc(c)}</option>`));
+  d.companies.map(c => c.name).sort().forEach(c => $('comp').insertAdjacentHTML('beforeend', `<option>${esc(c)}</option>`));
+  $('src').tBodies[0].innerHTML = d.companies.map(c => `<tr>
+    <td><a href="${esc(safeUrl(c.careers))}" target="_blank" rel="noopener noreferrer">${esc(c.name)}</a><br><span class="sub">${esc(c.city)}</span></td>
+    <td>${esc(c.category)}</td><td>${esc(c.source)}</td><td class="n">${c.count}</td>
+    <td class="${c.ok ? 'ok' : 'bad'}">${c.ok ? 'ok' : 'failed: ' + esc(c.error)}</td></tr>`).join('');
+  render();
+}).catch(e => { $('updated').textContent = 'Could not load jobs.json: ' + e; });
+['q','cat','comp','rel','dk','newonly'].forEach(id => $(id).addEventListener('input', render));
+</script>
+</body>
+</html>

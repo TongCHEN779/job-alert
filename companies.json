@@ -1,0 +1,287 @@
+[
+ {
+  "name": "Oticon / Demant",
+  "category": "Edge & embedded AI",
+  "city": "Smørum",
+  "careers": "https://careers.demant.com/search/?q=&locationsearch=Denmark",
+  "source": {
+   "type": "sfrmk",
+   "base": "https://careers.demant.com",
+   "location": "Denmark"
+  }
+ },
+ {
+  "name": "GN (Hearing / Jabra)",
+  "category": "Edge & embedded AI",
+  "city": "Ballerup",
+  "careers": "https://gn.wd3.myworkdayjobs.com/GN-Careers",
+  "source": {
+   "type": "workday",
+   "host": "gn.wd3.myworkdayjobs.com",
+   "tenant": "gn",
+   "site": "GN-Careers",
+   "q": "Denmark"
+  }
+ },
+ {
+  "name": "WS Audiology",
+  "category": "Edge & embedded AI",
+  "city": "Lynge",
+  "careers": "https://careers.wsa.com/jobs",
+  "source": {
+   "type": "teamtailor",
+   "base": "https://careers.wsa.com"
+  }
+ },
+ {
+  "name": "TrackMan",
+  "category": "Edge & embedded AI",
+  "city": "Vedbæk",
+  "careers": "https://careers.trackman.com/",
+  "source": {
+   "type": "recruitee",
+   "slug": "trackman"
+  }
+ },
+ {
+  "name": "Bang & Olufsen",
+  "category": "Edge & embedded AI",
+  "city": "Struer",
+  "careers": "https://www.bang-olufsen.com/en/dk/story/careers",
+  "source": {
+   "type": "jobindex",
+   "q": "\"Bang & Olufsen\"",
+   "match": "bang\\s*(&|og|and)\\s*olufsen"
+  }
+ },
+ {
+  "name": "Hottinger Brüel & Kjær",
+  "category": "Edge & embedded AI",
+  "city": "Virum",
+  "careers": "https://www.hbkworld.com/en/about/careers",
+  "source": {
+   "type": "jobindex",
+   "q": "\"Brüel & Kjær\"",
+   "match": "br(ü|u)el|hbk|hottinger"
+  }
+ },
+ {
+  "name": "Veo Technologies",
+  "category": "Edge & embedded AI",
+  "city": "København",
+  "careers": "https://veo.teamtailor.com/jobs",
+  "source": {
+   "type": "teamtailor",
+   "base": "https://veo.teamtailor.com"
+  }
+ },
+ {
+  "name": "Milestone Systems",
+  "category": "Edge & embedded AI",
+  "city": "Brøndby",
+  "careers": "https://www.milestonesys.com/careers",
+  "source": {
+   "type": "oracle",
+   "host": "fa-ewto-saasfaprod1.fa.ocs.oraclecloud.com",
+   "site": "CX_1001"
+  }
+ },
+ {
+  "name": "EPOS",
+  "category": "Edge & embedded AI",
+  "city": "Ballerup",
+  "careers": "https://www.eposaudio.com/en-us/about-epos/careers/",
+  "source": {
+   "type": "jobindex",
+   "q": "\"EPOS\" audio",
+   "match": "\\bEPOS\\b"
+  }
+ },
+ {
+  "name": "Radiometer",
+  "category": "Medical & safety-critical AI",
+  "city": "Brønshøj",
+  "careers": "https://jobs.danaher.com/global/en/radiometer",
+  "source": {
+   "type": "workday",
+   "host": "danaher.wd1.myworkdayjobs.com",
+   "tenant": "danaher",
+   "site": "DanaherJobs",
+   "q": "Radiometer Denmark"
+  }
+ },
+ {
+  "name": "Ambu",
+  "category": "Medical & safety-critical AI",
+  "city": "Ballerup",
+  "careers": "https://jobs.ambu.com/search?searchResultView=LIST",
+  "source": {
+   "type": "sfunified",
+   "base": "https://jobs.ambu.com",
+   "location": "Denmark"
+  }
+ },
+ {
+  "name": "3Shape",
+  "category": "Medical & safety-critical AI",
+  "city": "København",
+  "careers": "https://3shape.teamtailor.com/jobs",
+  "source": {
+   "type": "teamtailor",
+   "base": "https://3shape.teamtailor.com"
+  }
+ },
+ {
+  "name": "BK Medical (GE HealthCare)",
+  "category": "Medical & safety-critical AI",
+  "city": "Herlev",
+  "careers": "https://careers.gehealthcare.com/",
+  "source": {
+   "type": "workday",
+   "host": "gehc.wd5.myworkdayjobs.com",
+   "tenant": "gehc",
+   "site": "GEHC_ExternalSite",
+   "q": "Denmark"
+  }
+ },
+ {
+  "name": "Corti",
+  "category": "Medical & safety-critical AI",
+  "city": "København",
+  "careers": "https://jobs.ashbyhq.com/corti",
+  "source": {
+   "type": "ashby",
+   "slug": "corti"
+  }
+ },
+ {
+  "name": "Visiopharm",
+  "category": "Medical & safety-critical AI",
+  "city": "Hørsholm",
+  "careers": "https://visiopharm.com/about-us/careers/",
+  "source": {
+   "type": "jobindex",
+   "q": "Visiopharm",
+   "match": "visiopharm"
+  }
+ },
+ {
+  "name": "Teton.ai",
+  "category": "Medical & safety-critical AI",
+  "city": "København",
+  "careers": "https://jobs.ashbyhq.com/teton",
+  "source": {
+   "type": "ashby",
+   "slug": "teton"
+  }
+ },
+ {
+  "name": "Cerebriu",
+  "category": "Medical & safety-critical AI",
+  "city": "København",
+  "careers": "https://www.cerebriu.com/",
+  "source": {
+   "type": "jobindex",
+   "q": "Cerebriu",
+   "match": "cerebriu"
+  }
+ },
+ {
+  "name": "Terma",
+  "category": "Medical & safety-critical AI",
+  "city": "Aarhus / Herlev",
+  "careers": "https://www.terma.com/join-us/apply-for-a-job/",
+  "source": {
+   "type": "jobindex",
+   "q": "\"Terma A/S\"",
+   "match": "\\bterma\\b"
+  }
+ },
+ {
+  "name": "Weibel Scientific",
+  "category": "Medical & safety-critical AI",
+  "city": "Allerød",
+  "careers": "https://www.weibelradars.com/careers/job-opportunities/",
+  "source": {
+   "type": "jobindex",
+   "q": "\"Weibel Scientific\"",
+   "match": "weibel"
+  }
+ },
+ {
+  "name": "Synopsys Denmark",
+  "category": "Optimization & verification",
+  "city": "København",
+  "careers": "https://careers.synopsys.com/search-jobs/Denmark",
+  "source": {
+   "type": "jobindex",
+   "q": "Synopsys",
+   "match": "synopsys"
+  }
+ },
+ {
+  "name": "NVIDIA Denmark",
+  "category": "Optimization & verification",
+  "city": "Roskilde",
+  "careers": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite?q=Denmark",
+  "source": {
+   "type": "workday",
+   "host": "nvidia.wd5.myworkdayjobs.com",
+   "tenant": "nvidia",
+   "site": "NVIDIAExternalCareerSite",
+   "q": "Denmark"
+  }
+ },
+ {
+  "name": "Quantum Foundry Copenhagen",
+  "category": "Optimization & verification",
+  "city": "København",
+  "careers": "https://qfc.recruitee.com/",
+  "source": {
+   "type": "recruitee",
+   "slug": "qfc"
+  }
+ },
+ {
+  "name": "Kvantify",
+  "category": "Optimization & verification",
+  "city": "København",
+  "careers": "https://www.kvantify.com/",
+  "source": {
+   "type": "jobindex",
+   "q": "Kvantify",
+   "match": "kvantify"
+  }
+ },
+ {
+  "name": "Sparrow Quantum",
+  "category": "Optimization & verification",
+  "city": "København",
+  "careers": "https://sparrowquantum.com/careers",
+  "source": {
+   "type": "teamtailor",
+   "base": "https://sparrowquantum-1750238140.teamtailor.com"
+  }
+ },
+ {
+  "name": "ZeroNorth",
+  "category": "Optimization & verification",
+  "city": "København",
+  "careers": "https://careers.zeronorth.com/jobs",
+  "source": {
+   "type": "teamtailor",
+   "base": "https://careers.zeronorth.com"
+  }
+ },
+ {
+  "name": "Napatech",
+  "category": "Optimization & verification",
+  "city": "Søborg",
+  "careers": "https://www.napatech.com/careers/open-positions/",
+  "source": {
+   "type": "jobindex",
+   "q": "Napatech",
+   "match": "napatech"
+  }
+ }
+]
