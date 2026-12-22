@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:23:58Z",
+ "updated": "2026-12-22T07:30:18Z",
  "companies": [
   {
    "name": "Oticon / Demant",
@@ -127,8 +127,8 @@
    "city": "Herlev",
    "careers": "https://careers.gehealthcare.com/",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "error": "",
    "count": 5
   },
   {
@@ -317,9 +317,9 @@
    "city": "Bagsværd / Lyngby",
    "careers": "https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "count": 33
+   "ok": true,
+   "error": "",
+   "count": 32
   },
   {
    "name": "Danske Bank",
@@ -347,8 +347,8 @@
    "city": "Hellerup",
    "careers": "https://saxobank.wd3.myworkdayjobs.com/CareeratSaxoBank",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "error": "",
    "count": 56
   },
   {
@@ -8874,18 +8874,6 @@
    "company": "Novonesis",
    "category": "Pharma data science",
    "dk": false,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Laboratory technician (laborant) in Animal Biosolutions Scientific Support, Novonesis",
-   "url": "https://novonesis.wd103.myworkdayjobs.com/en-US/Novonesis_Careers/job/Lyngby/Laboratory-technician--laborant--in-Animal-Biosolutions-Scientific-Support--Novonesis_JR114459",
-   "location": "Lyngby",
-   "posted": "",
-   "posted_text": "Posted 12 Days Ago",
-   "company": "Novonesis",
-   "category": "Pharma data science",
-   "dk": true,
    "relevant": false,
    "first_seen": ""
   },
