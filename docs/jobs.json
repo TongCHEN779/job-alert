@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:12:23Z",
+ "updated": "2026-12-23T07:30:17Z",
  "companies": [
   {
    "name": "Oticon / Demant",
@@ -17,9 +17,9 @@
    "city": "Ballerup",
    "careers": "https://gn.wd3.myworkdayjobs.com/GN-Careers",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "count": 6
+   "ok": true,
+   "error": "",
+   "count": 5
   },
   {
    "name": "WS Audiology",
@@ -97,8 +97,8 @@
    "city": "Brønshøj",
    "careers": "https://jobs.danaher.com/global/en/radiometer",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "error": "",
    "count": 12
   },
   {
@@ -207,8 +207,8 @@
    "city": "Roskilde",
    "careers": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite?q=Denmark",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "error": "",
    "count": 1
   },
   {
@@ -317,9 +317,9 @@
    "city": "Bagsværd / Lyngby",
    "careers": "https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "count": 33
+   "ok": true,
+   "error": "",
+   "count": 32
   },
   {
    "name": "Danske Bank",
@@ -347,9 +347,9 @@
    "city": "Hellerup",
    "careers": "https://saxobank.wd3.myworkdayjobs.com/CareeratSaxoBank",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "count": 56
+   "ok": true,
+   "error": "",
+   "count": 57
   },
   {
    "name": "Danmarks Nationalbank",
@@ -483,6 +483,30 @@
   }
  ],
  "jobs": [
+  {
+   "title": "Business Analyst",
+   "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Gurugram/Business-Analyst_R-19799",
+   "location": "Gurugram",
+   "posted": "",
+   "posted_text": "Posted Today",
+   "company": "Saxo Bank",
+   "category": "Finance & fintech",
+   "dk": false,
+   "relevant": false,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "title": "C++ Software Engineer, Price Distribution",
+   "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Headquarters/C---Software-Engineer--Price-Distribution_R-19708",
+   "location": "Headquarters",
+   "posted": "",
+   "posted_text": "Posted Today",
+   "company": "Saxo Bank",
+   "category": "Finance & fintech",
+   "dk": false,
+   "relevant": false,
+   "first_seen": "2026-12-23"
+  },
   {
    "title": "Sales & Reception Coordinator",
    "url": "https://careersusa.wsa.com/jobs/8935167-sales-reception-coordinator",
@@ -8456,18 +8480,6 @@
    "first_seen": ""
   },
   {
-   "title": "Head of Treasury, Hearing",
-   "url": "https://gn.wd3.myworkdayjobs.com/en-US/GN-Careers/job/Ballerup/Head-of-Treasury--Hearing_R30967",
-   "location": "Ballerup",
-   "posted": "",
-   "posted_text": "Posted 12 Days Ago",
-   "company": "GN (Hearing / Jabra)",
-   "category": "Edge & embedded AI",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
    "title": "Manager - Salesforce CRM & Pricing, Digital Data & Insights (DDI), Hearing",
    "url": "https://gn.wd3.myworkdayjobs.com/en-US/GN-Careers/job/Ballerup/Manager---Salesforce-CRM---Pricing--Digital-Data---Insights--DDI---Hearing_R31012",
    "location": "Ballerup",
@@ -9044,18 +9056,6 @@
    "first_seen": ""
   },
   {
-   "title": "Regulatory Systems & Data Specialist, Novonesis, Hørsholm",
-   "url": "https://novonesis.wd103.myworkdayjobs.com/en-US/Novonesis_Careers/job/Hrsholm-Gammel-Venlighedsvej/Regulatory-Systems---Data-Specialist--Novonesis--Hrsholm_JR114358",
-   "location": "Hørsholm, Gammel Venlighedsvej",
-   "posted": "",
-   "posted_text": "Posted 13 Days Ago",
-   "company": "Novonesis",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
    "title": "Global Finance Graduate, Novonesis",
    "url": "https://novonesis.wd103.myworkdayjobs.com/en-US/Novonesis_Careers/job/Lyngby/Global-Finance-Graduate--Novonesis_JR114572",
    "location": "Lyngby",
@@ -9347,18 +9347,6 @@
    "title": "Senior Pension Product Manager, Danish Pensions",
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Headquarters/Senior-Product-Manager--DK-Pension_R-19565",
    "location": "Headquarters",
-   "posted": "",
-   "posted_text": "Posted 21 Days Ago",
-   "company": "Saxo Bank",
-   "category": "Finance & fintech",
-   "dk": false,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "People Operations Specialist",
-   "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Gurugram/People-Operations-Specialist_R-19748",
-   "location": "Gurugram",
    "posted": "",
    "posted_text": "Posted 21 Days Ago",
    "company": "Saxo Bank",
