@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:30:21Z",
+ "updated": "2026-12-23T20:14:55Z",
  "companies": [
   {
    "name": "Oticon / Demant",
@@ -17,8 +17,8 @@
    "city": "Ballerup",
    "careers": "https://gn.wd3.myworkdayjobs.com/GN-Careers",
    "source": "workday",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "count": 5
   },
   {
@@ -47,8 +47,8 @@
    "city": "Struer",
    "careers": "https://www.bang-olufsen.com/en/dk/story/careers",
    "source": "jobindex",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
    "count": 1
   },
   {
@@ -57,8 +57,8 @@
    "city": "Virum",
    "careers": "https://www.hbkworld.com/en/about/careers",
    "source": "jobindex",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
    "count": 0
   },
   {
@@ -87,8 +87,8 @@
    "city": "Ballerup",
    "careers": "https://www.eposaudio.com/en-us/about-epos/careers/",
    "source": "jobindex",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
    "count": 0
   },
   {
@@ -147,8 +147,8 @@
    "city": "Hørsholm",
    "careers": "https://visiopharm.com/about-us/careers/",
    "source": "jobindex",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
    "count": 0
   },
   {
@@ -167,8 +167,8 @@
    "city": "København",
    "careers": "https://www.cerebriu.com/",
    "source": "jobindex",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
    "count": 0
   },
   {
@@ -177,8 +177,8 @@
    "city": "Aarhus / Herlev",
    "careers": "https://www.terma.com/join-us/apply-for-a-job/",
    "source": "jobindex",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
    "count": 17
   },
   {
@@ -187,8 +187,8 @@
    "city": "Allerød",
    "careers": "https://www.weibelradars.com/careers/job-opportunities/",
    "source": "jobindex",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
    "count": 20
   },
   {
@@ -197,8 +197,8 @@
    "city": "København",
    "careers": "https://careers.synopsys.com/search-jobs/Denmark",
    "source": "jobindex",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
    "count": 0
   },
   {
@@ -227,8 +227,8 @@
    "city": "København",
    "careers": "https://www.kvantify.com/",
    "source": "jobindex",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
    "count": 0
   },
   {
@@ -257,8 +257,8 @@
    "city": "Søborg",
    "careers": "https://www.napatech.com/careers/open-positions/",
    "source": "jobindex",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
    "count": 0
   },
   {
@@ -269,7 +269,7 @@
    "source": "sfrmk",
    "ok": true,
    "error": "",
-   "count": 193
+   "count": 194
   },
   {
    "name": "Lundbeck",
@@ -277,8 +277,8 @@
    "city": "Valby",
    "careers": "https://www.lundbeck.com/global/careers/your-job/job-opportunities",
    "source": "jobindex",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
    "count": 8
   },
   {
@@ -287,8 +287,8 @@
    "city": "Ballerup",
    "careers": "https://www.leo-pharma.com/",
    "source": "jobindex",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
    "count": 7
   },
   {
@@ -297,8 +297,8 @@
    "city": "København",
    "careers": "https://careers.genmab.com/global/en",
    "source": "jobindex",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
    "count": 0
   },
   {
@@ -307,8 +307,8 @@
    "city": "Søborg",
    "careers": "https://www.zealandpharma.com/",
    "source": "jobindex",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
    "count": 0
   },
   {
@@ -337,8 +337,8 @@
    "city": "København",
    "careers": "https://www.nordea.com/en/careers/open-jobs",
    "source": "jobindex",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
    "count": 1
   },
   {
@@ -347,8 +347,8 @@
    "city": "Hellerup",
    "careers": "https://saxobank.wd3.myworkdayjobs.com/CareeratSaxoBank",
    "source": "workday",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "count": 59
   },
   {
@@ -367,8 +367,8 @@
    "city": "København",
    "careers": "https://www.simcorp.com/",
    "source": "jobindex",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
    "count": 0
   },
   {
@@ -407,8 +407,8 @@
    "city": "Kgs. Lyngby",
    "careers": "https://jobs.careers.microsoft.com/global/en/search?lc=Denmark",
    "source": "jobindex",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
    "count": 0
   },
   {
@@ -417,8 +417,8 @@
    "city": "København",
    "careers": "https://www.google.com/about/careers/applications/jobs/results/?location=Denmark",
    "source": "jobindex",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
    "count": 0
   },
   {
@@ -437,8 +437,8 @@
    "city": "København",
    "careers": "https://unity.com/careers",
    "source": "jobindex",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
    "count": 0
   },
   {
@@ -457,8 +457,8 @@
    "city": "København",
    "careers": "https://www.dalux.com/careers/",
    "source": "jobindex",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
    "count": 1
   },
   {
@@ -477,12 +477,78 @@
    "city": "København",
    "careers": "https://2021.ai/",
    "source": "jobindex",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
    "count": 0
   }
  ],
  "jobs": [
+  {
+   "title": "Medical Front Office Coordinator-White Plains",
+   "url": "https://careersusa.wsa.com/jobs/8941370-medical-front-office-coordinator-white-plains",
+   "location": "White Plains, United States",
+   "posted": "2026-12-23",
+   "company": "WS Audiology",
+   "category": "Edge & embedded AI",
+   "dk": false,
+   "relevant": false,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "title": "Medical Front Office Coordinator-Woodruff, CA",
+   "url": "https://careersusa.wsa.com/jobs/8941362-medical-front-office-coordinator-woodruff-ca",
+   "location": "Lakewood, United States",
+   "posted": "2026-12-23",
+   "company": "WS Audiology",
+   "category": "Edge & embedded AI",
+   "dk": false,
+   "relevant": false,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "title": "Hearing Care Provider- Columbus Circle",
+   "url": "https://careersusa.wsa.com/jobs/8941329-hearing-care-provider-columbus-circle",
+   "location": "New York, United States",
+   "posted": "2026-12-23",
+   "company": "WS Audiology",
+   "category": "Edge & embedded AI",
+   "dk": false,
+   "relevant": false,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "title": "Hearing Care Provider-Big Rapids",
+   "url": "https://careersusa.wsa.com/jobs/8941129-hearing-care-provider-big-rapids",
+   "location": "Big Rapids, United States",
+   "posted": "2026-12-23",
+   "company": "WS Audiology",
+   "category": "Edge & embedded AI",
+   "dk": false,
+   "relevant": false,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "title": "Hearing Care Provider- Escondido, CA",
+   "url": "https://careersusa.wsa.com/jobs/8941115-hearing-care-provider-escondido-ca",
+   "location": "Escondido, United States",
+   "posted": "2026-12-23",
+   "company": "WS Audiology",
+   "category": "Edge & embedded AI",
+   "dk": false,
+   "relevant": false,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "title": "Medical Front Office Coordinator-Loveland",
+   "url": "https://careersusa.wsa.com/jobs/8941099-medical-front-office-coordinator-loveland",
+   "location": "Loveland, United States",
+   "posted": "2026-12-23",
+   "company": "WS Audiology",
+   "category": "Edge & embedded AI",
+   "dk": false,
+   "relevant": false,
+   "first_seen": "2026-12-23"
+  },
   {
    "title": "Hearing Care Officer",
    "url": "https://careersapac.wsa.com/jobs/8938287-hearing-care-officer",
@@ -605,9 +671,31 @@
    "first_seen": "2026-12-23"
   },
   {
+   "title": "Health & Safety Supporter",
+   "url": "https://careers.novonordisk.com/job/Kalundborg-Health-&-Safety-Supporter-Regi/1469048333/",
+   "location": "Denmark",
+   "posted": "2026-12-23",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": "2026-12-23"
+  },
+  {
    "title": "Experienced Operational Risk Manager",
    "url": "https://ejqi.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1001/job/25834",
    "location": "Copenhagen V, Denmark",
+   "posted": "2026-12-23",
+   "company": "Danske Bank",
+   "category": "Finance & fintech",
+   "dk": true,
+   "relevant": false,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "title": "Landbrugsfaglig Credit Analyst",
+   "url": "https://ejqi.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1001/job/25875",
+   "location": "Aarhus C, Denmark",
    "posted": "2026-12-23",
    "company": "Danske Bank",
    "category": "Finance & fintech",
@@ -722,17 +810,6 @@
    "company": "Novo Nordisk",
    "category": "Pharma data science",
    "dk": true,
-   "relevant": false,
-   "first_seen": "2026-12-23"
-  },
-  {
-   "title": "Sr. Digital Marketing Manager (USA Wholesale)",
-   "url": "https://careersusa.wsa.com/jobs/8758009-sr-digital-marketing-manager-usa-wholesale",
-   "location": "Woodbridge Township, United States; Hauppauge, United States",
-   "posted": "2026-11-17",
-   "company": "WS Audiology",
-   "category": "Edge & embedded AI",
-   "dk": false,
    "relevant": false,
    "first_seen": "2026-12-23"
   },
@@ -1060,8 +1137,8 @@
    "first_seen": "2026-12-22"
   },
   {
-   "title": "Regulatory Information Professional",
-   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Regulatory-Information-Professional-Capi/1468730833/",
+   "title": "Laboranter til ASAT Microbiology",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Laboranter-til-ASAT-Microbiology-Capi/1468546633/",
    "location": "Denmark",
    "posted": "2026-12-22",
    "company": "Novo Nordisk",
@@ -1071,8 +1148,8 @@
    "first_seen": "2026-12-22"
   },
   {
-   "title": "Laboranter til ASAT Microbiology",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Laboranter-til-ASAT-Microbiology-Capi/1468546633/",
+   "title": "Regulatory Information Professional",
+   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Regulatory-Information-Professional-Capi/1468730833/",
    "location": "Denmark",
    "posted": "2026-12-22",
    "company": "Novo Nordisk",
@@ -1368,17 +1445,6 @@
    "first_seen": "2026-12-22"
   },
   {
-   "title": "Service Excellence Exception Management",
-   "url": "https://careersusa.wsa.com/jobs/8758089-service-excellence-exception-management",
-   "location": "Woodbridge Township, United States",
-   "posted": "2026-11-17",
-   "company": "WS Audiology",
-   "category": "Edge & embedded AI",
-   "dk": false,
-   "relevant": false,
-   "first_seen": "2026-12-22"
-  },
-  {
    "title": "Senior Regulatory Reporting Specialist",
    "url": "https://jobs.lunar.app/jobs/8671971-senior-regulatory-reporting-specialist",
    "location": "København, Denmark; Aarhus, Denmark; Stockholm, Sweden",
@@ -1523,17 +1589,6 @@
    "first_seen": "2026-12-21"
   },
   {
-   "title": "Håndværker",
-   "url": "https://careers.novonordisk.com/job/Gentofte-H%C3%A5ndv%C3%A6rker-Capi/1468366433/",
-   "location": "Denmark",
-   "posted": "2026-12-21",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": "2026-12-21"
-  },
-  {
    "title": "Senior Data & AI Architect",
    "url": "https://careers.novonordisk.com/job/Ballerup-Senior-Data-&-AI-Architect-Capi/1468232333/",
    "location": "Denmark",
@@ -1547,6 +1602,17 @@
   {
    "title": "Project Director - Global Development Operations",
    "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Project-Director-Global-Development-Operations-Capi/1468311433/",
+   "location": "Denmark",
+   "posted": "2026-12-21",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Håndværker",
+   "url": "https://careers.novonordisk.com/job/Gentofte-H%C3%A5ndv%C3%A6rker-Capi/1468366433/",
    "location": "Denmark",
    "posted": "2026-12-21",
    "company": "Novo Nordisk",
@@ -3970,17 +4036,6 @@
    "first_seen": ""
   },
   {
-   "title": "Customer Supporter til Cash Management Advisory",
-   "url": "https://ejqi.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1001/job/25513",
-   "location": "Copenhagen K, Denmark",
-   "posted": "2026-12-14",
-   "company": "Danske Bank",
-   "category": "Finance & fintech",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
    "title": "Head of Credit Desk, Nordania Leasing, Asset finance Denmark",
    "url": "https://ejqi.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1001/job/25560",
    "location": "Birkerod, Denmark",
@@ -4784,17 +4839,6 @@
    "first_seen": ""
   },
   {
-   "title": "Senior BMS Ansvarlig til API pilotproduktion",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Senior-BMS-Ansvarlig-til-API-pilotproduktion-Capi/1464767733/",
-   "location": "Denmark",
-   "posted": "2026-12-09",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
    "title": "Sr Director, Clinical Execution Optimisation",
    "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Sr-Director%2C-Clinical-Execution-Optimisation-Capi/1464803233/",
    "location": "Denmark",
@@ -4803,6 +4847,17 @@
    "category": "Pharma data science",
    "dk": true,
    "relevant": true,
+   "first_seen": ""
+  },
+  {
+   "title": "Senior BMS Ansvarlig til API pilotproduktion",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Senior-BMS-Ansvarlig-til-API-pilotproduktion-Capi/1464767733/",
+   "location": "Denmark",
+   "posted": "2026-12-09",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
    "first_seen": ""
   },
   {
@@ -6687,28 +6742,6 @@
    "first_seen": ""
   },
   {
-   "title": "Senior Process Development Engineer",
-   "url": "https://careersapac.wsa.com/jobs/8778966-senior-process-development-engineer",
-   "location": "Singapore, Singapore",
-   "posted": "2026-11-23",
-   "company": "WS Audiology",
-   "category": "Edge & embedded AI",
-   "dk": false,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Brand Lead-12 month contract",
-   "url": "https://careersapac.wsa.com/jobs/8778162-brand-lead-12-month-contract",
-   "location": "Milton, Australia",
-   "posted": "2026-11-23",
-   "company": "WS Audiology",
-   "category": "Edge & embedded AI",
-   "dk": false,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
    "title": "Manager, EMEA Order Management",
    "url": "https://fa-ewto-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24635",
    "location": "Copenhagen, Denmark",
@@ -6716,17 +6749,6 @@
    "company": "Milestone Systems",
    "category": "Edge & embedded AI",
    "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Audiologista Sénior - Grande Lisboa",
-   "url": "https://careersemea.wsa.com/jobs/8774428-audiologista-senior-grande-lisboa",
-   "location": "Lisboa, Portugal",
-   "posted": "2026-11-20",
-   "company": "WS Audiology",
-   "category": "Edge & embedded AI",
-   "dk": false,
    "relevant": false,
    "first_seen": ""
   },
@@ -6914,17 +6936,6 @@
    "company": "Lunar",
    "category": "Finance & fintech",
    "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Audiologist-Dunedin",
-   "url": "https://careersapac.wsa.com/jobs/8758194-audiologist-dunedin",
-   "location": "Dunedin, New Zealand",
-   "posted": "2026-11-18",
-   "company": "WS Audiology",
-   "category": "Edge & embedded AI",
-   "dk": false,
    "relevant": false,
    "first_seen": ""
   },
@@ -8804,6 +8815,18 @@
    "first_seen": ""
   },
   {
+   "title": "Clinical Education Specialist - Molecular Imaging",
+   "url": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/Herlev/Clinical-Education-Specialist---Molecular-Imaging_R4050386-1",
+   "location": "2 Locations",
+   "posted": "",
+   "posted_text": "Posted Today",
+   "company": "BK Medical (GE HealthCare)",
+   "category": "Medical & safety-critical AI",
+   "dk": false,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
    "title": "Senior Clinical Scientist",
    "url": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/Herlev/Senior-Clinical-Scientist_R4050824-1",
    "location": "Herlev",
@@ -8821,18 +8844,6 @@
    "location": "HUN02-01-Budapest-Vaci Greens C",
    "posted": "",
    "posted_text": "Posted 7 Days Ago",
-   "company": "BK Medical (GE HealthCare)",
-   "category": "Medical & safety-critical AI",
-   "dk": false,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Clinical Education Specialist - Molecular Imaging",
-   "url": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/Herlev/Clinical-Education-Specialist---Molecular-Imaging_R4050386-1",
-   "location": "2 Locations",
-   "posted": "",
-   "posted_text": "Posted 12 Days Ago",
    "company": "BK Medical (GE HealthCare)",
    "category": "Medical & safety-critical AI",
    "dk": false,
