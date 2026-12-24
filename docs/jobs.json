@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:30:17Z",
+ "updated": "2026-12-24T13:12:32Z",
  "companies": [
   {
    "name": "Oticon / Demant",
@@ -17,8 +17,8 @@
    "city": "Ballerup",
    "careers": "https://gn.wd3.myworkdayjobs.com/GN-Careers",
    "source": "workday",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "count": 5
   },
   {
@@ -97,8 +97,8 @@
    "city": "Brønshøj",
    "careers": "https://jobs.danaher.com/global/en/radiometer",
    "source": "workday",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "count": 12
   },
   {
@@ -139,7 +139,7 @@
    "source": "ashby",
    "ok": true,
    "error": "",
-   "count": 5
+   "count": 6
   },
   {
    "name": "Visiopharm",
@@ -269,7 +269,7 @@
    "source": "sfrmk",
    "ok": true,
    "error": "",
-   "count": 194
+   "count": 196
   },
   {
    "name": "Lundbeck",
@@ -317,8 +317,8 @@
    "city": "Bagsværd / Lyngby",
    "careers": "https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers",
    "source": "workday",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "count": 32
   },
   {
@@ -329,7 +329,7 @@
    "source": "oracle",
    "ok": true,
    "error": "",
-   "count": 68
+   "count": 69
   },
   {
    "name": "Nordea",
@@ -349,7 +349,7 @@
    "source": "workday",
    "ok": true,
    "error": "",
-   "count": 59
+   "count": 57
   },
   {
    "name": "Danmarks Nationalbank",
@@ -399,7 +399,7 @@
    "source": "ashby",
    "ok": true,
    "error": "",
-   "count": 20
+   "count": 19
   },
   {
    "name": "Microsoft (Copenhagen)",
@@ -483,6 +483,94 @@
   }
  ],
  "jobs": [
+  {
+   "title": "Clinical Audit and Compliance Lead",
+   "url": "https://careersapac.wsa.com/jobs/8943279-clinical-audit-and-compliance-lead",
+   "location": "Milton, Australia",
+   "posted": "2026-12-24",
+   "company": "WS Audiology",
+   "category": "Edge & embedded AI",
+   "dk": false,
+   "relevant": false,
+   "first_seen": "2026-12-24"
+  },
+  {
+   "title": "Product Marketing Manager",
+   "url": "https://jobs.ashbyhq.com/corti/182c6cff-0924-4e1b-ad88-f9d3bf2d95b1",
+   "location": "London",
+   "posted": "2026-12-24",
+   "company": "Corti",
+   "category": "Medical & safety-critical AI",
+   "dk": false,
+   "relevant": false,
+   "first_seen": "2026-12-24"
+  },
+  {
+   "title": "Senior Data Engineer",
+   "url": "https://careers.zeronorth.com/jobs/8943643-senior-data-engineer",
+   "location": "Mumbai, India",
+   "posted": "2026-12-24",
+   "company": "ZeroNorth",
+   "category": "Optimization & verification",
+   "dk": false,
+   "relevant": false,
+   "first_seen": "2026-12-24"
+  },
+  {
+   "title": "Rådgiver/realkreditspecialist til Danske Bank og Realkredit Danmark i Aalborg",
+   "url": "https://ejqi.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1001/job/25874",
+   "location": "Aalborg, Denmark",
+   "posted": "2026-12-24",
+   "company": "Danske Bank",
+   "category": "Finance & fintech",
+   "dk": true,
+   "relevant": false,
+   "first_seen": "2026-12-24"
+  },
+  {
+   "title": "Project Manager",
+   "url": "https://careers.novonordisk.com/job/Hiller%C3%B8d-Project-Manager-Capi/1468112233/",
+   "location": "Denmark",
+   "posted": "2026-12-21",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": "2026-12-24"
+  },
+  {
+   "title": "Student Assistant",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Student-Assistant-Capi/1467260333/",
+   "location": "Denmark",
+   "posted": "2026-12-17",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": "2026-12-24"
+  },
+  {
+   "title": "Administrative Assistant (Maternity Cover)",
+   "url": "https://careers.novonordisk.com/job/Lyngby-Administrative-Assistant-%28Maternity-Cover%29-Capi/1459030033/",
+   "location": "Denmark",
+   "posted": "2026-12-24",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "title": "P&O Student Assistant",
+   "url": "https://careers.novonordisk.com/job/%C3%98restad-P&O-Student-Assistant-Capi/1457590133/",
+   "location": "Denmark",
+   "posted": "2026-12-24",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": "2026-12-23"
+  },
   {
    "title": "Medical Front Office Coordinator-White Plains",
    "url": "https://careersusa.wsa.com/jobs/8941370-medical-front-office-coordinator-white-plains",
@@ -594,6 +682,39 @@
    "first_seen": "2026-12-23"
   },
   {
+   "title": "Senior Manager Global Patient Advocacy",
+   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Senior-Manager-Global-Patient-Advocacy-Capi/1469008433/",
+   "location": "Denmark",
+   "posted": "2026-12-23",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "title": "Director, Clinical Learning & Capability in R&D",
+   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Director%2C-Clinical-Learning-&-Capability-in-R&D-Capi/1468966533/",
+   "location": "Denmark",
+   "posted": "2026-12-23",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "title": "Assoc Specialty Care Medical Director",
+   "url": "https://careers.novonordisk.com/job/%C3%98restad-Assoc-Specialty-Care-Medical-Director-Capi/1469000033/",
+   "location": "Denmark",
+   "posted": "2026-12-23",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": "2026-12-23"
+  },
+  {
    "title": "Senior Global Trial Professional (GTP)",
    "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Senior-Global-Trial-Professional-%28GTP%29-Capi/1468932133/",
    "location": "Denmark",
@@ -616,41 +737,8 @@
    "first_seen": "2026-12-23"
   },
   {
-   "title": "Director, Clinical Learning & Capability in R&D",
-   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Director%2C-Clinical-Learning-&-Capability-in-R&D-Capi/1468966533/",
-   "location": "Denmark",
-   "posted": "2026-12-23",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": "2026-12-23"
-  },
-  {
    "title": "Director, Operating Model Implementation in R&D",
    "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Director%2C-Operating-Model-Implementation-in-R&D-Capi/1468964433/",
-   "location": "Denmark",
-   "posted": "2026-12-23",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": "2026-12-23"
-  },
-  {
-   "title": "Assoc Specialty Care Medical Director",
-   "url": "https://careers.novonordisk.com/job/%C3%98restad-Assoc-Specialty-Care-Medical-Director-Capi/1469000033/",
-   "location": "Denmark",
-   "posted": "2026-12-23",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": "2026-12-23"
-  },
-  {
-   "title": "Senior Manager Global Patient Advocacy",
-   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Senior-Manager-Global-Patient-Advocacy-Capi/1469008433/",
    "location": "Denmark",
    "posted": "2026-12-23",
    "company": "Novo Nordisk",
@@ -748,8 +836,8 @@
    "first_seen": "2026-12-23"
   },
   {
-   "title": "Filling Professional",
-   "url": "https://careers.novonordisk.com/job/Gentofte-Filling-Professional-Capi/1467237933/",
+   "title": "Advanced Software Developer",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Advanced-Software-Developer-Capi/1467342233/",
    "location": "Denmark",
    "posted": "2026-12-17",
    "company": "Novo Nordisk",
@@ -759,8 +847,8 @@
    "first_seen": "2026-12-23"
   },
   {
-   "title": "Advanced Software Developer",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Advanced-Software-Developer-Capi/1467342233/",
+   "title": "Filling Professional",
+   "url": "https://careers.novonordisk.com/job/Gentofte-Filling-Professional-Capi/1467237933/",
    "location": "Denmark",
    "posted": "2026-12-17",
    "company": "Novo Nordisk",
@@ -798,28 +886,6 @@
    "posted": "2026-12-04",
    "company": "Ambu",
    "category": "Medical & safety-critical AI",
-   "dk": true,
-   "relevant": false,
-   "first_seen": "2026-12-23"
-  },
-  {
-   "title": "Administrative Assistant (Maternity Cover)",
-   "url": "https://careers.novonordisk.com/job/Lyngby-Administrative-Assistant-%28Maternity-Cover%29-Capi/1459030033/",
-   "location": "Denmark",
-   "posted": "2026-11-19",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": "2026-12-23"
-  },
-  {
-   "title": "P&O Student Assistant",
-   "url": "https://careers.novonordisk.com/job/%C3%98restad-P&O-Student-Assistant-Capi/1457590133/",
-   "location": "Denmark",
-   "posted": "2026-11-16",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
    "dk": true,
    "relevant": false,
    "first_seen": "2026-12-23"
@@ -873,7 +939,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Headquarters/Platform-Delivery-Manager_R-19647",
    "location": "Headquarters",
    "posted": "",
-   "posted_text": "Posted Today",
+   "posted_text": "Posted Yesterday",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -885,7 +951,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Headquarters/Senior-Concept-Designer_R-19760",
    "location": "Headquarters",
    "posted": "",
-   "posted_text": "Posted Today",
+   "posted_text": "Posted Yesterday",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -897,7 +963,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Gurugram/Business-Analyst_R-19799",
    "location": "Gurugram",
    "posted": "",
-   "posted_text": "Posted Today",
+   "posted_text": "Posted Yesterday",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -909,7 +975,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Headquarters/C---Software-Engineer--Price-Distribution_R-19708",
    "location": "Headquarters",
    "posted": "",
-   "posted_text": "Posted Yesterday",
+   "posted_text": "Posted 2 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -1104,19 +1170,8 @@
    "first_seen": "2026-12-22"
   },
   {
-   "title": "Regulatory Professional",
-   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Regulatory-Professional-Capi/1468658333/",
-   "location": "Denmark",
-   "posted": "2026-12-22",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": "2026-12-22"
-  },
-  {
-   "title": "Sr. Regulatory Professional",
-   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Sr_-Regulatory-Professional-Capi/1468651533/",
+   "title": "Laboranter til ASAT Microbiology",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Laboranter-til-ASAT-Microbiology-Capi/1468546633/",
    "location": "Denmark",
    "posted": "2026-12-22",
    "company": "Novo Nordisk",
@@ -1137,8 +1192,8 @@
    "first_seen": "2026-12-22"
   },
   {
-   "title": "Laboranter til ASAT Microbiology",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Laboranter-til-ASAT-Microbiology-Capi/1468546633/",
+   "title": "Regulatory Professional",
+   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Regulatory-Professional-Capi/1468658333/",
    "location": "Denmark",
    "posted": "2026-12-22",
    "company": "Novo Nordisk",
@@ -1150,6 +1205,17 @@
   {
    "title": "Regulatory Information Professional",
    "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Regulatory-Information-Professional-Capi/1468730833/",
+   "location": "Denmark",
+   "posted": "2026-12-22",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Sr. Regulatory Professional",
+   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Sr_-Regulatory-Professional-Capi/1468651533/",
    "location": "Denmark",
    "posted": "2026-12-22",
    "company": "Novo Nordisk",
@@ -1247,14 +1313,36 @@
    "first_seen": "2026-12-22"
   },
   {
-   "title": "Senior Pilot Scientist - Downstream Purification",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Senior-Pilot-Scientist-Downstream-Purification-Capi/1467252533/",
+   "title": "Adv Development Scientist",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Adv-Development-Scientist-Capi/1467388333/",
    "location": "Denmark",
    "posted": "2026-12-17",
    "company": "Novo Nordisk",
    "category": "Pharma data science",
    "dk": true,
    "relevant": true,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Senior Project Manager - Operations",
+   "url": "https://careers.novonordisk.com/job/Lyngby-Senior-Project-Manager-Operations-Capi/1467364233/",
+   "location": "Denmark",
+   "posted": "2026-12-17",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Finance Partner",
+   "url": "https://careers.novonordisk.com/job/Hiller%C3%B8d-Finance-Partner-Capi/1467091533/",
+   "location": "Denmark",
+   "posted": "2026-12-17",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
    "first_seen": "2026-12-22"
   },
   {
@@ -1269,8 +1357,8 @@
    "first_seen": "2026-12-22"
   },
   {
-   "title": "Adv Development Scientist",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Adv-Development-Scientist-Capi/1467388333/",
+   "title": "Senior Pilot Scientist - Downstream Purification",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Senior-Pilot-Scientist-Downstream-Purification-Capi/1467252533/",
    "location": "Denmark",
    "posted": "2026-12-17",
    "company": "Novo Nordisk",
@@ -1280,8 +1368,8 @@
    "first_seen": "2026-12-22"
   },
   {
-   "title": "Finance Partner",
-   "url": "https://careers.novonordisk.com/job/Hiller%C3%B8d-Finance-Partner-Capi/1467091533/",
+   "title": "Associate Project Manager - Operations",
+   "url": "https://careers.novonordisk.com/job/Lyngby-Associate-Project-Manager-Operations-Capi/1467360933/",
    "location": "Denmark",
    "posted": "2026-12-17",
    "company": "Novo Nordisk",
@@ -1302,28 +1390,6 @@
    "first_seen": "2026-12-22"
   },
   {
-   "title": "Kalibreringstekniker i Bagsværd",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Kalibreringstekniker-i-Bagsv%C3%A6rd-Capi/1467275233/",
-   "location": "Denmark",
-   "posted": "2026-12-17",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": "2026-12-22"
-  },
-  {
-   "title": "Senior Project Manager - Operations",
-   "url": "https://careers.novonordisk.com/job/Lyngby-Senior-Project-Manager-Operations-Capi/1467364233/",
-   "location": "Denmark",
-   "posted": "2026-12-17",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": "2026-12-22"
-  },
-  {
    "title": "Project Manager - Operations",
    "url": "https://careers.novonordisk.com/job/Lyngby-Project-Manager-Operations-Capi/1467367733/",
    "location": "Denmark",
@@ -1335,8 +1401,8 @@
    "first_seen": "2026-12-22"
   },
   {
-   "title": "Associate Project Manager - Operations",
-   "url": "https://careers.novonordisk.com/job/Lyngby-Associate-Project-Manager-Operations-Capi/1467360933/",
+   "title": "Kalibreringstekniker i Bagsværd",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Kalibreringstekniker-i-Bagsv%C3%A6rd-Capi/1467275233/",
    "location": "Denmark",
    "posted": "2026-12-17",
    "company": "Novo Nordisk",
@@ -1346,8 +1412,8 @@
    "first_seen": "2026-12-22"
   },
   {
-   "title": "Public Affairs Lead - Lokalt fokus",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Public-Affairs-Lead-Lokalt-fokus-Capi/1466936933/",
+   "title": "Manufacturing Project Manager",
+   "url": "https://careers.novonordisk.com/job/Lyngby-Manufacturing-Project-Manager-Capi/1466715233/",
    "location": "Denmark",
    "posted": "2026-12-16",
    "company": "Novo Nordisk",
@@ -1357,8 +1423,8 @@
    "first_seen": "2026-12-22"
   },
   {
-   "title": "Manufacturing Project Manager",
-   "url": "https://careers.novonordisk.com/job/Lyngby-Manufacturing-Project-Manager-Capi/1466715233/",
+   "title": "Public Affairs Lead - Lokalt fokus",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Public-Affairs-Lead-Lokalt-fokus-Capi/1466936933/",
    "location": "Denmark",
    "posted": "2026-12-16",
    "company": "Novo Nordisk",
@@ -1589,14 +1655,14 @@
    "first_seen": "2026-12-21"
   },
   {
-   "title": "Senior Data & AI Architect",
-   "url": "https://careers.novonordisk.com/job/Ballerup-Senior-Data-&-AI-Architect-Capi/1468232333/",
+   "title": "Håndværker",
+   "url": "https://careers.novonordisk.com/job/Gentofte-H%C3%A5ndv%C3%A6rker-Capi/1468366433/",
    "location": "Denmark",
    "posted": "2026-12-21",
    "company": "Novo Nordisk",
    "category": "Pharma data science",
    "dk": true,
-   "relevant": true,
+   "relevant": false,
    "first_seen": "2026-12-21"
   },
   {
@@ -1611,14 +1677,14 @@
    "first_seen": "2026-12-21"
   },
   {
-   "title": "Håndværker",
-   "url": "https://careers.novonordisk.com/job/Gentofte-H%C3%A5ndv%C3%A6rker-Capi/1468366433/",
+   "title": "Senior Data & AI Architect",
+   "url": "https://careers.novonordisk.com/job/Ballerup-Senior-Data-&-AI-Architect-Capi/1468232333/",
    "location": "Denmark",
    "posted": "2026-12-21",
    "company": "Novo Nordisk",
    "category": "Pharma data science",
    "dk": true,
-   "relevant": false,
+   "relevant": true,
    "first_seen": "2026-12-21"
   },
   {
@@ -1770,7 +1836,7 @@
    "url": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/Remote/Product-Sales-Specialist-MI--Molecular-Imaging--Denmark_R4050803-2",
    "location": "Remote",
    "posted": "",
-   "posted_text": "Posted 2 Days Ago",
+   "posted_text": "Posted 3 Days Ago",
    "company": "BK Medical (GE HealthCare)",
    "category": "Medical & safety-critical AI",
    "dk": false,
@@ -1794,7 +1860,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Headquarters/Senior-Program-Manager--Group-PMO--Maternity-Cover-_R-19737",
    "location": "Headquarters",
    "posted": "",
-   "posted_text": "Posted 2 Days Ago",
+   "posted_text": "Posted 3 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -1806,7 +1872,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Headquarters/Senior-Identity---Authentication-Engineer_R-19552-1",
    "location": "Headquarters",
    "posted": "",
-   "posted_text": "Posted 2 Days Ago",
+   "posted_text": "Posted 3 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -1920,17 +1986,6 @@
    "company": "Weibel Scientific",
    "category": "Medical & safety-critical AI",
    "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "SQL BI Developer",
-   "url": "https://careers.zeronorth.com/jobs/8916518-sql-bi-developer",
-   "location": "Thoraipakkam, India",
-   "posted": "2026-12-21",
-   "company": "ZeroNorth",
-   "category": "Optimization & verification",
-   "dk": false,
    "relevant": false,
    "first_seen": ""
   },
@@ -2166,41 +2221,8 @@
    "first_seen": ""
   },
   {
-   "title": "Associate Content Manager - Graphic Design",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Associate-Content-Manager-Graphic-Design-Capi/1467581633/",
-   "location": "Denmark",
-   "posted": "2026-12-18",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
    "title": "Associate Director, QA",
    "url": "https://careers.novonordisk.com/job/Hiller%C3%B8d-Associate-Director%2C-QA-Capi/1467602433/",
-   "location": "Denmark",
-   "posted": "2026-12-18",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Sustainability Insights Lead",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Sustainability-Insights-Lead-Capi/1467717233/",
-   "location": "Denmark",
-   "posted": "2026-12-18",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Senior Corporate Counsel - Trademarks",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Senior-Corporate-Counsel-Trademarks-Capi/1467768633/",
    "location": "Denmark",
    "posted": "2026-12-18",
    "company": "Novo Nordisk",
@@ -2221,8 +2243,19 @@
    "first_seen": ""
   },
   {
-   "title": "Associate Director, Safety Medical Writing",
-   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Associate-Director%2C-Safety-Medical-Writing-Capi/1467828633/",
+   "title": "Senior Corporate Counsel - Trademarks",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Senior-Corporate-Counsel-Trademarks-Capi/1467768633/",
+   "location": "Denmark",
+   "posted": "2026-12-18",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Associate Content Manager - Graphic Design",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Associate-Content-Manager-Graphic-Design-Capi/1467581633/",
    "location": "Denmark",
    "posted": "2026-12-18",
    "company": "Novo Nordisk",
@@ -2240,6 +2273,28 @@
    "category": "Pharma data science",
    "dk": true,
    "relevant": true,
+   "first_seen": ""
+  },
+  {
+   "title": "Associate Director, Safety Medical Writing",
+   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Associate-Director%2C-Safety-Medical-Writing-Capi/1467828633/",
+   "location": "Denmark",
+   "posted": "2026-12-18",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Sustainability Insights Lead",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Sustainability-Insights-Lead-Capi/1467717233/",
+   "location": "Denmark",
+   "posted": "2026-12-18",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
    "first_seen": ""
   },
   {
@@ -2815,74 +2870,8 @@
    "first_seen": ""
   },
   {
-   "title": "Tech Lead",
-   "url": "https://careers.novonordisk.com/job/Ballerup-Tech-Lead-Capi/1457236533/",
-   "location": "Denmark",
-   "posted": "2026-12-17",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "VAT Associate",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-VAT-Associate-Capi/1467258333/",
-   "location": "Denmark",
-   "posted": "2026-12-17",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Senior Diabetes Marketing Manager, Region EUCAN",
-   "url": "https://careers.novonordisk.com/job/%C3%98restad-Senior-Diabetes-Marketing-Manager%2C-Region-EUCAN-Capi/1467355033/",
-   "location": "Denmark",
-   "posted": "2026-12-17",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Assoc Obesity Marketing Director",
-   "url": "https://careers.novonordisk.com/job/%C3%98restad-Assoc-Obesity-Marketing-Director-Capi/1467166833/",
-   "location": "Denmark",
-   "posted": "2026-12-17",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Senior Research Scientist",
-   "url": "https://careers.novonordisk.com/job/M%C3%A5l%C3%B8v-Senior-Research-Scientist-Capi/1467292233/",
-   "location": "Denmark",
-   "posted": "2026-12-17",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": true,
-   "first_seen": ""
-  },
-  {
    "title": "Quality Professional in Aseptic Production",
    "url": "https://careers.novonordisk.com/job/Hiller%C3%B8d-Quality-Professional-in-Aseptic-Production-Capi/1467207133/",
-   "location": "Denmark",
-   "posted": "2026-12-17",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Global Trial Lead",
-   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Global-Trial-Lead-Capi/1467323633/",
    "location": "Denmark",
    "posted": "2026-12-17",
    "company": "Novo Nordisk",
@@ -2903,8 +2892,74 @@
    "first_seen": ""
   },
   {
+   "title": "Global Trial Lead",
+   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Global-Trial-Lead-Capi/1467323633/",
+   "location": "Denmark",
+   "posted": "2026-12-17",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
    "title": "Director, Quality Control",
    "url": "https://careers.novonordisk.com/job/M%C3%A5l%C3%B8v-Director%2C-Quality-Control-Capi/1467377133/",
+   "location": "Denmark",
+   "posted": "2026-12-17",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Senior Research Scientist",
+   "url": "https://careers.novonordisk.com/job/M%C3%A5l%C3%B8v-Senior-Research-Scientist-Capi/1467292233/",
+   "location": "Denmark",
+   "posted": "2026-12-17",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": true,
+   "first_seen": ""
+  },
+  {
+   "title": "Assoc Obesity Marketing Director",
+   "url": "https://careers.novonordisk.com/job/%C3%98restad-Assoc-Obesity-Marketing-Director-Capi/1467166833/",
+   "location": "Denmark",
+   "posted": "2026-12-17",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Tech Lead",
+   "url": "https://careers.novonordisk.com/job/Ballerup-Tech-Lead-Capi/1457236533/",
+   "location": "Denmark",
+   "posted": "2026-12-17",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Senior Diabetes Marketing Manager, Region EUCAN",
+   "url": "https://careers.novonordisk.com/job/%C3%98restad-Senior-Diabetes-Marketing-Manager%2C-Region-EUCAN-Capi/1467355033/",
+   "location": "Denmark",
+   "posted": "2026-12-17",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "VAT Associate",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-VAT-Associate-Capi/1467258333/",
    "location": "Denmark",
    "posted": "2026-12-17",
    "company": "Novo Nordisk",
@@ -2936,17 +2991,6 @@
    "first_seen": ""
   },
   {
-   "title": "Sr Process Engineer - Robotics",
-   "url": "https://careers.novonordisk.com/job/Kalundborg-Sr-Process-Engineer-Robotics-Regi/1467377633/",
-   "location": "Denmark",
-   "posted": "2026-12-17",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
    "title": "Senior Environmental Monitoring Process Scientist",
    "url": "https://careers.novonordisk.com/job/Kalundborg-Senior-Environmental-Monitoring-Process-Scientist-Regi/1458518033/",
    "location": "Denmark",
@@ -2955,6 +2999,17 @@
    "category": "Pharma data science",
    "dk": true,
    "relevant": true,
+   "first_seen": ""
+  },
+  {
+   "title": "Sr Process Engineer - Robotics",
+   "url": "https://careers.novonordisk.com/job/Kalundborg-Sr-Process-Engineer-Robotics-Regi/1467377633/",
+   "location": "Denmark",
+   "posted": "2026-12-17",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
    "first_seen": ""
   },
   {
@@ -3134,61 +3189,6 @@
    "first_seen": ""
   },
   {
-   "title": "Associate Director, Clinical Medical Writing RareD & CV",
-   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Associate-Director%2C-Clinical-Medical-Writing-RareD-&-CV-Capi/1466790833/",
-   "location": "Denmark",
-   "posted": "2026-12-16",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "HR / IT Business Analyst",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-HR-IT-Business-Analyst-Capi/1466805033/",
-   "location": "Denmark",
-   "posted": "2026-12-16",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Sr. AI Search Insights & Automation Manager",
-   "url": "https://careers.novonordisk.com/job/%C3%98restad-Sr_-AI-Search-Insights-&-Automation-Manager-Capi/1466808833/",
-   "location": "Denmark",
-   "posted": "2026-12-16",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": true,
-   "first_seen": ""
-  },
-  {
-   "title": "Statistical Specialist, Biostatistics",
-   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Statistical-Specialist%2C-Biostatistics-Capi/1466760833/",
-   "location": "Denmark",
-   "posted": "2026-12-16",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": true,
-   "first_seen": ""
-  },
-  {
-   "title": "Senior Manager, IT",
-   "url": "https://careers.novonordisk.com/job/Ballerup-Senior-Manager%2C-IT-Capi/1466933833/",
-   "location": "Denmark",
-   "posted": "2026-12-16",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
    "title": "Global Legal Ethics Compliance Graduate",
    "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Global-Legal-Ethics-Compliance-Graduate-Capi/1466571633/",
    "location": "Denmark",
@@ -3222,8 +3222,8 @@
    "first_seen": ""
   },
   {
-   "title": "Associate Project Director",
-   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Associate-Project-Director-Capi/1466893733/",
+   "title": "Associate Director, Media Operation",
+   "url": "https://careers.novonordisk.com/job/%C3%98restad-Associate-Director%2C-Media-Operation-Capi/1466801833/",
    "location": "Denmark",
    "posted": "2026-12-16",
    "company": "Novo Nordisk",
@@ -3233,8 +3233,8 @@
    "first_seen": ""
   },
   {
-   "title": "Regulatory Affairs Specialist - Chemistry, Manufacturing and Controls (CMC)",
-   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Regulatory-Affairs-Specialist-Chemistry%2C-Manufacturing-and-Controls-%28CMC%29-Capi/1466897833/",
+   "title": "Associate Director, Clinical Medical Writing RareD & CV",
+   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Associate-Director%2C-Clinical-Medical-Writing-RareD-&-CV-Capi/1466790833/",
    "location": "Denmark",
    "posted": "2026-12-16",
    "company": "Novo Nordisk",
@@ -3266,14 +3266,69 @@
    "first_seen": ""
   },
   {
-   "title": "Associate Director, Media Operation",
-   "url": "https://careers.novonordisk.com/job/%C3%98restad-Associate-Director%2C-Media-Operation-Capi/1466801833/",
+   "title": "Regulatory Affairs Specialist - Chemistry, Manufacturing and Controls (CMC)",
+   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Regulatory-Affairs-Specialist-Chemistry%2C-Manufacturing-and-Controls-%28CMC%29-Capi/1466897833/",
    "location": "Denmark",
    "posted": "2026-12-16",
    "company": "Novo Nordisk",
    "category": "Pharma data science",
    "dk": true,
    "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Senior Manager, IT",
+   "url": "https://careers.novonordisk.com/job/Ballerup-Senior-Manager%2C-IT-Capi/1466933833/",
+   "location": "Denmark",
+   "posted": "2026-12-16",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "HR / IT Business Analyst",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-HR-IT-Business-Analyst-Capi/1466805033/",
+   "location": "Denmark",
+   "posted": "2026-12-16",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Sr. AI Search Insights & Automation Manager",
+   "url": "https://careers.novonordisk.com/job/%C3%98restad-Sr_-AI-Search-Insights-&-Automation-Manager-Capi/1466808833/",
+   "location": "Denmark",
+   "posted": "2026-12-16",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": true,
+   "first_seen": ""
+  },
+  {
+   "title": "Associate Project Director",
+   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Associate-Project-Director-Capi/1466893733/",
+   "location": "Denmark",
+   "posted": "2026-12-16",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Statistical Specialist, Biostatistics",
+   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Statistical-Specialist%2C-Biostatistics-Capi/1466760833/",
+   "location": "Denmark",
+   "posted": "2026-12-16",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": true,
    "first_seen": ""
   },
   {
@@ -3321,14 +3376,14 @@
    "first_seen": ""
   },
   {
-   "title": "Advanced Ramp-up Lean Supporter",
-   "url": "https://careers.novonordisk.com/job/Kalundborg-Advanced-Ramp-up-Lean-Supporter-Regi/1466693133/",
+   "title": "Process Scientist",
+   "url": "https://careers.novonordisk.com/job/Kalundborg-Process-Scientist-Regi/1466894533/",
    "location": "Denmark",
    "posted": "2026-12-16",
    "company": "Novo Nordisk",
    "category": "Pharma data science",
    "dk": true,
-   "relevant": false,
+   "relevant": true,
    "first_seen": ""
   },
   {
@@ -3343,19 +3398,19 @@
    "first_seen": ""
   },
   {
-   "title": "Associate Process Scientist (Parental Leave Cover)",
-   "url": "https://careers.novonordisk.com/job/Kalundborg-Associate-Process-Scientist-%28Parental-Leave-Cover%29-Regi/1466896933/",
+   "title": "Advanced Ramp-up Lean Supporter",
+   "url": "https://careers.novonordisk.com/job/Kalundborg-Advanced-Ramp-up-Lean-Supporter-Regi/1466693133/",
    "location": "Denmark",
    "posted": "2026-12-16",
    "company": "Novo Nordisk",
    "category": "Pharma data science",
    "dk": true,
-   "relevant": true,
+   "relevant": false,
    "first_seen": ""
   },
   {
-   "title": "Process Scientist",
-   "url": "https://careers.novonordisk.com/job/Kalundborg-Process-Scientist-Regi/1466894533/",
+   "title": "Associate Process Scientist (Parental Leave Cover)",
+   "url": "https://careers.novonordisk.com/job/Kalundborg-Associate-Process-Scientist-%28Parental-Leave-Cover%29-Regi/1466896933/",
    "location": "Denmark",
    "posted": "2026-12-16",
    "company": "Novo Nordisk",
@@ -3475,6 +3530,116 @@
    "first_seen": ""
   },
   {
+   "title": "LEAN Partner | CMC Analysis & Characterisation",
+   "url": "https://careers.novonordisk.com/job/M%C3%A5l%C3%B8v-LEAN-Partner-CMC-Analysis-&-Characterisation-Capi/1466525533/",
+   "location": "Denmark",
+   "posted": "2026-12-15",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Global Finance Graduate",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Global-Finance-Graduate-Capi/1466518433/",
+   "location": "Denmark",
+   "posted": "2026-12-15",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Data Science GMS Graduate",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Data-Science-GMS-Graduate-Capi/1466391733/",
+   "location": "Denmark",
+   "posted": "2026-12-15",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": true,
+   "first_seen": ""
+  },
+  {
+   "title": "Global Supply Chain Graduate",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Global-Supply-Chain-Graduate-Capi/1466255133/",
+   "location": "Denmark",
+   "posted": "2026-12-15",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Security engineer",
+   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Security-engineer-Capi/1466323633/",
+   "location": "Denmark",
+   "posted": "2026-12-15",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Driftansvarlig til Clean Utility, CMC API Pilots",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Driftansvarlig-til-Clean-Utility%2C-CMC-API-Pilots-Capi/1466339733/",
+   "location": "Denmark",
+   "posted": "2026-12-15",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Manufacturing Technology Graduate",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Manufacturing-Technology-Graduate-Capi/1466373333/",
+   "location": "Denmark",
+   "posted": "2026-12-15",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Senior Software Developer for CMC Clinical Supplies",
+   "url": "https://careers.novonordisk.com/job/M%C3%A5l%C3%B8v-Senior-Software-Developer-for-CMC-Clinical-Supplies-Capi/1466521133/",
+   "location": "Denmark",
+   "posted": "2026-12-15",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Global Commercial Marketing Graduate",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Global-Commercial-Marketing-Graduate-Capi/1466516733/",
+   "location": "Denmark",
+   "posted": "2026-12-15",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Regulatory Affairs Graduate",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Regulatory-Affairs-Graduate-Capi/1466418933/",
+   "location": "Denmark",
+   "posted": "2026-12-15",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
    "title": "Global Digital Business Graduate",
    "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Global-Digital-Business-Graduate-Capi/1466252233/",
    "location": "Denmark",
@@ -3497,17 +3662,6 @@
    "first_seen": ""
   },
   {
-   "title": "LEAN Partner | CMC Analysis & Characterisation",
-   "url": "https://careers.novonordisk.com/job/M%C3%A5l%C3%B8v-LEAN-Partner-CMC-Analysis-&-Characterisation-Capi/1466525533/",
-   "location": "Denmark",
-   "posted": "2026-12-15",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
    "title": "Senior Compliance Counsel",
    "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Senior-Compliance-Counsel-Capi/1452119233/",
    "location": "Denmark",
@@ -3519,36 +3673,14 @@
    "first_seen": ""
   },
   {
-   "title": "Trial Excellence Graduate",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Trial-Excellence-Graduate-Capi/1466423033/",
+   "title": "AI Finance Partner",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-AI-Finance-Partner-Capi/1466274533/",
    "location": "Denmark",
    "posted": "2026-12-15",
    "company": "Novo Nordisk",
    "category": "Pharma data science",
    "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Global Supply Chain Graduate",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Global-Supply-Chain-Graduate-Capi/1466255133/",
-   "location": "Denmark",
-   "posted": "2026-12-15",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Manufacturing Technology Graduate",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Manufacturing-Technology-Graduate-Capi/1466373333/",
-   "location": "Denmark",
-   "posted": "2026-12-15",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
+   "relevant": true,
    "first_seen": ""
   },
   {
@@ -3563,8 +3695,30 @@
    "first_seen": ""
   },
   {
+   "title": "Chemical Project Manager",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Chemical-Project-Manager-Capi/1466268333/",
+   "location": "Denmark",
+   "posted": "2026-12-15",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
    "title": "QC Laboratory Technician",
    "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-QC-Laboratory-Technician-Capi/1466325333/",
+   "location": "Denmark",
+   "posted": "2026-12-15",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Trial Excellence Graduate",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Trial-Excellence-Graduate-Capi/1466423033/",
    "location": "Denmark",
    "posted": "2026-12-15",
    "company": "Novo Nordisk",
@@ -3596,118 +3750,8 @@
    "first_seen": ""
   },
   {
-   "title": "Data Science GMS Graduate",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Data-Science-GMS-Graduate-Capi/1466391733/",
-   "location": "Denmark",
-   "posted": "2026-12-15",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": true,
-   "first_seen": ""
-  },
-  {
-   "title": "Global Finance Graduate",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Global-Finance-Graduate-Capi/1466518433/",
-   "location": "Denmark",
-   "posted": "2026-12-15",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Regulatory Affairs Graduate",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Regulatory-Affairs-Graduate-Capi/1466418933/",
-   "location": "Denmark",
-   "posted": "2026-12-15",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Senior Software Developer for CMC Clinical Supplies",
-   "url": "https://careers.novonordisk.com/job/M%C3%A5l%C3%B8v-Senior-Software-Developer-for-CMC-Clinical-Supplies-Capi/1466521133/",
-   "location": "Denmark",
-   "posted": "2026-12-15",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Driftansvarlig til Clean Utility, CMC API Pilots",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Driftansvarlig-til-Clean-Utility%2C-CMC-API-Pilots-Capi/1466339733/",
-   "location": "Denmark",
-   "posted": "2026-12-15",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Chemical Project Manager",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Chemical-Project-Manager-Capi/1466268333/",
-   "location": "Denmark",
-   "posted": "2026-12-15",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
    "title": "VAT Advisor",
    "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-VAT-Advisor-Capi/1466434933/",
-   "location": "Denmark",
-   "posted": "2026-12-15",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Security engineer",
-   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Security-engineer-Capi/1466323633/",
-   "location": "Denmark",
-   "posted": "2026-12-15",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Global Commercial Marketing Graduate",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Global-Commercial-Marketing-Graduate-Capi/1466516733/",
-   "location": "Denmark",
-   "posted": "2026-12-15",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "AI Finance Partner",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-AI-Finance-Partner-Capi/1466274533/",
-   "location": "Denmark",
-   "posted": "2026-12-15",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": true,
-   "first_seen": ""
-  },
-  {
-   "title": "Intern",
-   "url": "https://careers.novonordisk.com/job/H%C3%B8je-Taastrup-Intern-Capi/1466381733/",
    "location": "Denmark",
    "posted": "2026-12-15",
    "company": "Novo Nordisk",
@@ -3728,8 +3772,8 @@
    "first_seen": ""
   },
   {
-   "title": "Finance partner",
-   "url": "https://careers.novonordisk.com/job/H%C3%B8je-Taastrup-Finance-partner-Capi/1466486333/",
+   "title": "Intern",
+   "url": "https://careers.novonordisk.com/job/H%C3%B8je-Taastrup-Intern-Capi/1466381733/",
    "location": "Denmark",
    "posted": "2026-12-15",
    "company": "Novo Nordisk",
@@ -3750,14 +3794,14 @@
    "first_seen": ""
   },
   {
-   "title": "Associate Process Scientist",
-   "url": "https://careers.novonordisk.com/job/Kalundborg-Associate-Process-Scientist-Regi/1466150733/",
+   "title": "Finance partner",
+   "url": "https://careers.novonordisk.com/job/H%C3%B8je-Taastrup-Finance-partner-Capi/1466486333/",
    "location": "Denmark",
    "posted": "2026-12-15",
    "company": "Novo Nordisk",
    "category": "Pharma data science",
    "dk": true,
-   "relevant": true,
+   "relevant": false,
    "first_seen": ""
   },
   {
@@ -3769,6 +3813,17 @@
    "category": "Pharma data science",
    "dk": true,
    "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Associate Process Scientist",
+   "url": "https://careers.novonordisk.com/job/Kalundborg-Associate-Process-Scientist-Regi/1466150733/",
+   "location": "Denmark",
+   "posted": "2026-12-15",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": true,
    "first_seen": ""
   },
   {
@@ -3790,17 +3845,6 @@
    "company": "Danske Bank",
    "category": "Finance & fintech",
    "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Senior Fullstack Data Analyst (Commercial Analytics)",
-   "url": "https://jobs.ashbyhq.com/pleo/721a8d09-088b-4db7-b0eb-f8352ec70d58",
-   "location": "London",
-   "posted": "2026-12-15",
-   "company": "Pleo",
-   "category": "Finance & fintech",
-   "dk": false,
    "relevant": false,
    "first_seen": ""
   },
@@ -3893,50 +3937,6 @@
    "first_seen": ""
   },
   {
-   "title": "Senior Laboratory Technician",
-   "url": "https://careers.novonordisk.com/job/M%C3%A5l%C3%B8v-Senior-Laboratory-Technician-Capi/1465885133/",
-   "location": "Denmark",
-   "posted": "2026-12-14",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Associate IT Sourcing Lead",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Associate-IT-Sourcing-Lead-Capi/1465780133/",
-   "location": "Denmark",
-   "posted": "2026-12-14",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Senior IT Project Manager",
-   "url": "https://careers.novonordisk.com/job/Ballerup-Senior-IT-Project-Manager-Capi/1465992233/",
-   "location": "Denmark",
-   "posted": "2026-12-14",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Filling operator",
-   "url": "https://careers.novonordisk.com/job/Gentofte-Filling-operator-Capi/1465767933/",
-   "location": "Denmark",
-   "posted": "2026-12-14",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
    "title": "Advanced Environmental Partner",
    "url": "https://careers.novonordisk.com/job/Hiller%C3%B8d-Advanced-Environmental-Partner-Capi/1465982633/",
    "location": "Denmark",
@@ -3959,8 +3959,8 @@
    "first_seen": ""
   },
   {
-   "title": "Adv Filling Professional",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Adv-Filling-Professional-Capi/1465986333/",
+   "title": "Laboratory Technician with ÄKTA Chromatography Experience",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Laboratory-Technician-with-%C3%84KTA-Chromatography-Experience-Capi/1452962033/",
    "location": "Denmark",
    "posted": "2026-12-14",
    "company": "Novo Nordisk",
@@ -3981,8 +3981,8 @@
    "first_seen": ""
   },
   {
-   "title": "Laboratory Technician with ÄKTA Chromatography Experience",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Laboratory-Technician-with-%C3%84KTA-Chromatography-Experience-Capi/1452962033/",
+   "title": "Filling operator",
+   "url": "https://careers.novonordisk.com/job/Gentofte-Filling-operator-Capi/1465767933/",
    "location": "Denmark",
    "posted": "2026-12-14",
    "company": "Novo Nordisk",
@@ -3992,8 +3992,41 @@
    "first_seen": ""
   },
   {
-   "title": "Lead Finance Partner",
-   "url": "https://careers.novonordisk.com/job/H%C3%B8je-Taastrup-Lead-Finance-Partner-Capi/1466073533/",
+   "title": "Associate IT Sourcing Lead",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Associate-IT-Sourcing-Lead-Capi/1465780133/",
+   "location": "Denmark",
+   "posted": "2026-12-14",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Senior Laboratory Technician",
+   "url": "https://careers.novonordisk.com/job/M%C3%A5l%C3%B8v-Senior-Laboratory-Technician-Capi/1465885133/",
+   "location": "Denmark",
+   "posted": "2026-12-14",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Senior IT Project Manager",
+   "url": "https://careers.novonordisk.com/job/Ballerup-Senior-IT-Project-Manager-Capi/1465992233/",
+   "location": "Denmark",
+   "posted": "2026-12-14",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Adv Filling Professional",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Adv-Filling-Professional-Capi/1465986333/",
    "location": "Denmark",
    "posted": "2026-12-14",
    "company": "Novo Nordisk",
@@ -4005,6 +4038,17 @@
   {
    "title": "Adv IT System Management Professional",
    "url": "https://careers.novonordisk.com/job/H%C3%B8je-Taastrup-Adv-IT-System-Management-Professional-Capi/1465812533/",
+   "location": "Denmark",
+   "posted": "2026-12-14",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Lead Finance Partner",
+   "url": "https://careers.novonordisk.com/job/H%C3%B8je-Taastrup-Lead-Finance-Partner-Capi/1466073533/",
    "location": "Denmark",
    "posted": "2026-12-14",
    "company": "Novo Nordisk",
@@ -4322,6 +4366,17 @@
    "first_seen": ""
   },
   {
+   "title": "Senior IT Integration Architect",
+   "url": "https://careers.novonordisk.com/job/Ballerup-Senior-IT-Integration-Architect-Capi/1465442033/",
+   "location": "Denmark",
+   "posted": "2026-12-11",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
    "title": "PAT Scientist in CMC Drug Development",
    "url": "https://careers.novonordisk.com/job/M%C3%A5l%C3%B8v-PAT-Scientist-in-CMC-Drug-Development-Capi/1465495233/",
    "location": "Denmark",
@@ -4335,17 +4390,6 @@
   {
    "title": "Sourcing Manager",
    "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Sourcing-Manager-Capi/1465485433/",
-   "location": "Denmark",
-   "posted": "2026-12-11",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Senior IT Integration Architect",
-   "url": "https://careers.novonordisk.com/job/Ballerup-Senior-IT-Integration-Architect-Capi/1465442033/",
    "location": "Denmark",
    "posted": "2026-12-11",
    "company": "Novo Nordisk",
@@ -4597,8 +4641,8 @@
    "first_seen": ""
   },
   {
-   "title": "Filling Skilled Worker",
-   "url": "https://careers.novonordisk.com/job/Kalundborg-Filling-Skilled-Worker-Regi/1465137633/",
+   "title": "Operator",
+   "url": "https://careers.novonordisk.com/job/Kalundborg-Operator-Regi/1465162033/",
    "location": "Denmark",
    "posted": "2026-12-10",
    "company": "Novo Nordisk",
@@ -4608,8 +4652,8 @@
    "first_seen": ""
   },
   {
-   "title": "Operator",
-   "url": "https://careers.novonordisk.com/job/Kalundborg-Operator-Regi/1465162033/",
+   "title": "Filling Skilled Worker",
+   "url": "https://careers.novonordisk.com/job/Kalundborg-Filling-Skilled-Worker-Regi/1465137633/",
    "location": "Denmark",
    "posted": "2026-12-10",
    "company": "Novo Nordisk",
@@ -4762,8 +4806,41 @@
    "first_seen": ""
   },
   {
+   "title": "Senior BMS Ansvarlig til API pilotproduktion",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Senior-BMS-Ansvarlig-til-API-pilotproduktion-Capi/1464767733/",
+   "location": "Denmark",
+   "posted": "2026-12-09",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Senior IT Compliance Investigator",
+   "url": "https://careers.novonordisk.com/job/Ballerup-Senior-IT-Compliance-Investigator-Capi/1464626933/",
+   "location": "Denmark",
+   "posted": "2026-12-09",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
    "title": "Business Partner, Enterprise Cyber Risk",
    "url": "https://careers.novonordisk.com/job/Ballerup-Business-Partner%2C-Enterprise-Cyber-Risk-Capi/1464539733/",
+   "location": "Denmark",
+   "posted": "2026-12-09",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Project Manager - Corporate Brand Team",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Project-Manager-Corporate-Brand-Team-Capi/1464547433/",
    "location": "Denmark",
    "posted": "2026-12-09",
    "company": "Novo Nordisk",
@@ -4781,6 +4858,17 @@
    "category": "Pharma data science",
    "dk": true,
    "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Sr Director, Clinical Execution Optimisation",
+   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Sr-Director%2C-Clinical-Execution-Optimisation-Capi/1464803233/",
+   "location": "Denmark",
+   "posted": "2026-12-09",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": true,
    "first_seen": ""
   },
   {
@@ -4806,52 +4894,8 @@
    "first_seen": ""
   },
   {
-   "title": "Project Manager - Corporate Brand Team",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Project-Manager-Corporate-Brand-Team-Capi/1464547433/",
-   "location": "Denmark",
-   "posted": "2026-12-09",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
    "title": "IT Compliance Investigator",
    "url": "https://careers.novonordisk.com/job/Ballerup-IT-Compliance-Investigator-Capi/1464629433/",
-   "location": "Denmark",
-   "posted": "2026-12-09",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Senior IT Compliance Investigator",
-   "url": "https://careers.novonordisk.com/job/Ballerup-Senior-IT-Compliance-Investigator-Capi/1464626933/",
-   "location": "Denmark",
-   "posted": "2026-12-09",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Sr Director, Clinical Execution Optimisation",
-   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Sr-Director%2C-Clinical-Execution-Optimisation-Capi/1464803233/",
-   "location": "Denmark",
-   "posted": "2026-12-09",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": true,
-   "first_seen": ""
-  },
-  {
-   "title": "Senior BMS Ansvarlig til API pilotproduktion",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Senior-BMS-Ansvarlig-til-API-pilotproduktion-Capi/1464767733/",
    "location": "Denmark",
    "posted": "2026-12-09",
    "company": "Novo Nordisk",
@@ -5048,8 +5092,8 @@
    "first_seen": ""
   },
   {
-   "title": "Software Developer for Digital Solutions",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Software-Developer-for-Digital-Solutions-Capi/1464342833/",
+   "title": "Senior Corporate Counsel - EIT Legal",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Senior-Corporate-Counsel-EIT-Legal-Capi/1464226333/",
    "location": "Denmark",
    "posted": "2026-12-08",
    "company": "Novo Nordisk",
@@ -5059,8 +5103,8 @@
    "first_seen": ""
   },
   {
-   "title": "Training Coordinator",
-   "url": "https://careers.novonordisk.com/job/M%C3%A5l%C3%B8v-Training-Coordinator-Capi/1464168633/",
+   "title": "Software Developer for Digital Solutions",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Software-Developer-for-Digital-Solutions-Capi/1464342833/",
    "location": "Denmark",
    "posted": "2026-12-08",
    "company": "Novo Nordisk",
@@ -5081,17 +5125,6 @@
    "first_seen": ""
   },
   {
-   "title": "Senior Utilities Professional i Hillerød",
-   "url": "https://careers.novonordisk.com/job/Hiller%C3%B8d-Senior-Utilities-Professional-i-Hiller%C3%B8d-Capi/1464297733/",
-   "location": "Denmark",
-   "posted": "2026-12-08",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
    "title": "Source-to-Pay Process Governance Professional",
    "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Source-to-Pay-Process-Governance-Professional-Capi/1464187833/",
    "location": "Denmark",
@@ -5103,8 +5136,8 @@
    "first_seen": ""
   },
   {
-   "title": "Senior Corporate Counsel - EIT Legal",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Senior-Corporate-Counsel-EIT-Legal-Capi/1464226333/",
+   "title": "Senior Utilities Professional i Hillerød",
+   "url": "https://careers.novonordisk.com/job/Hiller%C3%B8d-Senior-Utilities-Professional-i-Hiller%C3%B8d-Capi/1464297733/",
    "location": "Denmark",
    "posted": "2026-12-08",
    "company": "Novo Nordisk",
@@ -5114,8 +5147,8 @@
    "first_seen": ""
   },
   {
-   "title": "Associate Mechanical Engineering Technician",
-   "url": "https://careers.novonordisk.com/job/Kalundborg-Associate-Mechanical-Engineering-Technician-Regi/1464357833/",
+   "title": "Training Coordinator",
+   "url": "https://careers.novonordisk.com/job/M%C3%A5l%C3%B8v-Training-Coordinator-Capi/1464168633/",
    "location": "Denmark",
    "posted": "2026-12-08",
    "company": "Novo Nordisk",
@@ -5136,8 +5169,8 @@
    "first_seen": ""
   },
   {
-   "title": "Advanced LEAN Business Partner",
-   "url": "https://careers.novonordisk.com/job/Kalundborg-Advanced-LEAN-Business-Partner-Regi/1464227533/",
+   "title": "Associate Mechanical Engineering Technician",
+   "url": "https://careers.novonordisk.com/job/Kalundborg-Associate-Mechanical-Engineering-Technician-Regi/1464357833/",
    "location": "Denmark",
    "posted": "2026-12-08",
    "company": "Novo Nordisk",
@@ -5149,6 +5182,17 @@
   {
    "title": "PLC Engineer",
    "url": "https://careers.novonordisk.com/job/Kalundborg-PLC-Engineer-Regi/1464293033/",
+   "location": "Denmark",
+   "posted": "2026-12-08",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Advanced LEAN Business Partner",
+   "url": "https://careers.novonordisk.com/job/Kalundborg-Advanced-LEAN-Business-Partner-Regi/1464227533/",
    "location": "Denmark",
    "posted": "2026-12-08",
    "company": "Novo Nordisk",
@@ -5290,28 +5334,6 @@
    "first_seen": ""
   },
   {
-   "title": "Operatør til fyldelinje",
-   "url": "https://careers.novonordisk.com/job/Gentofte-Operat%C3%B8r-til-fyldelinje-Capi/1463927933/",
-   "location": "Denmark",
-   "posted": "2026-12-07",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Project Director - Front-End Engineering Design, API Capital Projects",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Project-Director-Front-End-Engineering-Design%2C-API-Capital-Projects-Capi/1463856533/",
-   "location": "Denmark",
-   "posted": "2026-12-07",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
    "title": "Advanced GMP Material Professional",
    "url": "https://careers.novonordisk.com/job/Lyngby-Advanced-GMP-Material-Professional-Capi/1463783433/",
    "location": "Denmark",
@@ -5325,6 +5347,28 @@
   {
    "title": "Technical Lead, API Capital Projects",
    "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Technical-Lead%2C-API-Capital-Projects-Capi/1463854333/",
+   "location": "Denmark",
+   "posted": "2026-12-07",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Operatør til fyldelinje",
+   "url": "https://careers.novonordisk.com/job/Gentofte-Operat%C3%B8r-til-fyldelinje-Capi/1463927933/",
+   "location": "Denmark",
+   "posted": "2026-12-07",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Project Director - Front-End Engineering Design, API Capital Projects",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Project-Director-Front-End-Engineering-Design%2C-API-Capital-Projects-Capi/1463856533/",
    "location": "Denmark",
    "posted": "2026-12-07",
    "company": "Novo Nordisk",
@@ -5466,8 +5510,8 @@
    "first_seen": ""
   },
   {
-   "title": "Global Trial Lead",
-   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Global-Trial-Lead-Capi/1463480333/",
+   "title": "Laboratory Technicians for CMC Analytical Development",
+   "url": "https://careers.novonordisk.com/job/M%C3%A5l%C3%B8v-Laboratory-Technicians-for-CMC-Analytical-Development-Capi/1463430233/",
    "location": "Denmark",
    "posted": "2026-12-04",
    "company": "Novo Nordisk",
@@ -5488,8 +5532,8 @@
    "first_seen": ""
   },
   {
-   "title": "Laboratory Technicians for CMC Analytical Development",
-   "url": "https://careers.novonordisk.com/job/M%C3%A5l%C3%B8v-Laboratory-Technicians-for-CMC-Analytical-Development-Capi/1463430233/",
+   "title": "Global Trial Lead",
+   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Global-Trial-Lead-Capi/1463480333/",
    "location": "Denmark",
    "posted": "2026-12-04",
    "company": "Novo Nordisk",
@@ -6728,17 +6772,6 @@
    "category": "Finance & fintech",
    "dk": false,
    "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Staff System Engineer, Digital & AI transformation",
-   "url": "https://careersapac.wsa.com/jobs/8779150-staff-system-engineer-digital-ai-transformation",
-   "location": "Singapore, Singapore",
-   "posted": "2026-11-23",
-   "company": "WS Audiology",
-   "category": "Edge & embedded AI",
-   "dk": false,
-   "relevant": true,
    "first_seen": ""
   },
   {
@@ -8293,8 +8326,8 @@
    "first_seen": ""
   },
   {
-   "title": "IT Business Analyst",
-   "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-IT-Business-Analyst-2765/1467390433/",
+   "title": "Student Assistant, Experience Planning",
+   "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-Student-Assistant%2C-Experience-Planning-2765/1463035033/",
    "location": "Denmark",
    "posted": "",
    "company": "Oticon / Demant",
@@ -8304,41 +8337,8 @@
    "first_seen": ""
   },
   {
-   "title": "Student Assistant - Marketing",
-   "url": "https://careers.demant.com/interacoustics/job/Middelfart-Student-Assistant-Marketing-5500/1466784133/",
-   "location": "Denmark",
-   "posted": "",
-   "company": "Oticon / Demant",
-   "category": "Edge & embedded AI",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Senior Developer",
-   "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-Senior-Developer-2765/1465028133/",
-   "location": "Denmark",
-   "posted": "",
-   "company": "Oticon / Demant",
-   "category": "Edge & embedded AI",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Global Business - Hearing Care Graduate // Demant Graduate Programme",
-   "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-Global-Business-Hearing-Care-Graduate-Demant-Graduate-Programme-2765/1464259433/",
-   "location": "Denmark",
-   "posted": "",
-   "company": "Oticon / Demant",
-   "category": "Edge & embedded AI",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Senior Project Manager: Help Us Create Our Next Big Success!",
-   "url": "https://careers.demant.com/OticonMedical/job/Sm%C3%B8rum-Senior-Project-Manager-Help-Us-Create-Our-Next-Big-Success%21-2765/1466783733/",
+   "title": "Operations Graduate // Demant Graduate Programme",
+   "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-Operations-Graduate-Demant-Graduate-Programme-2765/1464261433/",
    "location": "Denmark",
    "posted": "",
    "company": "Oticon / Demant",
@@ -8359,8 +8359,8 @@
    "first_seen": ""
   },
   {
-   "title": "​Senior Go-to-Market Excellence Manager (Maternity Cover)",
-   "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-%E2%80%8BSenior-Go-to-Market-Excellence-Manager-%28Maternity-Cover%29-2765/1461639533/",
+   "title": "Senior Developer",
+   "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-Senior-Developer-2765/1465028133/",
    "location": "Denmark",
    "posted": "",
    "company": "Oticon / Demant",
@@ -8381,41 +8381,8 @@
    "first_seen": ""
   },
   {
-   "title": "Engineering Graduate // Demant Graduate Programme",
-   "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-Engineering-Graduate-Demant-Graduate-Programme-2765/1464262333/",
-   "location": "Denmark",
-   "posted": "",
-   "company": "Oticon / Demant",
-   "category": "Edge & embedded AI",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Student Assistant, Experience Planning",
-   "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-Student-Assistant%2C-Experience-Planning-2765/1463035033/",
-   "location": "Denmark",
-   "posted": "",
-   "company": "Oticon / Demant",
-   "category": "Edge & embedded AI",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Operator, Amplifier Production - night shift",
-   "url": "https://careers.demant.com/demant/job/Ballerup-Operator%2C-Amplifier-Production-night-shift-2750/1463262333/",
-   "location": "Denmark",
-   "posted": "",
-   "company": "Oticon / Demant",
-   "category": "Edge & embedded AI",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Finance Graduate // Demant Graduate Programme",
-   "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-Finance-Graduate-Demant-Graduate-Programme-2765/1464258333/",
+   "title": "Head of Product Training and Audiology",
+   "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-Head-of-Product-Training-and-Audiology-2765/1465424833/",
    "location": "Denmark",
    "posted": "",
    "company": "Oticon / Demant",
@@ -8436,41 +8403,74 @@
    "first_seen": ""
   },
   {
-   "title": "Senior Mechanical Engineer",
-   "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-Senior-Mechanical-Engineer-2765/1464975833/",
-   "location": "Denmark",
-   "posted": "",
-   "company": "Oticon / Demant",
-   "category": "Edge & embedded AI",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Senior Software Engineer",
-   "url": "https://careers.demant.com/demant/job/Ballerup-Senior-Software-Engineer-2750/1465529533/",
-   "location": "Denmark",
-   "posted": "",
-   "company": "Oticon / Demant",
-   "category": "Edge & embedded AI",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Produktionstekniker",
-   "url": "https://careers.demant.com/demant/job/Ballerup-Produktionstekniker-2750/1446558633/",
-   "location": "Denmark",
-   "posted": "",
-   "company": "Oticon / Demant",
-   "category": "Edge & embedded AI",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
    "title": "Digital Communication Assistant",
    "url": "https://careers.demant.com/demant/job/Snekkersten-Digital-Communication-Assistant-3070/1452800733/",
+   "location": "Denmark",
+   "posted": "",
+   "company": "Oticon / Demant",
+   "category": "Edge & embedded AI",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Audiology Graduate // Demant Graduate Programme",
+   "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-Audiology-Graduate-Demant-Graduate-Programme-2765/1464260733/",
+   "location": "Denmark",
+   "posted": "",
+   "company": "Oticon / Demant",
+   "category": "Edge & embedded AI",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Operator SMD - day shift",
+   "url": "https://careers.demant.com/demant/job/Ballerup-Operator-SMD-day-shift-2750/1462843833/",
+   "location": "Denmark",
+   "posted": "",
+   "company": "Oticon / Demant",
+   "category": "Edge & embedded AI",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Student Assistant - RF Engineering (R&D)",
+   "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-Student-Assistant-RF-Engineering-%28R&D%29-2765/1464641933/",
+   "location": "Denmark",
+   "posted": "",
+   "company": "Oticon / Demant",
+   "category": "Edge & embedded AI",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Diagnostics Graduate // Demant Graduate Programme",
+   "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-Diagnostics-Graduate-Demant-Graduate-Programme-2765/1464256533/",
+   "location": "Denmark",
+   "posted": "",
+   "company": "Oticon / Demant",
+   "category": "Edge & embedded AI",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Finance Graduate // Demant Graduate Programme",
+   "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-Finance-Graduate-Demant-Graduate-Programme-2765/1464258333/",
+   "location": "Denmark",
+   "posted": "",
+   "company": "Oticon / Demant",
+   "category": "Edge & embedded AI",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Engineering Graduate // Demant Graduate Programme",
+   "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-Engineering-Graduate-Demant-Graduate-Programme-2765/1464262333/",
    "location": "Denmark",
    "posted": "",
    "company": "Oticon / Demant",
@@ -8502,8 +8502,8 @@
    "first_seen": ""
   },
   {
-   "title": "Operator SMD - day shift",
-   "url": "https://careers.demant.com/demant/job/Ballerup-Operator-SMD-day-shift-2750/1462843833/",
+   "title": "Senior Mechanical Engineer",
+   "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-Senior-Mechanical-Engineer-2765/1464975833/",
    "location": "Denmark",
    "posted": "",
    "company": "Oticon / Demant",
@@ -8524,8 +8524,8 @@
    "first_seen": ""
   },
   {
-   "title": "Audiology Graduate // Demant Graduate Programme",
-   "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-Audiology-Graduate-Demant-Graduate-Programme-2765/1464260733/",
+   "title": "Senior Software Engineer",
+   "url": "https://careers.demant.com/demant/job/Ballerup-Senior-Software-Engineer-2750/1465529533/",
    "location": "Denmark",
    "posted": "",
    "company": "Oticon / Demant",
@@ -8535,8 +8535,8 @@
    "first_seen": ""
   },
   {
-   "title": "Student Assistant - RF Engineering (R&D)",
-   "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-Student-Assistant-RF-Engineering-%28R&D%29-2765/1464641933/",
+   "title": "Student Assistant - Marketing",
+   "url": "https://careers.demant.com/interacoustics/job/Middelfart-Student-Assistant-Marketing-5500/1466784133/",
    "location": "Denmark",
    "posted": "",
    "company": "Oticon / Demant",
@@ -8546,8 +8546,8 @@
    "first_seen": ""
   },
   {
-   "title": "Operations Graduate // Demant Graduate Programme",
-   "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-Operations-Graduate-Demant-Graduate-Programme-2765/1464261433/",
+   "title": "Senior Project Manager: Help Us Create Our Next Big Success!",
+   "url": "https://careers.demant.com/OticonMedical/job/Sm%C3%B8rum-Senior-Project-Manager-Help-Us-Create-Our-Next-Big-Success%21-2765/1466783733/",
    "location": "Denmark",
    "posted": "",
    "company": "Oticon / Demant",
@@ -8557,8 +8557,8 @@
    "first_seen": ""
   },
   {
-   "title": "Head of Product Training and Audiology",
-   "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-Head-of-Product-Training-and-Audiology-2765/1465424833/",
+   "title": "Produktionstekniker",
+   "url": "https://careers.demant.com/demant/job/Ballerup-Produktionstekniker-2750/1446558633/",
    "location": "Denmark",
    "posted": "",
    "company": "Oticon / Demant",
@@ -8568,8 +8568,41 @@
    "first_seen": ""
   },
   {
-   "title": "Diagnostics Graduate // Demant Graduate Programme",
-   "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-Diagnostics-Graduate-Demant-Graduate-Programme-2765/1464256533/",
+   "title": "​Senior Go-to-Market Excellence Manager (Maternity Cover)",
+   "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-%E2%80%8BSenior-Go-to-Market-Excellence-Manager-%28Maternity-Cover%29-2765/1461639533/",
+   "location": "Denmark",
+   "posted": "",
+   "company": "Oticon / Demant",
+   "category": "Edge & embedded AI",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Operator, Amplifier Production - night shift",
+   "url": "https://careers.demant.com/demant/job/Ballerup-Operator%2C-Amplifier-Production-night-shift-2750/1463262333/",
+   "location": "Denmark",
+   "posted": "",
+   "company": "Oticon / Demant",
+   "category": "Edge & embedded AI",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Global Business - Hearing Care Graduate // Demant Graduate Programme",
+   "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-Global-Business-Hearing-Care-Graduate-Demant-Graduate-Programme-2765/1464259433/",
+   "location": "Denmark",
+   "posted": "",
+   "company": "Oticon / Demant",
+   "category": "Edge & embedded AI",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "IT Business Analyst",
+   "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-IT-Business-Analyst-2765/1467390433/",
    "location": "Denmark",
    "posted": "",
    "company": "Oticon / Demant",
@@ -8819,7 +8852,7 @@
    "url": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/Herlev/Clinical-Education-Specialist---Molecular-Imaging_R4050386-1",
    "location": "2 Locations",
    "posted": "",
-   "posted_text": "Posted Today",
+   "posted_text": "Posted Yesterday",
    "company": "BK Medical (GE HealthCare)",
    "category": "Medical & safety-critical AI",
    "dk": false,
@@ -8831,7 +8864,7 @@
    "url": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/Herlev/Senior-Clinical-Scientist_R4050824-1",
    "location": "Herlev",
    "posted": "",
-   "posted_text": "Posted 7 Days Ago",
+   "posted_text": "Posted 8 Days Ago",
    "company": "BK Medical (GE HealthCare)",
    "category": "Medical & safety-critical AI",
    "dk": true,
@@ -8843,7 +8876,7 @@
    "url": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/HUN02-01-Budapest-Vaci-Greens-C/HR-Operations-Specialist--Norway--Finland--Sweden--Denmark-_R4050935-1",
    "location": "HUN02-01-Budapest-Vaci Greens C",
    "posted": "",
-   "posted_text": "Posted 7 Days Ago",
+   "posted_text": "Posted 8 Days Ago",
    "company": "BK Medical (GE HealthCare)",
    "category": "Medical & safety-critical AI",
    "dk": false,
@@ -8855,7 +8888,7 @@
    "url": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/Remote/Field-Services-Engineer_R4050904-2",
    "location": "Remote",
    "posted": "",
-   "posted_text": "Posted 13 Days Ago",
+   "posted_text": "Posted 14 Days Ago",
    "company": "BK Medical (GE HealthCare)",
    "category": "Medical & safety-critical AI",
    "dk": false,
@@ -9239,7 +9272,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Singapore/Product-Manager---Private-Onboarding-Experience_R-19755",
    "location": "Singapore",
    "posted": "",
-   "posted_text": "Posted 2 Days Ago",
+   "posted_text": "Posted 3 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -9251,7 +9284,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Singapore/Business-Analyst--CCRM_R-19713",
    "location": "Singapore",
    "posted": "",
-   "posted_text": "Posted 2 Days Ago",
+   "posted_text": "Posted 3 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -9263,7 +9296,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Headquarters/Senior-Program-Manager-in-Group-PMO--Experience-Portfolio-_R-19728",
    "location": "Headquarters",
    "posted": "",
-   "posted_text": "Posted 3 Days Ago",
+   "posted_text": "Posted 4 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -9275,7 +9308,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Headquarters/Senior-AML-Surveillance-Specialist_R-19769",
    "location": "Headquarters",
    "posted": "",
-   "posted_text": "Posted 5 Days Ago",
+   "posted_text": "Posted 6 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -9287,7 +9320,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Paris/Relationship-Manager--Saxo-Banque-Paris_R-19783-1",
    "location": "Paris",
    "posted": "",
-   "posted_text": "Posted 5 Days Ago",
+   "posted_text": "Posted 6 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -9299,7 +9332,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Amsterdam/Senior-Financial-Controller_R-19739-1",
    "location": "Amsterdam",
    "posted": "",
-   "posted_text": "Posted 6 Days Ago",
+   "posted_text": "Posted 7 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -9311,7 +9344,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Amsterdam/Financial-Controller_R-19740-1",
    "location": "Amsterdam",
    "posted": "",
-   "posted_text": "Posted 6 Days Ago",
+   "posted_text": "Posted 7 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -9323,7 +9356,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Gurugram/Senior-Tester_R-19356-1",
    "location": "Gurugram",
    "posted": "",
-   "posted_text": "Posted 6 Days Ago",
+   "posted_text": "Posted 7 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -9335,7 +9368,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Headquarters/Senior-Product-Designer--Website-Experience--16-months-_R-19655",
    "location": "Headquarters",
    "posted": "",
-   "posted_text": "Posted 7 Days Ago",
+   "posted_text": "Posted 8 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -9347,7 +9380,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Headquarters/Graphic-Designer---1-year-Temp-Position-_R-19656-1",
    "location": "Headquarters",
    "posted": "",
-   "posted_text": "Posted 7 Days Ago",
+   "posted_text": "Posted 8 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -9359,7 +9392,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Headquarters/Trading-Risk-Analyst-for-The-Electronic-Trading---Risk-Support-team_R-19375",
    "location": "Headquarters",
    "posted": "",
-   "posted_text": "Posted 7 Days Ago",
+   "posted_text": "Posted 8 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -9371,7 +9404,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Headquarters/Senior-KYC-Analyst_R-19752",
    "location": "Headquarters",
    "posted": "",
-   "posted_text": "Posted 7 Days Ago",
+   "posted_text": "Posted 8 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -9383,7 +9416,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Gurugram/Principal-Infrastructure-Engineer_R-18015-1",
    "location": "Gurugram",
    "posted": "",
-   "posted_text": "Posted 7 Days Ago",
+   "posted_text": "Posted 8 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -9395,7 +9428,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Headquarters/Senior-Risk-Manager---Group-Non-Financial-Risk-Management_R-19744",
    "location": "Headquarters",
    "posted": "",
-   "posted_text": "Posted 8 Days Ago",
+   "posted_text": "Posted 9 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -9407,7 +9440,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Headquarters/Web-Operations-Student-Assistant---Website---Owned-Media_R-19732",
    "location": "Headquarters",
    "posted": "",
-   "posted_text": "Posted 8 Days Ago",
+   "posted_text": "Posted 9 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -9419,7 +9452,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Headquarters/Digital-Development-Manager_R-19731-1",
    "location": "Headquarters",
    "posted": "",
-   "posted_text": "Posted 9 Days Ago",
+   "posted_text": "Posted 10 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -9431,7 +9464,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Paris/Chef-de-projet-CRM---Exprience-Client---Stage--H-F--Paris_R-19697",
    "location": "Paris",
    "posted": "",
-   "posted_text": "Posted 9 Days Ago",
+   "posted_text": "Posted 10 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -9443,7 +9476,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Headquarters/Senior-Data-Scientist_R-19246",
    "location": "Headquarters",
    "posted": "",
-   "posted_text": "Posted 16 Days Ago",
+   "posted_text": "Posted 17 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -9455,7 +9488,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Gurugram/Junior-Developer-ServiceNow_R-18914",
    "location": "Gurugram",
    "posted": "",
-   "posted_text": "Posted 16 Days Ago",
+   "posted_text": "Posted 17 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -9467,7 +9500,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Gurugram/Japanese-Language-Expert_R-19600-1",
    "location": "Gurugram",
    "posted": "",
-   "posted_text": "Posted 19 Days Ago",
+   "posted_text": "Posted 20 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -9479,7 +9512,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Headquarters/Compliance-Officer-for-Financial-and-Non-Financial-Risk-Areas_R-19529",
    "location": "Headquarters",
    "posted": "",
-   "posted_text": "Posted 20 Days Ago",
+   "posted_text": "Posted 21 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -9491,7 +9524,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Headquarters/Risk-Manager---Financial-Risk_R-19659",
    "location": "Headquarters",
    "posted": "",
-   "posted_text": "Posted 20 Days Ago",
+   "posted_text": "Posted 21 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -9503,7 +9536,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Headquarters-IT/Senior-Developer_R-19677-1",
    "location": "Headquarters (IT)",
    "posted": "",
-   "posted_text": "Posted 21 Days Ago",
+   "posted_text": "Posted 22 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -9515,19 +9548,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Headquarters/Senior-Product-Manager--DK-Pension_R-19565",
    "location": "Headquarters",
    "posted": "",
-   "posted_text": "Posted 22 Days Ago",
-   "company": "Saxo Bank",
-   "category": "Finance & fintech",
-   "dk": false,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Manager – P&C Operations",
-   "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Gurugram/Manager---P-C-Operations_R-19642-1",
-   "location": "Gurugram",
-   "posted": "",
-   "posted_text": "Posted 26 Days Ago",
+   "posted_text": "Posted 23 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -9539,7 +9560,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Gurugram/Sitecore-Developer_R-19679-1",
    "location": "Gurugram",
    "posted": "",
-   "posted_text": "Posted 27 Days Ago",
+   "posted_text": "Posted 28 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -9551,7 +9572,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Headquarters/Senior-Data-Security-Engineer_R-19148-1",
    "location": "Headquarters",
    "posted": "",
-   "posted_text": "Posted 29 Days Ago",
+   "posted_text": "Posted 30 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -9563,7 +9584,7 @@
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Gurugram/Pricing-Configuration-Associate_R-19593-1",
    "location": "Gurugram",
    "posted": "",
-   "posted_text": "Posted 29 Days Ago",
+   "posted_text": "Posted 30 Days Ago",
    "company": "Saxo Bank",
    "category": "Finance & fintech",
    "dk": false,
@@ -9622,18 +9643,6 @@
    "title": "Senior Regulatory Specialist, CISO Office",
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Headquarters/Senior-Regulatory-Specialist--CISO-Office_R-19551",
    "location": "Headquarters",
-   "posted": "",
-   "posted_text": "Posted 30+ Days Ago",
-   "company": "Saxo Bank",
-   "category": "Finance & fintech",
-   "dk": false,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Market Data Analyst",
-   "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Gurugram/Market-Data-Analyst_R-19484-1",
-   "location": "Gurugram",
    "posted": "",
    "posted_text": "Posted 30+ Days Ago",
    "company": "Saxo Bank",
