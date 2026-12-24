@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:30:22Z",
+ "updated": "2026-12-24T20:11:41Z",
  "companies": [
   {
    "name": "Oticon / Demant",
@@ -17,8 +17,8 @@
    "city": "Ballerup",
    "careers": "https://gn.wd3.myworkdayjobs.com/GN-Careers",
    "source": "workday",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "count": 5
   },
   {
@@ -97,8 +97,8 @@
    "city": "Brønshøj",
    "careers": "https://jobs.danaher.com/global/en/radiometer",
    "source": "workday",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "count": 12
   },
   {
@@ -109,7 +109,7 @@
    "source": "sfunified",
    "ok": true,
    "error": "",
-   "count": 39
+   "count": 40
   },
   {
    "name": "3Shape",
@@ -127,8 +127,8 @@
    "city": "Herlev",
    "careers": "https://careers.gehealthcare.com/",
    "source": "workday",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "count": 5
   },
   {
@@ -269,7 +269,7 @@
    "source": "sfrmk",
    "ok": true,
    "error": "",
-   "count": 196
+   "count": 197
   },
   {
    "name": "Lundbeck",
@@ -347,8 +347,8 @@
    "city": "Hellerup",
    "careers": "https://saxobank.wd3.myworkdayjobs.com/CareeratSaxoBank",
    "source": "workday",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "count": 57
   },
   {
@@ -429,7 +429,7 @@
    "source": "greenhouse",
    "ok": true,
    "error": "",
-   "count": 10
+   "count": 9
   },
   {
    "name": "Unity",
@@ -484,6 +484,17 @@
  ],
  "jobs": [
   {
+   "title": "Senior Usability Engineer",
+   "url": "https://careersapac.wsa.com/jobs/8944870-senior-usability-engineer",
+   "location": "Hyderabad, India",
+   "posted": "2026-12-24",
+   "company": "WS Audiology",
+   "category": "Edge & embedded AI",
+   "dk": false,
+   "relevant": false,
+   "first_seen": "2026-12-24"
+  },
+  {
    "title": "Clinical Audit and Compliance Lead",
    "url": "https://careersapac.wsa.com/jobs/8943279-clinical-audit-and-compliance-lead",
    "location": "Milton, Australia",
@@ -517,6 +528,17 @@
    "first_seen": "2026-12-24"
   },
   {
+   "title": "Business Operations Manager",
+   "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Business-Operations-Manager-Capi/1469282233/",
+   "location": "Denmark",
+   "posted": "2026-12-24",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": "2026-12-24"
+  },
+  {
    "title": "Rådgiver/realkreditspecialist til Danske Bank og Realkredit Danmark i Aalborg",
    "url": "https://ejqi.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1001/job/25874",
    "location": "Aalborg, Denmark",
@@ -545,6 +567,17 @@
    "posted": "2026-12-17",
    "company": "Novo Nordisk",
    "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": "2026-12-24"
+  },
+  {
+   "title": "Information Security Specialist",
+   "url": "https://jobs.ambu.com/job/Information-Security-Specialist/10789-en_GB",
+   "location": "Ballerup, Denmark",
+   "posted": "2026-12-10",
+   "company": "Ambu",
+   "category": "Medical & safety-critical AI",
    "dk": true,
    "relevant": false,
    "first_seen": "2026-12-24"
@@ -2025,17 +2058,6 @@
   {
    "title": "Strategic Account Executive, Life Science",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8626215002",
-   "location": "Remote - Denmark",
-   "posted": "2026-12-21",
-   "company": "Databricks",
-   "category": "Software & data platforms",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Strategic Account Executive, Transportation and Logistics",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8736883002",
    "location": "Remote - Denmark",
    "posted": "2026-12-21",
    "company": "Databricks",
@@ -6693,17 +6715,6 @@
    "posted": "2026-11-25",
    "company": "Flatpay",
    "category": "Finance & fintech",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Lead Engineer, Systems Engineering",
-   "url": "https://careersemea.wsa.com/jobs/8789382-lead-engineer-systems-engineering",
-   "location": "Lynge, Denmark",
-   "posted": "2026-11-24",
-   "company": "WS Audiology",
-   "category": "Edge & embedded AI",
    "dk": true,
    "relevant": false,
    "first_seen": ""
