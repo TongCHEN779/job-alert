@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:01:26Z",
+ "updated": "2026-12-26T07:33:34Z",
  "companies": [
   {
    "name": "Oticon / Demant",
@@ -18,7 +18,7 @@
    "careers": "https://gn.wd3.myworkdayjobs.com/GN-Careers",
    "source": "workday",
    "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "count": 5
   },
   {
@@ -98,7 +98,7 @@
    "careers": "https://jobs.danaher.com/global/en/radiometer",
    "source": "workday",
    "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "count": 12
   },
   {
@@ -128,7 +128,7 @@
    "careers": "https://careers.gehealthcare.com/",
    "source": "workday",
    "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "count": 5
   },
   {
@@ -207,8 +207,8 @@
    "city": "Roskilde",
    "careers": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite?q=Denmark",
    "source": "workday",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "count": 1
   },
   {
@@ -348,7 +348,7 @@
    "careers": "https://saxobank.wd3.myworkdayjobs.com/CareeratSaxoBank",
    "source": "workday",
    "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "count": 57
   },
   {
