@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:30:17Z",
+ "updated": "2026-12-27T19:07:32Z",
  "companies": [
   {
    "name": "Oticon / Demant",
@@ -127,8 +127,8 @@
    "city": "Herlev",
    "careers": "https://careers.gehealthcare.com/",
    "source": "workday",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "count": 5
   },
   {
@@ -317,8 +317,8 @@
    "city": "Bagsværd / Lyngby",
    "careers": "https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers",
    "source": "workday",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "count": 32
   },
   {
@@ -347,8 +347,8 @@
    "city": "Hellerup",
    "careers": "https://saxobank.wd3.myworkdayjobs.com/CareeratSaxoBank",
    "source": "workday",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "count": 57
   },
   {
@@ -483,6 +483,17 @@
   }
  ],
  "jobs": [
+  {
+   "title": "DX推進リード（システム連携・データ）",
+   "url": "https://careersapac.wsa.com/jobs/8946610-dx",
+   "location": "Minato City, Japan",
+   "posted": "2026-12-27",
+   "company": "WS Audiology",
+   "category": "Edge & embedded AI",
+   "dk": false,
+   "relevant": false,
+   "first_seen": "2026-12-27"
+  },
   {
    "title": "Data Scientist til Danica, Business Data & Analytics",
    "url": "https://ejqi.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1001/job/25674",
@@ -6767,17 +6778,6 @@
    "title": "Audiology Trainer",
    "url": "https://careersemea.wsa.com/jobs/8791998-audiology-trainer",
    "location": "Istanbul, Turkey",
-   "posted": "2026-11-25",
-   "company": "WS Audiology",
-   "category": "Edge & embedded AI",
-   "dk": false,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Senior Accountant",
-   "url": "https://careersapac.wsa.com/jobs/8791441-senior-accountant",
-   "location": "Singapore, Singapore",
    "posted": "2026-11-25",
    "company": "WS Audiology",
    "category": "Edge & embedded AI",
