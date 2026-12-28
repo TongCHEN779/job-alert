@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:07:32Z",
+ "updated": "2026-12-28T07:31:26Z",
  "companies": [
   {
    "name": "Oticon / Demant",
@@ -127,8 +127,8 @@
    "city": "Herlev",
    "careers": "https://careers.gehealthcare.com/",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "error": "",
    "count": 5
   },
   {
@@ -317,8 +317,8 @@
    "city": "Bagsværd / Lyngby",
    "careers": "https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "error": "",
    "count": 32
   },
   {
@@ -347,9 +347,9 @@
    "city": "Hellerup",
    "careers": "https://saxobank.wd3.myworkdayjobs.com/CareeratSaxoBank",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "count": 57
+   "ok": true,
+   "error": "",
+   "count": 56
   },
   {
    "name": "Danmarks Nationalbank",
@@ -1192,18 +1192,6 @@
    "title": "Senior Concept Designer",
    "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Headquarters/Senior-Concept-Designer_R-19760",
    "location": "Headquarters",
-   "posted": "",
-   "posted_text": "Posted 4 Days Ago",
-   "company": "Saxo Bank",
-   "category": "Finance & fintech",
-   "dk": false,
-   "relevant": false,
-   "first_seen": "2026-12-23"
-  },
-  {
-   "title": "Business Analyst",
-   "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Gurugram/Business-Analyst_R-19799",
-   "location": "Gurugram",
    "posted": "",
    "posted_text": "Posted 4 Days Ago",
    "company": "Saxo Bank",
