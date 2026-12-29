@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:25:47Z",
+ "updated": "2026-12-29T07:30:24Z",
  "companies": [
   {
    "name": "Oticon / Demant",
@@ -97,8 +97,8 @@
    "city": "Brønshøj",
    "careers": "https://jobs.danaher.com/global/en/radiometer",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "error": "",
    "count": 14
   },
   {
@@ -127,8 +127,8 @@
    "city": "Herlev",
    "careers": "https://careers.gehealthcare.com/",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "error": "",
    "count": 5
   },
   {
@@ -207,8 +207,8 @@
    "city": "Roskilde",
    "careers": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite?q=Denmark",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "error": "",
    "count": 1
   },
   {
@@ -317,8 +317,8 @@
    "city": "Bagsværd / Lyngby",
    "careers": "https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "error": "",
    "count": 33
   },
   {
@@ -347,9 +347,9 @@
    "city": "Hellerup",
    "careers": "https://saxobank.wd3.myworkdayjobs.com/CareeratSaxoBank",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "count": 59
+   "ok": true,
+   "error": "",
+   "count": 60
   },
   {
    "name": "Danmarks Nationalbank",
@@ -535,6 +535,18 @@
    "company": "Novo Nordisk",
    "category": "Pharma data science",
    "dk": true,
+   "relevant": false,
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Trading Surveillance Officer - 1st level",
+   "url": "https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank/job/Gurugram/Trading-Surveillance-Officer---1st-level_R-19342-1",
+   "location": "Gurugram",
+   "posted": "",
+   "posted_text": "Posted Today",
+   "company": "Saxo Bank",
+   "category": "Finance & fintech",
+   "dk": false,
    "relevant": false,
    "first_seen": "2026-12-29"
   },
