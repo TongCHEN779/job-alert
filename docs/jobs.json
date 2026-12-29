@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:47:12Z",
+ "updated": "2026-12-29T22:51:46Z",
  "companies": [
   {
    "name": "Oticon / Demant",
@@ -484,6 +484,17 @@
  ],
  "jobs": [
   {
+   "title": "Hearing Instrument Specialist or Audiologist - 6 month contract",
+   "url": "https://careersusa.wsa.com/jobs/8953136-hearing-instrument-specialist-or-audiologist-6-month-contract",
+   "location": "Oshawa, Canada",
+   "posted": "2026-12-29",
+   "company": "WS Audiology",
+   "category": "Edge & embedded AI",
+   "dk": false,
+   "relevant": false,
+   "first_seen": "2026-12-29"
+  },
+  {
    "title": "Clinical Audiologist and Product Trainer",
    "url": "https://careersapac.wsa.com/jobs/8950228-clinical-audiologist-and-product-trainer",
    "location": "Singapore, Singapore",
@@ -500,6 +511,17 @@
    "location": "Singapore, Singapore",
    "posted": "2026-12-29",
    "company": "WS Audiology",
+   "category": "Edge & embedded AI",
+   "dk": false,
+   "relevant": false,
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Solution Engineer",
+   "url": "https://fa-ewto-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24454",
+   "location": "France",
+   "posted": "2026-12-29",
+   "company": "Milestone Systems",
    "category": "Edge & embedded AI",
    "dk": false,
    "relevant": false,
@@ -524,6 +546,17 @@
    "company": "Novo Nordisk",
    "category": "Pharma data science",
    "dk": true,
+   "relevant": false,
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Lifecycle Marketing Manager",
+   "url": "https://jobs.ashbyhq.com/pleo/5beda9a3-0466-43e5-a201-883eaa3a28a9",
+   "location": "London",
+   "posted": "2026-12-29",
+   "company": "Pleo",
+   "category": "Finance & fintech",
+   "dk": false,
    "relevant": false,
    "first_seen": "2026-12-29"
   },
@@ -1472,8 +1505,8 @@
    "first_seen": "2026-12-23"
   },
   {
-   "title": "Training Coordinator",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Training-Coordinator-Capi/1467279733/",
+   "title": "Advanced Software Developer",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Advanced-Software-Developer-Capi/1467342233/",
    "location": "Denmark",
    "posted": "2026-12-17",
    "company": "Novo Nordisk",
@@ -1483,8 +1516,8 @@
    "first_seen": "2026-12-23"
   },
   {
-   "title": "Advanced Software Developer",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Advanced-Software-Developer-Capi/1467342233/",
+   "title": "Training Coordinator",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Training-Coordinator-Capi/1467279733/",
    "location": "Denmark",
    "posted": "2026-12-17",
    "company": "Novo Nordisk",
@@ -2025,8 +2058,8 @@
    "first_seen": "2026-12-22"
   },
   {
-   "title": "Manufacturing Project Manager",
-   "url": "https://careers.novonordisk.com/job/Lyngby-Manufacturing-Project-Manager-Capi/1466715233/",
+   "title": "Public Affairs Lead - Lokalt fokus",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Public-Affairs-Lead-Lokalt-fokus-Capi/1466936933/",
    "location": "Denmark",
    "posted": "2026-12-16",
    "company": "Novo Nordisk",
@@ -2036,8 +2069,8 @@
    "first_seen": "2026-12-22"
   },
   {
-   "title": "Public Affairs Lead - Lokalt fokus",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Public-Affairs-Lead-Lokalt-fokus-Capi/1466936933/",
+   "title": "Manufacturing Project Manager",
+   "url": "https://careers.novonordisk.com/job/Lyngby-Manufacturing-Project-Manager-Capi/1466715233/",
    "location": "Denmark",
    "posted": "2026-12-16",
    "company": "Novo Nordisk",
@@ -2396,17 +2429,6 @@
    "company": "Novo Nordisk",
    "category": "Pharma data science",
    "dk": true,
-   "relevant": false,
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Hearing Instrument Specialist or Audiologist",
-   "url": "https://careersusa.wsa.com/jobs/8783546-hearing-instrument-specialist-or-audiologist",
-   "location": "Oshawa, Canada; Peterborough, Canada",
-   "posted": "2026-11-23",
-   "company": "WS Audiology",
-   "category": "Edge & embedded AI",
-   "dk": false,
    "relevant": false,
    "first_seen": "2026-12-21"
   },
@@ -3362,17 +3384,6 @@
    "first_seen": ""
   },
   {
-   "title": "Senior Campaign Manager (Temp Contract)",
-   "url": "https://jobs.ashbyhq.com/pleo/c894dbed-0c90-44d1-81db-0de99f1197a0",
-   "location": "London",
-   "posted": "2026-12-18",
-   "company": "Pleo",
-   "category": "Finance & fintech",
-   "dk": false,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
    "title": "Customer Support Senior Associate (Danish Speaking)",
    "url": "https://jobs.ashbyhq.com/pleo/6c2dd742-f6e3-43dc-96f4-ea95a65cdb03",
    "location": "Copenhagen",
@@ -4319,8 +4330,8 @@
    "first_seen": ""
   },
   {
-   "title": "Driftansvarlig til Clean Utility, CMC API Pilots",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Driftansvarlig-til-Clean-Utility%2C-CMC-API-Pilots-Capi/1466339733/",
+   "title": "Trial Excellence Graduate",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Trial-Excellence-Graduate-Capi/1466423033/",
    "location": "Denmark",
    "posted": "2026-12-15",
    "company": "Novo Nordisk",
@@ -4330,8 +4341,8 @@
    "first_seen": ""
   },
   {
-   "title": "Trial Excellence Graduate",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Trial-Excellence-Graduate-Capi/1466423033/",
+   "title": "Driftansvarlig til Clean Utility, CMC API Pilots",
+   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Driftansvarlig-til-Clean-Utility%2C-CMC-API-Pilots-Capi/1466339733/",
    "location": "Denmark",
    "posted": "2026-12-15",
    "company": "Novo Nordisk",
@@ -6013,17 +6024,6 @@
    "first_seen": ""
   },
   {
-   "title": "Laboratory Technicians for CMC Analytical Development",
-   "url": "https://careers.novonordisk.com/job/M%C3%A5l%C3%B8v-Laboratory-Technicians-for-CMC-Analytical-Development-Capi/1463430233/",
-   "location": "Denmark",
-   "posted": "2026-12-04",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
    "title": "Director, Global Start-Up, Global Trial Management",
    "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Director%2C-Global-Start-Up%2C-Global-Trial-Management-Capi/1463481333/",
    "location": "Denmark",
@@ -6037,6 +6037,17 @@
   {
    "title": "sr it/ot operations professional",
    "url": "https://careers.novonordisk.com/job/Hiller%C3%B8d-sr-itot-operations-professional-Capi/1463314533/",
+   "location": "Denmark",
+   "posted": "2026-12-04",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
+   "relevant": false,
+   "first_seen": ""
+  },
+  {
+   "title": "Laboratory Technicians for CMC Analytical Development",
+   "url": "https://careers.novonordisk.com/job/M%C3%A5l%C3%B8v-Laboratory-Technicians-for-CMC-Analytical-Development-Capi/1463430233/",
    "location": "Denmark",
    "posted": "2026-12-04",
    "company": "Novo Nordisk",
@@ -7527,17 +7538,6 @@
    "company": "Ambu",
    "category": "Medical & safety-critical AI",
    "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Inside Channel Manager",
-   "url": "https://fa-ewto-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24590",
-   "location": "Sofia, Bulgaria",
-   "posted": "2026-11-09",
-   "company": "Milestone Systems",
-   "category": "Edge & embedded AI",
-   "dk": false,
    "relevant": false,
    "first_seen": ""
   },
