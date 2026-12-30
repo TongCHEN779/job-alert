@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:30:17Z",
+ "updated": "2026-12-30T20:25:15Z",
  "companies": [
   {
    "name": "Oticon / Demant",
@@ -269,7 +269,7 @@
    "source": "sfrmk",
    "ok": true,
    "error": "",
-   "count": 214
+   "count": 215
   },
   {
    "name": "Lundbeck",
@@ -317,8 +317,8 @@
    "city": "Bagsværd / Lyngby",
    "careers": "https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers",
    "source": "workday",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "count": 34
   },
   {
@@ -347,8 +347,8 @@
    "city": "Hellerup",
    "careers": "https://saxobank.wd3.myworkdayjobs.com/CareeratSaxoBank",
    "source": "workday",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "count": 59
   },
   {
@@ -399,7 +399,7 @@
    "source": "ashby",
    "ok": true,
    "error": "",
-   "count": 21
+   "count": 20
   },
   {
    "name": "Microsoft (Copenhagen)",
@@ -491,6 +491,17 @@
    "company": "WS Audiology",
    "category": "Edge & embedded AI",
    "dk": false,
+   "relevant": false,
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Director for GMS Leadership Development",
+   "url": "https://careers.novonordisk.com/job/H%C3%B8je-Taastrup-Director-for-GMS-Leadership-Development-Capi/1469834633/",
+   "location": "Denmark",
+   "posted": "2026-12-30",
+   "company": "Novo Nordisk",
+   "category": "Pharma data science",
+   "dk": true,
    "relevant": false,
    "first_seen": "2026-12-30"
   },
@@ -3420,17 +3431,6 @@
   {
    "title": "Sales Operations Analyst",
    "url": "https://jobs.ashbyhq.com/pleo/2e97058b-71ce-4ba9-8eb3-2462ce369521",
-   "location": "Lisbon",
-   "posted": "2026-12-18",
-   "company": "Pleo",
-   "category": "Finance & fintech",
-   "dk": false,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Technical Program Manager, Customer Experience",
-   "url": "https://jobs.ashbyhq.com/pleo/a14cd528-70ed-4b1e-9b50-04705c9af78a",
    "location": "Lisbon",
    "posted": "2026-12-18",
    "company": "Pleo",
