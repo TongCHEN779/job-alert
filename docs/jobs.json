@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:25:15Z",
+ "updated": "2026-12-31T07:30:17Z",
  "companies": [
   {
    "name": "Oticon / Demant",
@@ -317,9 +317,9 @@
    "city": "Bagsværd / Lyngby",
    "careers": "https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "count": 34
+   "ok": true,
+   "error": "",
+   "count": 32
   },
   {
    "name": "Danske Bank",
@@ -347,8 +347,8 @@
    "city": "Hellerup",
    "careers": "https://saxobank.wd3.myworkdayjobs.com/CareeratSaxoBank",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "error": "",
    "count": 59
   },
   {
@@ -9236,18 +9236,6 @@
    "first_seen": ""
   },
   {
-   "title": "Senior Cyber Security Engineer (Vulnerability Management)",
-   "url": "https://novonesis.wd103.myworkdayjobs.com/en-US/Novonesis_Careers/job/Kelana-Jaya/Cyber-Security-Engineer_JR114462",
-   "location": "Kelana Jaya",
-   "posted": "",
-   "posted_text": "Posted 9 Days Ago",
-   "company": "Novonesis",
-   "category": "Pharma data science",
-   "dk": false,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
    "title": "Basisoperatør til Site Kalundborg",
    "url": "https://novonesis.wd103.myworkdayjobs.com/en-US/Novonesis_Careers/job/Kalundborg/Basisoperatr-til-Site-Kalundborg_JR114631",
    "location": "Kalundborg",
@@ -9556,18 +9544,6 @@
    "company": "Novonesis",
    "category": "Pharma data science",
    "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Studentermedhjælper – Produktionsdata & LEAN Support, Novonesis, Bagsværd",
-   "url": "https://novonesis.wd103.myworkdayjobs.com/en-US/Novonesis_Careers/job/Bagsvrd/Studentermedhjlper---Produktionsdata---LEAN-Support--Novonesis--Bagsvrd_JR114356",
-   "location": "Bagsværd",
-   "posted": "",
-   "posted_text": "Posted 19 Days Ago",
-   "company": "Novonesis",
-   "category": "Pharma data science",
-   "dk": false,
    "relevant": false,
    "first_seen": ""
   },
