@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:47:51Z",
+ "updated": "2027-01-01T07:30:16Z",
  "companies": [
   {
    "name": "Oticon / Demant",
@@ -17,9 +17,9 @@
    "city": "Ballerup",
    "careers": "https://gn.wd3.myworkdayjobs.com/GN-Careers",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "count": 5
+   "ok": true,
+   "error": "",
+   "count": 4
   },
   {
    "name": "WS Audiology",
@@ -127,8 +127,8 @@
    "city": "Herlev",
    "careers": "https://careers.gehealthcare.com/",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "error": "",
    "count": 5
   },
   {
@@ -317,9 +317,9 @@
    "city": "Bagsværd / Lyngby",
    "careers": "https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "count": 32
+   "ok": true,
+   "error": "",
+   "count": 29
   },
   {
    "name": "Danske Bank",
@@ -347,8 +347,8 @@
    "city": "Hellerup",
    "careers": "https://saxobank.wd3.myworkdayjobs.com/CareeratSaxoBank",
    "source": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "error": "",
    "count": 59
   },
   {
@@ -483,6 +483,18 @@
   }
  ],
  "jobs": [
+  {
+   "title": "Operatør, Enzymgranuleringen, Novonesis, Kalundborg",
+   "url": "https://novonesis.wd103.myworkdayjobs.com/en-US/Novonesis_Careers/job/Kalundborg/Operatr--Enzymgranuleringen--Novonesis--Kalundborg_JR114666",
+   "location": "Kalundborg",
+   "posted": "",
+   "posted_text": "Posted Today",
+   "company": "Novonesis",
+   "category": "Pharma data science",
+   "dk": false,
+   "relevant": false,
+   "first_seen": "2027-01-01"
+  },
   {
    "title": "Marketing Operations Manager",
    "url": "https://jobs.ashbyhq.com/pleo/c79cde07-aace-4b77-a704-247e541b721a",
@@ -8930,18 +8942,6 @@
    "first_seen": ""
   },
   {
-   "title": "Regulatory Product Surveillance Specialist",
-   "url": "https://gn.wd3.myworkdayjobs.com/en-US/GN-Careers/job/Ballerup/Regulatory-Product-Surveillance-Specialist_R30840-2",
-   "location": "Ballerup",
-   "posted": "",
-   "posted_text": "Posted 28 Days Ago",
-   "company": "GN (Hearing / Jabra)",
-   "category": "Edge & embedded AI",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
    "title": "Manager - Salesforce CRM & Pricing, Digital Data & Insights (DDI), Hearing",
    "url": "https://gn.wd3.myworkdayjobs.com/en-US/GN-Careers/job/Ballerup/Manager---Salesforce-CRM---Pricing--Digital-Data---Insights--DDI---Hearing_R31012",
    "location": "Ballerup",
@@ -9350,18 +9350,6 @@
    "first_seen": ""
   },
   {
-   "title": "Procesoperatør, Novonesis Frosne Pakkeri, Avedøre",
-   "url": "https://novonesis.wd103.myworkdayjobs.com/en-US/Novonesis_Careers/job/Avedre/Procesoperatr--Novonesis-Frosne-Pakkeri--Avedre_JR114403",
-   "location": "Avedøre",
-   "posted": "",
-   "posted_text": "Posted 16 Days Ago",
-   "company": "Novonesis",
-   "category": "Pharma data science",
-   "dk": false,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
    "title": "Principal IT Project Manager, Novonesis",
    "url": "https://novonesis.wd103.myworkdayjobs.com/en-US/Novonesis_Careers/job/Hrsholm-Gammel-Venlighedsvej/Principal-IT-Project-Manager--Novonesis_JR114415-1",
    "location": "Hørsholm, Gammel Venlighedsvej",
@@ -9422,30 +9410,6 @@
    "first_seen": ""
   },
   {
-   "title": "Special Technician, Environmental Operations, Novonesis, Kalundborg",
-   "url": "https://novonesis.wd103.myworkdayjobs.com/en-US/Novonesis_Careers/job/Kalundborg/Special-Technician--Environmental-Operations--Novonesis--Kalundborg_JR114519",
-   "location": "Kalundborg",
-   "posted": "",
-   "posted_text": "Posted 17 Days Ago",
-   "company": "Novonesis",
-   "category": "Pharma data science",
-   "dk": false,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Specialist - Regulatory Affairs & Product Safety, Novonesis, Hørsholm",
-   "url": "https://novonesis.wd103.myworkdayjobs.com/en-US/Novonesis_Careers/job/Hrsholm-Gammel-Venlighedsvej/Specialist---Regulatory-Affairs---Product-Safety--Novonesis--Hrsholm_JR114499-1",
-   "location": "Hørsholm, Gammel Venlighedsvej",
-   "posted": "",
-   "posted_text": "Posted 17 Days Ago",
-   "company": "Novonesis",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
    "title": "Cyber Security Operator, Novonesis",
    "url": "https://novonesis.wd103.myworkdayjobs.com/en-US/Novonesis_Careers/job/Hrsholm-Gammel-Venlighedsvej/Cyber-Security-Operator--Novonesis_JR114481",
    "location": "Hørsholm, Gammel Venlighedsvej",
@@ -9466,18 +9430,6 @@
    "company": "Novonesis",
    "category": "Pharma data science",
    "dk": false,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "(Senior) Laboratory Technician, Novonesis, Lyngby",
-   "url": "https://novonesis.wd103.myworkdayjobs.com/en-US/Novonesis_Careers/job/Lyngby/XMLNAME--Senior--Laboratory-Technician--Novonesis--Lyngby_JR114467",
-   "location": "Lyngby",
-   "posted": "",
-   "posted_text": "Posted 20 Days Ago",
-   "company": "Novonesis",
-   "category": "Pharma data science",
-   "dk": true,
    "relevant": false,
    "first_seen": ""
   },
