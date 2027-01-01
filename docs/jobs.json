@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:31:43Z",
+ "updated": "2027-01-01T22:57:08Z",
  "companies": [
   {
    "name": "Oticon / Demant",
@@ -127,8 +127,8 @@
    "city": "Herlev",
    "careers": "https://careers.gehealthcare.com/",
    "source": "workday",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "count": 5
   },
   {
@@ -269,7 +269,7 @@
    "source": "sfrmk",
    "ok": true,
    "error": "",
-   "count": 206
+   "count": 203
   },
   {
    "name": "Lundbeck",
@@ -317,8 +317,8 @@
    "city": "Bagsværd / Lyngby",
    "careers": "https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers",
    "source": "workday",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "count": 29
   },
   {
@@ -347,8 +347,8 @@
    "city": "Hellerup",
    "careers": "https://saxobank.wd3.myworkdayjobs.com/CareeratSaxoBank",
    "source": "workday",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "count": 59
   },
   {
@@ -3782,17 +3782,6 @@
    "first_seen": ""
   },
   {
-   "title": "Assoc Obesity Marketing Director",
-   "url": "https://careers.novonordisk.com/job/%C3%98restad-Assoc-Obesity-Marketing-Director-Capi/1467166833/",
-   "location": "Denmark",
-   "posted": "2026-12-17",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
    "title": "Senior Diabetes Marketing Manager, Region EUCAN",
    "url": "https://careers.novonordisk.com/job/%C3%98restad-Senior-Diabetes-Marketing-Manager%2C-Region-EUCAN-Capi/1467355033/",
    "location": "Denmark",
@@ -4349,17 +4338,6 @@
    "posted": "2026-12-15",
    "company": "Terma",
    "category": "Medical & safety-critical AI",
-   "dk": true,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Chemical Project Manager",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Chemical-Project-Manager-Capi/1466268333/",
-   "location": "Denmark",
-   "posted": "2026-12-15",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
    "dk": true,
    "relevant": false,
    "first_seen": ""
@@ -5461,17 +5439,6 @@
    "company": "Teton.ai",
    "category": "Medical & safety-critical AI",
    "dk": false,
-   "relevant": false,
-   "first_seen": ""
-  },
-  {
-   "title": "Senior Director, Global Market Access (Metabolic Portfolio)",
-   "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Senior-Director%2C-Global-Market-Access-%28Metabolic-Portfolio%29-Capi/1464498433/",
-   "location": "Denmark",
-   "posted": "2026-12-09",
-   "company": "Novo Nordisk",
-   "category": "Pharma data science",
-   "dk": true,
    "relevant": false,
    "first_seen": ""
   },
