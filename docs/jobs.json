@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T15:30:19Z",
+ "updated": "2027-01-02T19:10:03Z",
  "companies": [
   {
    "name": "Oticon / Demant",
@@ -99,7 +99,7 @@
    "source": "workday",
    "ok": true,
    "error": "",
-   "count": 15
+   "count": 16
   },
   {
    "name": "Ambu",
@@ -207,8 +207,8 @@
    "city": "Roskilde",
    "careers": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite?q=Denmark",
    "source": "workday",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "count": 1
   },
   {
@@ -347,8 +347,8 @@
    "city": "Hellerup",
    "careers": "https://saxobank.wd3.myworkdayjobs.com/CareeratSaxoBank",
    "source": "workday",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "count": 59
   },
   {
@@ -492,6 +492,18 @@
    "category": "Pharma data science",
    "dk": true,
    "relevant": true,
+   "first_seen": "2027-01-02"
+  },
+  {
+   "title": "Manufacturing Engineer",
+   "url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/DNK---Bronshoj---Multiple-OpCo/Manufacturing-Engineer_R1324607",
+   "location": "DNK - Bronshoj - Multiple OpCo",
+   "posted": "",
+   "posted_text": "Posted Today",
+   "company": "Radiometer",
+   "category": "Medical & safety-critical AI",
+   "dk": true,
+   "relevant": false,
    "first_seen": "2027-01-02"
   },
   {
